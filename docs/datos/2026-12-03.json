@@ -1,0 +1,507 @@
+[
+ {
+  "publicada": "2026-12-03",
+  "expediente": "30-2026",
+  "organo": "Fundació Institut Hospital del Mar d'Investigacions Mèdiques",
+  "comunidad": "Cataluña",
+  "titulo": "Disseny, desenvolupament, implantació i posada en funcionament d'una nova plataforma web institucional moderna, accessible, escalable, multidioma i orientada a l'usuari, per a la comunicació i difusió de l'activitat científica de l'HMRIB. Inclou discovery, arquitectura de la informació, disseny UX/UI, desenvolupament del CMS, continguts, migració, integracions, formació i suport postllançament.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/6c9622e9-9368-4d4f-9058-e2f9a3945cc5/300960933",
+  "importe_sin_iva": 49500.0,
+  "importe_con_iva": null,
+  "duracion": "9 meses",
+  "cierre": "2026-12-18 23:59:59",
+  "cpv": [
+   "72413000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "PRESSUPOST BASE DE LICITACIÓ El pressupost base de licitació (PBL) s'estableix en 59.895,00 €, equivalent a 49.500,00 € sense IVA.",
+    "VALOR ESTIMAT DEL CONTRACTE El valor estimat del contracte (VEC) és de 54.450,00 € (sense IVA), incloent:",
+    "Atès que el valor estimat del contracte és de 54.450,00 euros, aquest contracte de serveis no és susceptible de recurs especial en matèria de contractació, d’acord amb l’article 44.1.a de la LCSP."
+   ],
+   "Duración y prórrogas": [
+    "DURADA DEL CONTRACTE I POSSIBLES PRÒRROGUES El termini màxim d'execució de les prestacions de disseny, desenvolupament, implantació i posada en funcionament de la plataforma web serà de 7 mesos, a comptar des de la data de formalització del contracte.",
+    "Per tant, la durada màxima inicial del contracte serà de 9 mesos més els mesos addicionals de suport postllançament compromesos per l'empresa adjudicatària.",
+    "En tot cas, la durada total del contracte, inclosos els mesos addicionals de suport ofertats, no podrà excedir els 5 anys, d'acord amb el límit temporal establert a l'article 29.4 de la LCSP i als efectes de delimitar l'abast temporal màxim de la millora, de conformitat amb l'article 145.7 de la LCSP."
+   ],
+   "Forma de pago": [
+    "El pagament efectiu de les prestacions executades es realitzarà en un termini màxim de 30 dies naturals a comptar des de la data de l'aprovació de la factura per part de l'entitat contractant (des de la data que la factura sigui conformada pel responsable del"
+   ],
+   "Criterios y puntos": [
+    "no superen, si escau, el límit del 45% del total de 100 punts, atès que la prestació objecte del contracte té caràcter intel·lectual.",
+    "100 punts Bloc Punts Qualitat subjecta a judici de valor fins a 45 punts Qualitat avaluable automàticament fins a 25 punts Oferta econòmica fins a 30 punts Criteris sotmesos a judici de valor (fins a un màxim de 45 punts) Es valorarà la qualitat, concreció, coherència i adequació de les propostes a les necessitats de l'HMRIB, per sobre de les descr",
+    "7 punts TOTAL 45 punts La valoració dels criteris sotmesos a judici de valor es durà a terme per l'òrgan tècnic designat, mitjançant una anàlisi comparativa de les ofertes presentades, d'acord amb els principis d'igualtat de tracte, objectivitat i transparència.",
+    "Criteris qualitatius avaluables automàticament (fins a 25 punts) Es valoraran automàticament els criteris següents, vinculats a la qualitat de l'execució del contracte.",
+    "A) Experiència específica de l'equip adscrit en integracions amb Odoo (fins a 7,5 punts) Es valorarà el nombre de projectes web diferents en què hagi participat efectivament alguna de les persones de l'equip tècnic adscrit al contracte, desenvolupant integracions amb Odoo mitjançant API, serveis web o mecanismes equivalents.",
+    "Cap 0 punts 1 projecte 2,5 punts 2 projectes 5 punts 3 projectes o més 7,5 punts Per obtenir puntuació d'aquest criteri l'oferta inclourà una relació de projectes que identifiqui, per a cadascun dels projectes:"
+   ],
+   "Fórmula del precio": [
+    "Fins a un màxim de 30 punts Es valorarà assignant la puntuació de 30 punts a licitador que presenti l'oferta més baixa i la resta d'ofertes obtindran la puntuació que resulti d'aplicar la fórmula següent, seguint la directriu 1/2020 d'aplicació de fórmules de valoració i puntuació de les proposicions econòmica i Tècnica de la Direcció General de Co"
+   ],
+   "Presentación": [
+    "c) La presentació de les proposicions suposa igualment l’autorització a la Fundació per obtenir directament dels òrgans administratius competents les dades o documents registrals necessaris per a la tramitació del procediment, així com el compromís del licitador de facilitar la documentació que li sigui requerida durant la tramitació del procedimen",
+    "No obstant això, en cas de fallida tècnica que impossibiliti l’ús de l’eina de Sobre Digital el darrer dia de presentació de les proposicions, l’òrgan de contractació pot ampliar el termini de presentació de les mateixes el temps que es consideri imprescindible, modificant el termini de presentació d’ofertes;"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "EJIE-2026-155",
+  "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+  "comunidad": "País Vasco",
+  "titulo": "Suministro de Licencias de cursos de idiomas y servicios asociados para la Plataforma de Aprendizaje Permanente del Portal HIRU.EUS, 2027",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768400/es_doc/index.html",
+  "importe_sin_iva": 55000.0,
+  "importe_con_iva": null,
+  "duracion": "7 meses",
+  "cierre": "2026-12-22 10:00:00",
+  "cpv": [
+   "48740000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "PCP Hiru 2027 Página 15 de 150 No aplica 9.SUBROGACIÓN DE LAS RELACIONES LABORALES ◼ No se contempla ☒ ◼ Se contempla ☐ Categoría Fecha antigüedad Fecha de nacimiento Tipo de contrato Centro 10.PRESUPUESTO Y VALOR ESTIMADO PRESUPUESTO El presupuesto máximo para este contrato sin I.V.A Cincuenta y cinco mil euros 55.000,00 € El presupuesto base de l",
+    "Incluidos ➢ Beneficio industrial (6%) Incluido ☒Desglose en contratos mixtos Presupuesto servicios (Sin I.V.A.) Diecisiete mil quinientos euros 17.500,00 € Presupuesto suministros (sin I.V.A.) Treinta y siete mil quinientos euros.",
+    "37.500,00 € <Nº> ☐Anualidades N/A N/A N/A N/A ☐Precios unitarios máximos VALOR ESTIMADO (a efectos del art 101 del LCSP) Presupuesto máximo Cincuenta y cinco mil euros sin I.V.A."
+   ],
+   "Duración y prórrogas": [
+    "El plazo máximo de duración del contrato es de siete (7) meses desde la formalización del mismo., incluyendo un período inicial de transición y puesta en marcha de hasta dos (2) meses y un período de prestación ordinaria prefijada de cinco (5) meses.",
+    "en caso de que se considere necesaria por existir un cambio de adjudicatario, tendrá una duración máxima de dos (2) meses desde la formalización del contrato y comprenderá las actuaciones previstas en el Pliego de Condiciones Técnicas para el diagnóstico, transferencia,",
+    "El importe de cada factura mensual será el resultado de dividir el importe total de adjudicación entre los cinco (5) meses de duración ordinaria de prestación del contrato."
+   ],
+   "Forma de pago": [
+    "La facturación se realizará mensualmente.",
+    "PCP Hiru 2027 Página 85 de 150 • En el momento de expedirse la factura o con la recepción o aceptación de los servicios o suministros, o la aceptación de la certificación de obra.",
+    "La contratista deberá abonar las facturas en el plazo fijado de conformidad con lo previsto en el apartado 2."
+   ],
+   "Criterios y puntos": [
+    "18 5 13 Equipo de trabajo propuesto (perfiles) (anonimizado) Dimensionamiento y organización del equipo de trabajo Distribución del equipo de trabajo 7 5 2 ◼ Criterios que implican juicio de valor I Oferta Técnica (25 puntos) Plan de trabajo y características de la Plataforma de Idiomas (máximo 18 puntos) • Dentro de este apartado se tendrán en cue",
+    "• Plan de trabajo (máximo 5 puntos) Se valorará si el plan de trabajo propuesto permite asegurar la consecución de los objetivos y por tanto el éxito del proyecto.",
+    "• Características técnicas y funcionales de los servicios ofertados, dentro de la plataforma Hiru (máximo 13 puntos) En este apartado se analiza si la propuesta que realiza el licitador se ajusta tanto en alcance como en profundidad a las necesidades marcadas, en cuanto al número de licencias y tipo, así como la calidad y requisitos de la solución",
+    "▪ Excelente = 5 puntos ▪ Buena = 3,75 puntos ▪ Media = 2,5 puntos ▪ Deficiente = 1,25 puntos Características técnicas y funcionales de la solución/producto ofertado (Total subcriterio:",
+    "▪ Excelente = 13 puntos ▪ Buena = 9,75 puntos ▪ Media = 6,5 puntos ▪ Deficiente = 3,25 puntos Se analizará para la valoración de este criterio el contenido de la propuesta en el apartado de Propuesta Técnica.",
+    "7 puntos) En este apartado se analiza y valorará la composición, dimensionamiento y organización del equipo de trabajo."
+   ],
+   "Fórmula del precio": [
+    "▪ Excelente = 5 puntos ▪ Buena = 3,75 puntos ▪ Media = 2,5 puntos ▪ Deficiente = 1,25 puntos",
+    "▪ Excelente = 2 puntos ▪ Buena = 1,5 puntos ▪ Media = 1 puntos ▪ Deficiente = =0,5 punto Se analizará para la valoración de este criterio el contenido de la propuesta en el apartado Equipo de Trabajo.",
+    "▪ A las ofertas cuyo precio (recogido en el “importe mensual ofertado sin IVA”) sea igual o superior a la media aritmética de todas las ofertas, se las puntuará de forma proporcional con respecto a la media aritmética del resto de ofertas (con un máximo de 65 puntos) 𝑃𝑥 =𝑃𝑚𝑎𝑥𝑖𝑛𝑓∗( 𝑂𝑚 𝑂𝑥 )"
+   ],
+   "Baja temeraria": [
+    "CRITERIO PUNTUACIÓN compromiso de emplear en la plantilla que ejecutará el contrato a un porcentaje de mujeres igual o superior al 40%, o, alternativamente, un porcentaje de mujeres un 15% superior al porcentaje medio recogido por sexo y rama de actividad en la última Encuesta de Población Activa 5 31.OFERTAS ANORMALMENTE BAJAS Parámetros y límites",
+    "◼ Anormalidad en coste/precio ☒ ▪ Con tres o más ofertas válidas, aquellas en que la oferta económica sea inferior en más de 20 unidades porcentuales a la media aritmética de todas las ofertas presentadas ▪ Con dos ofertas, cuando la de menor precio sea inferior a 20 unidades porcentuales respecto de la otra oferta."
+   ],
+   "Presentación": [
+    "PRESENTACIÓN DE PROPOSICIONES Y ADJUDICACIÓN 23.PRESENTACIÓN DE OFERTAS Las ofertas se presentarán exclusivamente a través de la aplicación de licitación electrónica de Gobierno Vasco, según lo dispuesto en las condiciones generales del presente pliego.",
+    "A estos efectos, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas.",
+    "A fin de plazo de presentación de ofertas, se procederá a la apertura por medios electrónicos en la plataforma de contratación de Euskadi."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "2026/10645",
+  "organo": "Ajuntament de Calonge i Sant Antoni",
+  "comunidad": "Cataluña",
+  "titulo": "Contractació per al subministrament per a la renovació de les llicències de la plataforma de ciberseguretat Cynet 360 AutoXDR.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/9623e9cc-7c0f-4cbd-9d34-eb7590fa689c/300960057",
+  "importe_sin_iva": 49270.0,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2026-12-18 23:59:59",
+  "cpv": [
+   "48730000",
+   "48760000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "59.616,70 € (Iva inclòs) DISTRIBUCIÓ FINANÇAMENT PER ANUALITATS Any Aplicació Import net %IVA Import IVA Import total 2026 42-9261-22799-01 16.770,00 € 21% 3.521,70 € 20.291,70 € 2027 42-9261-22799-01 16.250,00 € 21% 3.412,50 € 19.662,50 € 2028 42-9261-22799-01 16.250,00 € 21% 3.412,50 € 19.662,50 € TOTAL 42-9261-22799-01 49.270,00 € 21% 10.346,70 ",
+    "Estan excloses de l'obligació de facturar electrònicament a aquest Ajuntament les factures de fins a un import de 300,00 €, impostos inclosos, si es tracta de persones físiques.",
+    "Càlcul del pressupost Concepte Unitats Preu unitari anual Import total anual A) Subscripció solució programari Cynet 360 AutoXDR All-in-One (AiO) o la denominació comercial del fabricant, amb les funcionalitats NGAV, EPP, EDR/XDR, MDR 24x7, resposta automatitzada i tecnologia Deception 250 65,00 € 16.250,00 € TOTAL SUBSCRIPCIÓ SOL·LUCIÓ PROGRAMARI "
+   ],
+   "Duración y prórrogas": [
+    "59.124,00 € DISTRIBUCIÓ ANUALITATS VEC ANY VE prestació VE eventuals pròrrogues VE eventuals modificacions TOTAL 2026 16.770,00 € * 9.854,00 € 2027 16.250,00 € 2028 16.250,00 € TOTAL 49.270,00 € 9.854,00 € 59.124,00 € (*Aquesta quantitat és el resultat de sumar 1 any de prestació més 520 € en concepte de serveis professionals de formació, d’acord a",
+    "TERMINI DE DURADA DEL CONTRACTE SUBMINISTRAMENTS Durada del contracte La durada del contracte serà de tres (3) anys, sense possibilitat de pròrroga.",
+    "La durada del contracte s'estableix en tres (3) anys, atenent la naturalesa del subministrament de llicències de programari de ciberseguretat i les condicions habituals de comercialització i subscripció establertes pel fabricant."
+   ],
+   "Forma de pago": [
+    "El pagament del contracte es realitzarà mitjançant tres pagaments anuals, prèvia presentació de la factura corresponent, que haurà de ser conformada pel responsable del contracte.",
+    "El segon i tercer pagament es realitzaran a l'inici de cadascuna de les anualitats corresponents, prèvia presentació de la factura i conformitat del responsable del contracte.",
+    "A aquest efecte, haurà d'exigir-se, si cal, al contractista prova documental del compliment de les condicions especials d'execució indicades al Quadre de característiques que seran adjuntades a la factura corresponent al moment de la seva adopció o en el moment de la recepció final de les prestacions que constitueixen l’objecte contractual."
+   ],
+   "Criterios y puntos": [
+    "Proposta econòmica (fins a 90 punts) S’atorgaran 90 punts a la millor oferta econòmica.",
+    "L'oferta econòmica més baixa obtindrà la puntuació màxima de 90 punts i la resta es valoraran proporcionalment.",
+    "En el cas que tots els licitadors ofereixin el tipus de licitació, a cadascun li correspondrà la puntuació màxima de 90 punts en aquest criteri de valoració.",
+    "fins a 10 punts Es valorarà l'ampliació de les 8 hores de formació tècnica obligatòries establertes al Plec de prescripcions tècniques, sense cap cost addicional per a l'Ajuntament.",
+    "2,5 punts 4 hores addicionals :",
+    "7,5 punts 8 hores addicionals :"
+   ],
+   "Fórmula del precio": [
+    "- P = Puntuació de la proposta que es valora.",
+    "- Pof = Preu de l’oferta que es valora.",
+    "- Pmin = Preu menor de les ofertes presentades."
+   ],
+   "Baja temeraria": [
+    "Així mateix, rebutjarà les ofertes si comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclòs l’incompliment dels convenis col·lectius sectorials vigents, en aplicació del que estableix l’article 201"
+   ],
+   "Presentación": [
+    "En cas de fallida tècnica que impossibiliti l’ús de l’eina de Sobre Digital el darrer dia de presentació de les proposicions, l’òrgan de contractació ampliarà el termini de presentació de les mateixes el temps que es consideri imprescindible, modificant el termini de presentació d’ofertes;"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "2026/179-7016",
+  "organo": "Diputació de Lleida",
+  "comunidad": "Cataluña",
+  "titulo": "Servei de redacció de l’estratègia industrial compartida (Horitzó 2030) i el Pla d’Acció 2027-2028 de la demarcació de Lleida mitjançant la prestació dels serveis professionals necessaris per realitzar la diagnosi col·laborativa i l’estudi de viabilitat tècnica i econòmica de la disponibilitat d’una estratègia industrial pròpia del territori, i definir de forma col·laborativa, segons la metodologia de l’Agenda Compartida, una estratègia industrial a 2030 (eixos, objectius i línies d’acció), la seva cartera de projectes i actuacions i el full de ruta d’implementació, en forma de Plans d’acció bianuals.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/54a83601-c159-471e-ba76-89b3a8d4800c/300947829",
+  "importe_sin_iva": 48742.4,
+  "importe_con_iva": null,
+  "duracion": "5 meses",
+  "cierre": "2026-12-18 23:59:59",
+  "cpv": [
+   "71241000",
+   "72220000",
+   "79311400",
+   "79411000",
+   "79411100",
+   "79419000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "DOCUMENT IDENTIFICADORS ESTATSIGNATURESALTRES DADES 3 El valor estimat del contracte per a determinar el procediment d’adjudicació, la publicitat i la competència de l’òrgan de contractació, calculant la seva durada, d’acord amb l'article 101 de la LCSP 2017, és 48.742,40 €, IVA exclòs, d´acord amb el següent desglossament:",
+    "- Una declaració responsable que contingui la relació dels principals contractes de serveis realitzats en els últims tres anys de la mateixa o similar naturalesa que els que constitueixen l’objecte del contracte, l’import anual acumulat dels quals, l’any de més execució, sigui igual o superior al 70 % del valor estimat del contracte – 34.119,68 €."
+   ],
+   "Duración y prórrogas": [
+    "El contracte es podrà prorrogar si així s’ha previst en l’apartat D del quadre de característiques.",
+    "La pròrroga no es produirà, en cap cas, per acord tàcit de les parts."
+   ],
+   "Criterios y puntos": [
+    "La puntuació màxima total serà de 100 punts, distribuïts de la manera següent:",
+    "RESUM PUNTUACIÓ Criteris de valoració automàtica 65 punts Oferta econòmica 35 punts Treball de camp i contrast territorial reforçat 10 punts Millora dels lliurables i reutilització dels resultats 10 punts Temps de resposta a esmenes i retorns de la Diputació de Lleida 10 punts Criteris sotmesos a judici de valor 35 punts Metodologia i enfocament tè",
+    "S’estableix com a llindar mínim de qualitat l’obtenció de 17,5 punts en la proposta avaluable amb criteris sotmesos a judici de valor.",
+    "Les ofertes que no obtinguin un mínim de 17,5 punts, seran excloses de la licitació en estimar-se qualitativa i tècnicament insuficients.",
+    "Criteris quantificables de forma automàtica Oferta econòmica (fins 35 punts) L’oferta econòmica es valorarà amb un màxim de 35 punts, aplicant-se la puntuació de manera proporcional en funció del cost total (sense IVA).",
+    "S’atorgarà la puntuació corresponent segons el pes específic que li correspon dins dels 35 punts totals."
+   ],
+   "Fórmula del precio": [
+    "(VEC (48.742,40 €) x 1,5= 73.113,60 €).",
+    "Pv = Puntuació obtinguda per l’oferta a valorar.",
+    "Ov = Oferta a valorar Om = Millor oferta IL = Preu base del servei de licitació."
+   ],
+   "Baja temeraria": [
+    "Primera.- En cas que només hi hagi una oferta, es considerarà oferta anormalment baixa si la proposta econòmica és un 25% inferior al pressupost de licitació.",
+    "Serà oferta anormalment baixa quan la puntuació obtinguda per la licitadora superi en un 2,77% la puntuació de la mitjana de les ofertes en els criteris descrits.",
+    "Així mateix, rebutjarà les ofertes si comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclòs l’incompliment dels convenis col·lectius sectorials vigents, en aplicació del que estableix l’article 201"
+   ],
+   "Presentación": [
+    "En cas de fallida tècnica que impossibiliti l’ús de l’eina de Sobre Digital el darrer dia de presentació de les proposicions, l’òrgan de contractació ampliarà el termini de presentació de les mateixes el temps que es consideri imprescindible, modificant el termini de presentació d’ofertes, publicant a la Plataforma de Serveis de Contractació Públic"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "AT26285",
+  "organo": "Reus Serveis Municipals, S.A.",
+  "comunidad": "Cataluña",
+  "titulo": "L'objecte és la contractació d’un software de gestió documental (plataforma) que permeti gestionar tota la documentació en matèria de PRL d’aquelles empreses que desenvolupen activitats a les instal·lacions d’Aigües de Reus, d’acord al que preveu RD 171/2004 pel que es desenvolupa l’article 24 de la Llei 31/1995 de Prevenció de Riscos Laborals en matèria de Coordinació d’Activitats Empresarials.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/a0d96cd7-053d-4792-a0ee-2b28d53c1f15/300959632",
+  "importe_sin_iva": 58917.31,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2026-12-18 14:00:00",
+  "cpv": [
+   "72212311"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "Concepte Preu anual estimat Pressupost base licitació Servei software/plataforma i API 11.552,06 € 34.656,19 € Servei validació documentació 8.087,04 € 24.261,12 € TOTAL 19.639,10 € 58.917,31 € B2.",
+    "Pressupost base de licitació El pressupost base de licitació ascendeix a la quantitat de 71.289,95 € (setanta-un mil dos-cents vuitanta-nou euros), IVA inclòs.",
+    "Plec de clàusules administratives per la contractació del servei de software de gestió documental (AT26285) 6 Pressupost base 1r ANY Pressupost base 2n ANY Pressupost base 3r ANY Pressupost base licitació (SENSE IVA) Pressupost base licitació (AMB IVA) 19.639,10 € 19.639,10 € 19.639,10 € 58.917,31 € 71.289,95 € B3."
+   ],
+   "Forma de pago": [
+    "Les factures seran verificades i conformades per Aigües de Reus dins d’un termini màxim de 30 dies, i s’abonaran en un termini de 60 dies a comptar des de la data de la seva presentació a les dependències d’Aigües de Reus , prèvia conformitat del departament a qui correspongui el control d’aquest servei i la seva facturació - mitjançant transferènc"
+   ],
+   "Criterios y puntos": [
+    "Oferta econòmica Fins a 90 punts 2.",
+    "Millores del servei Fins a 10 punts TOTAL 100 punts 1.",
+    "Fins a 90 punts, total de la prima oferta;",
+    "Fins a 10 punts Es puntuarà per cada funció addicional de l’aplicatiu que s’ofereixi dins el preu ofert, fins a un màxim de 10 punts:",
+    "- Mòdul de control d’accessos  2 punts - Mòdul de Gestió d’homologació de proveïdors  2 punts - Recursos il·limitats  3 punts",
+    "Plec de clàusules administratives per la contractació del servei de software de gestió documental (AT26285) 9 - Augment del nombre d’empreses externes  A raó d’1 punt per cada grup de 50 empreses més (màx 3 punts) Criteris de desempat En cas d’igualació de propostes, els criteris de desempat seran, per ordre de prelació els següents:"
+   ],
+   "Fórmula del precio": [
+    "Es valorarà una baixa respecte al preu base de licitació anual, assignant la màxima puntuació a la millor oferta, que serà aquella que contingui la baixa més gran respecte al preu de licitació, i a la resta d’ofertes se’ls assignarà una puntuació d’acord amb la següent fórmula:",
+    "𝑃𝑃𝐸𝐸 = 90 × �1 − �𝑂𝑂𝑣𝑣 − 𝑂𝑂𝑚𝑚 𝐼𝐼𝐼𝐼 �� PE = Puntuació econòmica IL = Preu base licitació (58.917,31 € IVA exclòs) Ov = Oferta que es valora Om = Millor oferta (oferta més baixa pels tres anys IVA exclòs) 2."
+   ],
+   "Baja temeraria": [
+    "En qualsevol cas, es considerarà desproporcionada la baixa superior a 25 unitats percentuals.",
+    "Plec de clàusules administratives per la contractació del servei de software de gestió documental (AT26285) 24 rebutjarà les ofertes si comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclòs l’incom"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "OTU/2026/485",
+  "organo": "Ajuntament de Sabadell",
+  "comunidad": "Cataluña",
+  "titulo": "L'objecte del contracte és la renovació i nova subscripció de llicències AEC per tal de dibuixar, modelar i mesurar els projectes que s’elaboren des del Servei d'Obres Públiques, Parcs i Jardins, les quals es van contractar l’any 2019 i 2023.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/a40f6a49-fefe-456b-acbc-fedefc963596/300958434",
+  "importe_sin_iva": 46478.88,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2026-12-18 23:59:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Duración y prórrogas": [
+    "Si el contracte preveu una o vàries pròrrogues, aquestes s’acordaran per part de l’òrgan de contractació i seran obligatòries per al contractista, sempre que el seu preavís es produeixi almenys amb 2 mesos d’antelació a la finalització del termini de durada del contracte.",
+    "Les pròrrogues previstes en aquest plec no són d’obligat exercici per part de l’òrgan de contractació.",
+    "2.- DURADA La durada del contracte és de 3 anys."
+   ],
+   "Forma de pago": [
+    "El contractista ha de presentar la factura davant el registre administratiu corresponent en el termini de 30 dies des de l’entrega dels béns, indicant de forma clara en la factura la data o període en que es va realitzar l’efectiva prestació.",
+    "L’Ajuntament aprovarà la factura dins dels 30 dies següents a la data en que s’hagi presentat i abonarà el preu dins dels 30 dies següents a la data d’aprovació de la factura.",
+    "No obstant, si l’Ajuntament rep la factura amb posterioritat a la data de la recepció, el termini de 30 dies començarà a comptar des de la correcta presentació pel contractista de la factura, conforme al previst a l’article 210 de la LCSP."
+   ],
+   "Criterios y puntos": [
+    "Baixa econòmica (puntuació màxima fins a 100 punts):"
+   ],
+   "Presentación": [
+    "És important que les empreses licitadores verifiquin amb antelació suficient els requisits tècnics del portal per a la presentació de proposicions a través de la plataforma PIXELWARE:"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "2026KOES0041",
+  "organo": "IZFE - Sociedad Foral de Servicios Informáticos-Dirección General",
+  "comunidad": "País Vasco",
+  "titulo": "Mantenimiento y soporte del producto Easyvista Service Manager / Service Apps",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768221/es_doc/index.html",
+  "importe_sin_iva": 48000.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-18 13:00:00",
+  "cpv": [
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "2026CONTR007",
+  "organo": "Agencia de Desarrollo del Bidasoa, S.A.-Consejo de Administración",
+  "comunidad": "País Vasco",
+  "titulo": "Contratación de los servicios de consultoría especializada para el desarrollo del programa Bidasoa Digitala para la Agencia de Desarrollo del Bidasoa, S.A. (Bidasoa activa - Bidasoa bizirik).",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762225/es_doc/index.html",
+  "importe_sin_iva": 45000.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-10 23:59:00",
+  "cpv": [
+   "72000000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Forma de pago": [
+    "ABONO DEL PRECIO El precio del contrato se abonará anualmente en la siguiente forma:",
+    "se realizará, previa presentación de facturas expedidas por la empresa contratista de conformidad con lo dispuesto en los Pliegos de Cláusulas Administrativas Particulares y mediante transferencia bancaria.",
+    "Bidasoa activa abonará el precio por los servicios prestados dentro de los 30 días naturales siguientes a la fecha de expedición por la empresa contratista de las correspondientes facturas, siempre que se haya emitido el visto bueno de la persona responsable del Contrato."
+   ],
+   "Criterios y puntos": [
+    "Se valorará la experiencia a partir del tercer proyecto, a razón de 1 punto por cada proyecto en los que se acredite labores y funciones de dirección de proyectos, con un máximo de 2 puntos.",
+    "Se valorará la experiencia a partir del tercer proyecto, a razón de 1 punto por cada proyecto en los que se acredite la participación del personal adscrito a la ejecución del contrato, con un máximo de 8 puntos y un máximo de 4 puntos por persona.",
+    "- Propuesta de organización, roles del equipo de trabajo, coordinación y planificación empresarial para la prestación de los servicios, incluyendo las correspondientes fases y cronograma, hasta un máximo de 5 puntos."
+   ],
+   "Fórmula del precio": [
+    "La puntuación del resto de ofertas se hará proporcionalmente, conforme a la fórmula matemática que se describe a continuación, hasta llegar a los cero puntos en el caso de que la oferta iguale el tipo de licitación."
+   ],
+   "Presentación": [
+    "La presentación de ofertas se realizará por medios electrónicos a través de la aplicación denominada SISTEMA DE LICITACIÓN ELECTRÓNICA ubicada en la PLATAFORMA CONTRATACIÓN PÚBLICA EN EUSKADI SISTEMA DE LICITACIÓN ELECTRÓNICA.",
+    "APERTURA DE PROPOSICIONES Y ADJUDICACIÓN Concluido el plazo de presentación de proposiciones se procederá a la apertura electrónica y calificación de la documentación presentada por las personas licitadoras en los términos de la LCSP."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "AZPILUR19/2026",
+  "organo": "AZPILUR EUSKADI, S.A.M.P.-Consejo de Administración",
+  "comunidad": "País Vasco",
+  "titulo": "Contrato de Suministro de Licencias Autodesk.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768148/es_doc/index.html",
+  "importe_sin_iva": 19200.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2027-01-12 13:00:00",
+  "cpv": [
+   "48300000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presentación": [
+    "Presentación de las proposiciones 11.1 Lugar y plazo Los licitadores presentarán sus proposiciones electrónicamente a través de la Plataforma de Contratación del Sector Público de Euskadi y tendrán de plazo hasta la fecha y hora que se indican en el punto 14 de la carátula.",
+    "11.2 Medios de tramitación electrónicos Salvo que en punto 29 de la carátula se indique que es posible tramitar el procedimiento de adjudicación del contrato por medios no electrónicos, la presentación de ofertas se realizará por medios electrónicos a través de la aplicación denominada SISTEMA DE LICITACIÓN ELECTRÓNICA ubicada en KONTRATAZIO PUBLIK"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "EJIE-2026-147",
+  "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+  "comunidad": "País Vasco",
+  "titulo": "Mantenimiento licencias SolmicroERP_URA_2027_2029",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso764614/es_doc/index.html",
+  "importe_sin_iva": 13095.0,
+  "importe_con_iva": null,
+  "duracion": "36 meses",
+  "cierre": "2026-12-03 10:00:00",
+  "cpv": [
+   "48440000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "No aplica ☐ 9.SUBROGACIÓN DE LAS RELACIONES LABORALES ◼ No se contempla ☒ ◼ Se contempla ☐ Categoría Fecha antigüedad Fecha de nacimiento Tipo de contrato Centro 10.PRESUPUESTO Y VALOR ESTIMADO PRESUPUESTO El presupuesto máximo para este contrato sin I.V.A Trece mil noventa y cinco euros 13.095,00 € El presupuesto base de licitación para este contr",
+    "13.095,00 € Modificaciones previstas N/A Prórrogas Importe máximo N/A Primas o pagos a licitadores N/A VALOR ESTIMADO Trece mil noventa y cinco euros sin I.V.A.",
+    "13.095,00 € (Las ofertas no pueden superar los importes indicados como máximos, puesto que quedarían excluidas) ◼ Autorización del gasto:"
+   ],
+   "Duración y prórrogas": [
+    "El plazo de duración del contrato es de treinta y seis (36) meses desde la formalización del mismo."
+   ],
+   "Forma de pago": [
+    "PCP- Abierto-Simplificado y simplif-PMCE-005.2 Página 76 de 139 • En el momento de expedirse la factura o con la recepción o aceptación de los servicios o suministros, o la aceptación de la certificación de obra.",
+    "La contratista deberá abonar las facturas en el plazo fijado de conformidad con lo previsto en el apartado 2."
+   ],
+   "Criterios y puntos": [
+    "Para la evaluación de las propuestas se establece un criterio de ponderación con una puntuación máxima de 100 puntos."
+   ],
+   "Fórmula del precio": [
+    "PCP- Abierto-Simplificado y simplif-PMCE-005.2 Página 33 de 139 • Pi = puntuación obtenida por la oferta que se valora.",
+    "• Omin = importe de la oferta económica válida de menor precio.",
+    "• Oi = importe de la oferta económica que se valora."
+   ],
+   "Baja temeraria": [
+    "◼ Anormalidad en coste/precio ☐ ▪ Con tres o más ofertas válidas, aquellas en que la oferta económica sea inferior en más de 20 unidades porcentuales a la media aritmética de todas las ofertas presentadas ▪ Con dos ofertas, cuando la de menor precio sea inferior a 20 unidades porcentuales respecto de la otra oferta."
+   ],
+   "Presentación": [
+    "PRESENTACIÓN DE PROPOSICIONES Y ADJUDICACIÓN 23.PRESENTACIÓN DE OFERTAS Las ofertas se presentarán exclusivamente a través de la aplicación de licitación electrónica de Gobierno Vasco, según lo dispuesto en las condiciones generales del presente pliego.",
+    "A estos efectos, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas.",
+    "A fin de plazo de presentación de ofertas, se procederá a la apertura por medios electrónicos en la plataforma de contratación de Euskadi."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "595K",
+  "organo": "Ayuntamiento de Azpeitia-Alcaldía",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio de migración de la información histórica de lotus notes/domino y desarrollo e implantación de una plataforma web para su consulta",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744273/es_doc/index.html",
+  "importe_sin_iva": 33000.0,
+  "importe_con_iva": null,
+  "duracion": "4 años",
+  "cierre": "2026-10-21 23:59:00",
+  "cpv": [
+   "72311100"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Duración y prórrogas": [
+    "2.- El contrato podrá ser prorrogado si así se prevé en el apartado 9 del cuadro de características, siendo la prórroga obligatoria para la contratista en los términos previstos en el artículo 29 de la LCSP."
+   ],
+   "Forma de pago": [
+    "44.- Abonos al contratista 1.- El pago del servicio se efectuará una vez sea entregado y recibido de conformidad, previa presentación de facturas o documento equivalente, certificaciones si son entregas parciales y acta de recepción cuando proceda.",
+    "A tal efecto, la contratista deberá presentar la factura en el plazo de 30 días naturales desde la fecha de la entrega.",
+    "5.- En todo caso, si la empresa contratista incumpliera el plazo de 30 días naturales para presentar la factura ante el registro administrativo, el devengo de intereses no se iniciará hasta transcurridos 30 días naturales desde la fecha de presentación de la factura en el registro correspondiente, sin que la Administración haya aprobado la conformi"
+   ],
+   "Criterios y puntos": [
+    "La oferta que iguale el precio máximo de licitación obtendrá 0 puntos.",
+    "Nivel acreditado Puntuación Marcar la opción propuesta B2 o equivalente 0 puntos ☐ C1 o equivalente 10 puntos ☐ C2 o equivalente 15 puntos ☐ 1.3.",
+    "57 Se valorará con 5 puntos el compromiso de formar a la plantilla que ejecute el contrato con un mínimo de 5 horas anuales de formación en materia de igualdad de mujeres y hombres."
+   ],
+   "Fórmula del precio": [
+    "Puntuación = 31 × {(PML – PO) / (PML – POMV)}."
+   ],
+   "Presentación": [
+    "16.- Presentación de proposiciones 1.- Las proposiciones se presentarán a través de la plataforma de licitación electrónica www.contratacion.euskadi.eus en el plazo señalado en el anuncio de licitación publicado en el perfil de contratante y en el Diario Oficial de la Unión Europa (DOUE) para los contratos sujetos a regulación armonizada.",
+    "25.- Apertura y examen de las proposiciones 25.1.- Apertura de los sobres o archivos electrónicos nº UNO y calificación de la documentación administrativa 1.- Concluido el plazo de presentación de proposiciones, la mesa de contratación procederá a la apertura y calificación de la documentación administrativa presentada por las licitadoras, en tiemp"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "SA-2027-12",
+  "organo": "Departament de Salut",
+  "comunidad": "Cataluña",
+  "titulo": "Servei informàtic LIMS_L'objecte d'aquesta contractació són els serveis d'allotjament, de manteniment i suport en la resolució d'incidències funcionals, de millora contínua amb reconfiguració d'arxius mestres i funcionalitats, de gestió de dades i extracció d'informació \"ad hoc\" del sistema de tractament de les dades analítiques dels programes de vigilància i control de Protecció de la Salut.\nAquest sistema està basat en l'aplicació Oralims 2000i, que és la que suporta la gestió interna de la xarxa de laboratoris de salut pública de Catalunya i al mateix temps comunica els sistemes de la informació dels laboratoris directament amb el sistema d'informació de Protecció de la Salut (SIAPS).",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/0f479df5-ad07-4713-a39c-f13e06b0aa1e/300959489",
+  "importe_sin_iva": 33226.25,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-18 23:59:59",
+  "cpv": [
+   "72700000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Duración y prórrogas": [
+    "Procediment simplificat 7 4.2 El contracte es podrà prorrogar si així s’ha previst en l’apartat D.2 del quadre de característiques.",
+    "La pròrroga no es produirà, en cap cas, per acord tàcit de les parts.",
+    "En aquest cas, atesa la naturalesa imprevisible d’aquesta pròrroga, l’aplicació de la qual no deriva de la voluntat de l’òrgan de contractació, la mateixa no es prendre en consideració a l’hora de fixar el valor estimat, ni serà d’aplicació l’obligació de preavís esmentada anteriorment."
+   ],
+   "Forma de pago": [
+    "El Servei de Serveis Analítics donarà conformitat a la factura rebuda, una vegada revisat i aprovat l’informe facilitat.",
+    "Aquesta certificació de conformitat serà requisit previ per al pagament de la factura.",
+    "Les factures hauran de ser incorporades al sistema de facturació de la Generalitat de Catalunya (eFactura) en el termini dels 30 dies posteriors a la realització del servei."
+   ],
+   "Baja temeraria": [
+    "Així mateix, rebutjarà les ofertes si comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclòs l’incompliment dels convenis col·lectius sectorials vigents, en aplicació del que estableix l’article 201",
+    "17.9 En cas que l’oferta de l’empresa adjudicatària hagués estat incursa en presumpció d’anormalitat, a més de la garantía definitiva, s’haurà de presentar una garantia complementària de fins un 5% del preu final ofert per l’empresa licitadora que va presentar la millor oferta, exclòs I’IVA, de manera que la garantia total pugui ser de fins el 10 %"
+   ],
+   "Presentación": [
+    "En cas de fallida tècnica que impossibiliti l’ús de l’eina de Sobre Digital el darrer dia de presentació de les proposicions, l’òrgan de contractació ampliarà el termini de presentació de les mateixes el temps que es consideri imprescindible, modificant el termini de presentació d’ofertes;"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-03",
+  "expediente": "84/26",
+  "organo": "Instituto Foral de Bienestar Social-Dirección-Gerencia",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio de preparación material y digitalización de documentación para la aplicación ayudas-IFBS.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767727/es_doc/index.html",
+  "importe_sin_iva": 19800.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-21 23:59:00",
+  "cpv": [
+   "72312000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Forma de pago": [
+    "En cumplimiento de lo previsto en el Decreto Foral 67/2014 de 30 de diciembre por el que se crea el Registro Contable de Facturas de la Administración Foral y se aprueba el procedimiento",
+    "Facturación mensual La facturación será mensual y se aplicará el precio unitario adjudicado a las páginas realizadas y aceptadas durante el período, según las siguientes condiciones:"
+   ],
+   "Criterios y puntos": [
+    "• Resolución mínima ordinaria de 200 puntos por pulgada, sin perjuicio de utilizar una resolución superior cuando resulte necesaria para asegurar la legibilidad."
+   ],
+   "Presentación": [
+    "La presentación de proposiciones y solicitudes de participación se llevará a cabo utilizando dicho sistema de licitación y contratación electrónicas, de acuerdo con las instrucciones que se contienen en el Anexo XIII, y podrá realizarse hasta el último día del plazo señalado en el apartado I) del Cuadro de Características.",
+    "En el caso de que, por cumplirse alguno de los supuestos señalados en la disposición adicional decimoquinta de la LCSP, no sea obligada la utilización de medios electrónicos para la presentación de proposiciones y solicitudes de participación, la documentación deberá presentarse en el Registro General de la Administración contratante, situado en el",
+    "En el caso de que, por cumplirse alguno de los supuestos señalados en la disposición adicional decimoquinta de la LCSP, no sea obligada la utilización de medios electrónicos para la presentación de proposiciones y solicitudes de participación, adjudicado el contrato y transcurridos los plazos para la interposición de recursos sin que se hayan inter"
+   ]
+  }
+ }
+]
