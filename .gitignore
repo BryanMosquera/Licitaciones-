@@ -1,0 +1,9 @@
+# Entorno virtual de Python
+.venv/
+__pycache__/
+
+# Datos descargados (pesan mucho y se regeneran al ejecutar el script)
+resultado/
+
+# macOS
+.DS_Store

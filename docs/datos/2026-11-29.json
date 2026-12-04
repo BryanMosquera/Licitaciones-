@@ -1,0 +1,47 @@
+[
+ {
+  "publicada": "2026-11-29",
+  "expediente": "2026/SP03038000/00003276E",
+  "organo": "Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias",
+  "comunidad": "Madrid",
+  "titulo": "Acuerdo Marco para el suministro de sistemas de simulación para la instrucción y el adiestramiento táctico de la UME",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nvy5Rq5xChq8ebB%2FXTwy0A%3D%3D",
+  "importe_sin_iva": 0.0,
+  "importe_con_iva": 0.0,
+  "duracion": "4 años",
+  "cierre": "2026-12-28 10:00:00",
+  "cpv": [
+   "34150000",
+   "34740000",
+   "34741400",
+   "34741500",
+   "38970000",
+   "72212500",
+   "72212510",
+   "72212514",
+   "72212517",
+   "72212520",
+   "72212700"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-29",
+  "expediente": "8501/2026",
+  "organo": "Alcaldia del Ayuntamiento de Fuente Obejuna",
+  "comunidad": "Andalucía",
+  "titulo": "Es objeto de este contrato  prestación del servicio de poda de árboles y de aplicación de herbicidas para el mantenimiento de viarios, parques y zonas verdes del excelentísimo ayuntamiento de Fuente Obejuna y aldeas subvencionado    por la Excelentísima Diputación de Córdoba a través del Plan Provincial Diputación Invierte , de Reactivación Económica 2026",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WAnnZdDusXsl5NjlNci%2BtA%3D%3D",
+  "importe_sin_iva": 38755.6,
+  "importe_con_iva": 46894.28,
+  "duracion": "6 meses",
+  "cierre": "2026-12-15 23:59:00",
+  "cpv": [
+   "77211400",
+   "77231200"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ }
+]

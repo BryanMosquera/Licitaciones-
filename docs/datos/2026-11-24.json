@@ -1,0 +1,590 @@
+[
+ {
+  "publicada": "2026-11-24",
+  "expediente": "LIC_000014/2026",
+  "organo": "Consejería Delegada de Servicios Informáticos Local de Menorca, S.A.",
+  "comunidad": "Illes Balears",
+  "titulo": "Subministrament d´equipament informàtic i llicència d´Autocad LT.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D",
+  "importe_sin_iva": 15185.56,
+  "importe_con_iva": 18374.53,
+  "duracion": "14 días",
+  "cierre": "2026-12-09 23:59:00",
+  "cpv": [
+   "30200000",
+   "30213100",
+   "30213300",
+   "30230000",
+   "30237400",
+   "32420000",
+   "32522000",
+   "48000000",
+   "72268000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "DIVUIT MIL TRES-CENTS SETANTA-QUATRE EUROS AMB CINQUANTA-TRES CÈNTIMS (18.374,53 €) IMPORT SENSE IVA IVA (21%) IMPORT IVA INCLÒS LOT 1 11.570,24 € 2.429,75 € 13.999,99 € LOT 2 1.630,00 € 342,30 € 1.972,30 € LOT 3 124,00 € 26,04 € 150,04 € LOT 4 1.500,00 € 315,00 € 1.815,00 € LOT 5 41,32 € 8,68 € 50,00 € LOT 6 100,00 € 21,00 € 121,00 € LOT 7 220,00 ",
+    "3.2 Valor estimat QUINZE MIL CENT VUITANTA-CINC EUROS AMB CINQUANTA-SIS CÈNTIMS (15.185,56 €) IVA EXCLÒS La distribució del valor estimat del contracte és la següent:",
+    "MECANISMES D'IMPUGNACIÓ En la mesura que aquest contracte NO té un valor estimat superior a 100.000,00 euros, els actes qualificats indicats a l'article 44 de la LCSP poden ser objecte de:"
+   ],
+   "Duración y prórrogas": [
+    "1 LOT 1 (vigència inicial contracte) 11.570,24 € LOT 1 (eventuals pròrrogues) NO APLICA LOT 1 (modificacions) NO APLICA 2 LOT 2 (vigència inicial contracte) 1.630,00 € LOT 2 (eventuals pròrrogues) NO APLICA LOT 2 (modificacions) NO APLICA 3 LOT 3 (vigència inicial contracte) 124,00 € LOT 3 (eventuals pròrrogues) NO APLICA LOT 3 (modificacions) NO A"
+   ],
+   "Forma de pago": [
+    "CRITERIS DE FACTURACIÓ I PAGAMENT Termini màxim de trenta (30) dies naturals des de l’entrega del subministrament de cada lot."
+   ],
+   "Criterios y puntos": [
+    "Rendiment igual o superior al d'un processador Intel Core Ultra 5 de gamma H (sèrie 225H / 235H o superior, llançat a partir de 2025) o processador equivalent d'arquitectura x86-64 que assoleixi una puntuació mínima de 21.000 punts en l'índex global multinucli “CPU Mark” de la plataforma pública PassMark Software (www.cpubenchmark.net) a la data de"
+   ],
+   "Fórmula del precio": [
+    "Puntuació = 100 × (preu de licitació − oferta del licitador) / (preu de licitació − oferta més baixa) Tots els preus que s’inclouran en l'equació han de ser amb tots els conceptes inclosos, excepte l’IVA."
+   ],
+   "Baja temeraria": [
+    "OFERTES ANORMALMENT BAIXES A l'efecte de qualificar les ofertes que continguin possibles valors anormals o desproporcionats, s’estarà expressament, en funció del nombre d’ofertes presentades, als criteris establerts a l’article 85 del Reial Decret 1098/2001, de 12 d’octubre, pel qual s’aprova el Reglament general de la Llei de Contractes de les Adm",
+    "L’Òrgan de contractació rebutjarà l’oferta si comprova que és anormalment baixa, perquè es vulnera la normativa sobre subcontractació o no es compleix amb les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclosos els convenis col·lectius sectorials vigents d'acord amb l'article 149.4 de la LCSP."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "2026-065",
+  "organo": "Gerencia Calviá 2000",
+  "comunidad": "Illes Balears",
+  "titulo": "Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+  "importe_sin_iva": 60450.0,
+  "importe_con_iva": 73144.5,
+  "duracion": "3 años",
+  "cierre": "2026-12-09 23:59:00",
+  "cpv": [
+   "48000000",
+   "48450000",
+   "48900000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "60.450,00 € Presupuesto máximo / indicativo para la duración inicial (IVA excluido) IVA:",
+    "60.450,00 € Valor estimado de los lotes:"
+   ],
+   "Duración y prórrogas": [
+    "DURACIÓN El plazo máximo para llevar a cabo el proceso de migración y puesta en funcionamiento de la solución será de un máximo de 30 días naturales desde el inicio del contrato.",
+    "El contrato tendrá una duración de 3 años."
+   ],
+   "Forma de pago": [
+    "El contratista deberá presentar la factura mensualmente en el registro de CALVIÀ 2000, en la dirección de correo electrónico facturas@calvia2000.es, en el plazo de treinta (30) días desde la fecha de ENTREGA EFECTIVA de las mercancías."
+   ],
+   "Criterios y puntos": [
+    "Valoración económica (Hasta 80 puntos) (OfM / OfP) x PUN PUN:",
+    "Criterios evaluables mediante juicios de valor (hasta 20 puntos).",
+    "Excelente — 100 % de los puntos (4,0 puntos):",
+    "Buena — 75 % de los puntos (3,0 puntos):",
+    "A07251895 Suficiente — 50 % de los puntos (2,0 puntos):",
+    "No realizada o inadecuada — 0 % de los puntos (0,0 puntos):"
+   ],
+   "Presentación": [
+    "PRESENTACIÓN DE PROPOSICIONES Forma de presentación (cláusula 12.1) ☒Licitación electrónica ☐Licitación electrónica parcial.",
+    "☐Licitación no electrónica Fecha límite de presentación Procedimiento abierto / abierto simplificado:",
+    "contratacion@calvia2000.es Plazo para solicitar información adicional sobre los pliegos y otra documentación (cláusula 12.4) Hasta dos días hábiles antes de la finalización del plazo de presentación de ofertas indicado en la Plataforma de Contratación del Sector Público."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "2026CONTRA000112",
+  "organo": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+  "comunidad": "Andalucía",
+  "titulo": "La  adquisición de tres licencias de Autodesk Architecture, Engineering and Construcction Collection, para el departamento de Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho periodo.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D",
+  "importe_sin_iva": 33600.0,
+  "importe_con_iva": 40656.0,
+  "duracion": "3 años",
+  "cierre": "2026-12-09 23:59:00",
+  "cpv": [
+   "48321000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "El presupuesto base de licitación es de CUARENTA MIL SEISCIENTOS CINCUENTA Y SEIS EUROS (40.656,00 €), de los cuales TREINTA Y TRES MIL SEISCIENTOS EUROS (33.600,00 €) corresponden a la base imponible y SIETE MIL CINCUENTA Y SEIS EUROS (7.056,00 €) corresponden al 21% de I.V.A.",
+    "PARA EL SUMINISTRO DE SUSCRIPCION DE LICENCIAS DE SOFTWARE CAD 3/4 4.-PRESUPUESTO El importe máximo de licitación es de CUARENTA MIL SEISCIENTOS CINCUENTA Y SEIS EUROS (40.656,00 €), de los cuales TREINTA Y TRES MIL SEISCIENTOS EUROS (33.600,00 €) corresponden a la base imponible y SIETE MIL CINCUENTA Y SEIS EUROS (7.056,00 €) corresponden al 21% d"
+   ],
+   "Duración y prórrogas": [
+    "La duración será de 36 meses a contar desde la formalización del contrato, sin posibilidad de prórroga.",
+    "8.-DURACIÓN DEL CONTRATO La duración estimada del contrato es de TRES (3) AÑOS, y comprenderá el periodo del 1 de Febrero de 2027 al 31 de enero de 2030, ambos incluidos."
+   ],
+   "Forma de pago": [
+    "Derechos y Obligaciones de las Partes 21.1 Abonos al contratista El pago de los suministros efectivamente entregados y formalmente recibidos por el Ayuntamiento se efectuará previa presentación de factura debidamente conformada, y Acta de Recepción cuando proceda.",
+    "El pago del precio correspondiente al servicio de soporte y mantenimiento anual se abonará al término de cada período.",
+    "En la factura se incluirán, además de los datos y requisitos establecidos en el Real Decreto 1619/2012, de 30 de noviembre, por el que se aprueba el Reglamento por el que se regulan las obligaciones de facturación, los siguientes extremos previstos en el apartado segundo de la Disposición adicional trigésimo segunda de la Ley 9/2017, de 8 de noviem"
+   ],
+   "Criterios y puntos": [
+    "100 puntos Fórmula para el cálculo:",
+    "- 100 Puntos a la oferta más baja de las admitidas.",
+    "Pmax= Puntuación máxima (100 puntos)."
+   ],
+   "Fórmula del precio": [
+    "DE DEPORTES Y CONTRATACIÓN - 12/11/2026 CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y FUNCION PUBLICA,L=Madrid,C=ES - 12/11/2026 11:21:19 EXPEDIENTE::",
+    "DE DEPORTES Y CONTRATACIÓN - 12/11/2026 CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y FUNCION PUBLICA,L=Madrid,C=ES - 12/11/2026 11:21:19 EXPEDIENTE::",
+    "DE DEPORTES Y CONTRATACIÓN - 12/11/2026 CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y FUNCION PUBLICA,L=Madrid,C=ES - 12/11/2026 11:21:19 EXPEDIENTE::"
+   ],
+   "Presentación": [
+    "efectos, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas.",
+    "-Volumen anual de negocios referido al mejor ejercicio dentro de los tres últimos disponibles en función de las fechas de constitución o de inicio de actividades del empresario y de presentación de las ofertas debiendo ser igual o superior dicho volumen anual de negocios a la cantidad de 33.600 euros, correspondientes al valor estimado del contrato",
+    "9.2 Lugar y plazo de presentación de ofertas La presente licitación tiene carácter electrónico."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "26/ANT/59252",
+  "organo": "Rectorado de la Universidad de Sevilla",
+  "comunidad": "Andalucía",
+  "titulo": "Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de Sevilla.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D",
+  "importe_sin_iva": 21098.0,
+  "importe_con_iva": 25528.58,
+  "duracion": "10 meses",
+  "cierre": "2026-12-10 18:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Forma de pago": [
+    "El pago del precio se realizará de una sola vez o parcialmente, expidiéndose por el contratista las facturas correspondientes, previa comprobación de cantidades y calidades y recepción de conformidad."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "310/26",
+  "organo": "Junta de Gobierno del Ayuntamiento de Santander",
+  "comunidad": "Cantabria",
+  "titulo": "Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+  "importe_sin_iva": 23170.0,
+  "importe_con_iva": 28035.7,
+  "duracion": "36 meses",
+  "cierre": "2026-12-10 23:59:00",
+  "cpv": [
+   "48218000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Forma de pago": [
+    "El adjudicatario tiene derecho al abono del precio de los suministros efectivamente entregados y formalmente recibidos de conformidad por la Administración con arreglo a las condiciones establecida en el contrato.",
+    "Los abonos tienen el concepto de pagos a cuenta sujetos a las rectificaciones y variaciones que se produzcan en la medición final y sin suponer en forma alguna, aprobación y recepción de los trabajos que comprenden."
+   ],
+   "Fórmula del precio": [
+    "En caso de que el órgano de contratación presuma que una oferta resulta inviable por haber sido formulada en términos que la hacen anormalmente baja (el cuadro de características especificará en qué circunstancias) se procederá según el procedimiento establecido en el artículo 149 LSCP."
+   ],
+   "Presentación": [
+    "Procedimientos cuyo valor estimado no supere los 60.000€ (IVA excluido) El cuadro de características determinará el tipo de procedimiento de adjudicación y el concreto plazo para presentación de proposiciones."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "2026000129/SERV/HAC",
+  "organo": "Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos",
+  "comunidad": "Castilla y León",
+  "titulo": "Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+  "importe_sin_iva": 25200.0,
+  "importe_con_iva": 30492.0,
+  "duracion": "3 años",
+  "cierre": "2026-12-10 23:59:00",
+  "cpv": [
+   "72200000",
+   "72267000",
+   "72500000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "PRESUPUESTO BASE DE LICITACIÓN, VALOR ESTIMADO Y PRECIO DEL CONTRATO A) El presupuesto base de licitación como límite máximo del gasto que se compromete el Ayuntamiento para los tres años inicialmente previstos de contrato se asciende a 30.942,00 Euros (IVA incluido).",
+    "Importe IVA excluido 21 % IVA Importe IVA incluido 25.200,00 € 5.292,00 € 30.492,00 € El presupuesto se ha calculado a partir de los precios oficiales accediendo mediante consultas a los canales oficiales de distribución, y que corresponden en todos sus componentes a costes directos conforme al siguiente desglose por lotes:",
+    "Lote Importe (sin IVA) IVA Importe (con IVA) Importe 3 años (con IVA) 1 3.975,00 €/año 834,75 €/año 4.809,75 €/año 14.429,25 € 2 4.425,00 €/año 929,25 €/año 5.354,25 €/año 16.062,75 € ---- 8.400,00 €/año 1.764,00 €/año 10.164,00 €/año 30.492,00 € B) El valor estimado del contrato asciende a 42.000,00 euros (IVA no incluido)."
+   ],
+   "Duración y prórrogas": [
+    "DURACIÓN El contrato tendrá una duración de tres (3) años, a contar en ambos lotes en la fecha que se disponga en la adjudicación del contrato.",
+    "Lote Inicio de la prestación Duración inicial Prórrogas 1 1 de noviembre de 2026 3 años 2 anuales 2 15 de noviembre de 2026 3 años 2 anuales El inicio de la prestación de cada lote se producirá al día siguiente de la finalización del contrato vigente al que sustituye, sin que pueda existir interrupción en la prestación del servicio."
+   ],
+   "Forma de pago": [
+    "RÉGIMEN DE PAGOS El pago del servicio se efectuará mediante abonos mensuales según las prestaciones realizadas, previa presentación de factura debidamente conformada.",
+    "Disponibilidad mensual entre 98 % y 99,5 %, se impondrá el 3% de la facturación mensual del lote.",
+    "Disponibilidad mensual inferior al 98%, se impondrá el 8% de la facturación mensual del lote."
+   ],
+   "Criterios y puntos": [
+    "puntuación máxima del criterio (100 puntos) Ofx:"
+   ],
+   "Baja temeraria": [
+    "09071 Burgos 9 Sección de Contratación Para la consideración de que una oferta incurre en presunta anormalidad o desproporción se aplicarán los criterios objetivos del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas, aprobado por Real Decreto 1098/2001, de 12 de octubre."
+   ],
+   "Presentación": [
+    "LICITACIÓN ELECTRÓNICA A) La presente licitación se tramitará con carácter exclusivamente electrónico de conformidad con la disposición adicional decimoquinta de la LCSP, por lo que la presentación de las ofertas y la práctica de las notificaciones y comunicaciones del procedimiento de adjudicación se realizarán por medios electrónicos, así como la",
+    "12.PRESENTACIÓN DE PROPOSICIONES El plazo de presentación de proposiciones finalizará a las 23;59 horas del décimo (10) día hábil a contar desde el siguiente al que aparezca publicado el anuncio en la Plataforma de Contratación del Sector Público.",
+    "Sólo se admitirán las proposiciones de los licitadores que estén inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE), en la fecha final de presentación de ofertas, de conformidad con el artículo 159.4 a) de la LCSP, o, en su defecto, acreditación de haber presentado antes de dicha fecha la solicitud d"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "962/2026",
+  "organo": "Parlamento Vasco-Mesa del Parlamento Vasco",
+  "comunidad": "País Vasco",
+  "titulo": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+  "importe_sin_iva": 45700.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-10 14:00:00",
+  "cpv": [
+   "50323000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "el importe por cada día de demora será a razón de un euro por cada 5.000,00 euros del precio o presupuesto máximo limitativo del contrato.",
+    "el importe por cada día de demora será a razón de un euro por cada 5.000,00 euros del precio o presupuesto máximo limitativo del contrato."
+   ],
+   "Forma de pago": [
+    "32.2.- Conformidad y registro de factura.",
+    "Una vez recibida la copia del documento de aprobación, la contratista presentará la factura en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato en los términos establecidos en la normativa vigente sobre factura electrónica en el plazo de treinta (30) días desde la fecha de la prestación del servicio.",
+    "Si la contratista incumpliera el plazo de treinta (30) días para presentar la factura ante dicho registro administrativo, el devengo de intereses no se iniciará hasta transcurridos treinta (30) días desde la fecha de presentación de la factura en el registro correspondiente, sin que el poder adjudicador haya aprobado la conformidad, si procede, y e"
+   ],
+   "Criterios y puntos": [
+    "o Índice, versión, autor del documento y datos de contacto → 5 puntos.",
+    "o Equipamiento a mantener → 5 puntos.",
+    "o Alcance del servicio ofertado→ 5 puntos.",
+    "o Procedimiento de escalado de incidencias (teléfono, web, correo electrónico, aplicación) → 5 puntos.",
+    "o Descripción de los medios humanos y técnicos, así como de las certificaciones personales y de empresa relacionadas, en su caso → 5 puntos.",
+    "Se realizará una valoración sobre 100 puntos, distribuidos al 25% entre criterios técnicos y un 75 % criterios económicos."
+   ],
+   "Fórmula del precio": [
+    "((POE / POV)×75) POE = precio de la oferta más económica POV= precio de la oferta que es objeto de valoración 22.3.- Ofertas anormalmente bajas:"
+   ],
+   "Presentación": [
+    "19.6.1.- Registro de presentación de ofertas:",
+    "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o cuando proceda de conformidad con lo establecido en el apartado 2 del artículo 96 en el Registro Oficial de la Comunidad Autónoma de Euskadi, en la fecha final de presentación de ofertas, siempre que no se vea limitada la concurrencia.",
+    "A estos efectos, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "2026/CO_SSUM/0046",
+  "organo": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+  "comunidad": "País Vasco",
+  "titulo": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html",
+  "importe_sin_iva": 44628.09,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2026-12-16 14:00:00",
+  "cpv": [
+   "48218000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "44.628,09 € Importe de eventuales prórrogas:",
+    "0,00 € Importe de las modificaciones:",
+    "EJERCICIO PRESUPUESTARIO IMPORTE 2027 18.000,00 euros 2028 18.000,00 euros 2029 18.000,00 euros TOTAL 54.000,00 euros Partida presupuestaria:"
+   ],
+   "Forma de pago": [
+    "Abono de intereses de demora y costes de cobro Si el Ayuntamiento no abonase el precio en el plazo de treinta días siguientes a la fecha de aprobación de la recepción de la conformidad con el suministro efectuado, deberá abonar a la persona contratista los intereses de demora y la indemnización por los costes de cobro, en los términos previstos en ",
+    "Para que haya lugar al inicio del cómputo de plazo para el devengo de intereses, la persona contratista deberá haber cumplido la obligación de presentar la factura ante el Registro indicado en el punto 1º de la Carátula, en tiempo y forma, en el plazo de treinta días desde la fecha de los documentos de aprobación mencionados."
+   ],
+   "Criterios y puntos": [
+    "2 puntos por año de experiencia que supere los 5 años (no se admiten fracciones de año) 10,00 puntos 2.2.",
+    "0,5 puntos por cada consulta que pueda realizarse fuera del soporte oficial durante el periodo de ejecución del contrato 15,00 puntos TOTAL PUNTUACIÓN:"
+   ],
+   "Fórmula del precio": [
+    "Puntuación oferta = puntuación máxima x (Baja oferta / Baja máxima) Siendo:",
+    "Puntuación oferta = Puntuación de la oferta Puntuación máxima = Puntuación máxima posible a obtener Baja oferta = Porcentaje de baja de la oferta a valorar Baja máxima = Mayor porcentaje de baja de las ofertas presentadas."
+   ],
+   "Presentación": [
+    "A estos efectos, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas.",
+    "La dirección de la Plataforma de contratación de Euskadi para la presentación de ofertas electrónicas es la siguiente:",
+    "Presentación de las proposiciones El órgano de contratación anunciará la licitación del contrato en la Plataforma para la Contratación Pública de Euskadi."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "PcPG/2026/829652",
+  "organo": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+  "comunidad": "Galicia",
+  "titulo": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+  "enlace": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+  "importe_sin_iva": 29040.0,
+  "importe_con_iva": null,
+  "duracion": "",
+  "cierre": "2026-12-11 14:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "8004330008-2026-0011604",
+  "organo": "Diputació de Tarragona",
+  "comunidad": "Cataluña",
+  "titulo": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+  "importe_sin_iva": 57600.0,
+  "importe_con_iva": null,
+  "duracion": "4 años",
+  "cierre": "2026-12-02 14:00:00",
+  "cpv": [
+   "48331000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "( 21 % ) Import IVA Pressupost base de licitació (IVA inclòs) 57.600,00 € 12.096,00 € 69.696,00 € SISTEMA DE DETERMINACIÓ DEL PREU:",
+    "VALOR ESTIMAT TOTAL Import de la despesa 57.600,00 € Import de les prorrogues ------------ Import de les modificacions previstes ( 4 %) 2.304,00 € Increment d'unitats d'execució ----------- VALOR ESTIMAT DEL CONTRACTE 59.904,00 € G.",
+    "( 21 % ) Import IVA Pressupost base de licitació (IVA inclòs) 57.600,00€ 12.096,00€ 69.696,00€ SISTEMA DE DETERMINACIÓ DEL PREU:"
+   ],
+   "Duración y prórrogas": [
+    "TERMINI EXECUCIÓ 4 anys Pròrroga ( ) SI ( x ) NO M.",
+    "DURADA DEL CONTRACTE La durada del contracte de subministrament pel llicenciament, aprovisionament, manteniment i suport serà de 4 anys."
+   ],
+   "Forma de pago": [
+    "Abonaments al contractista El pagament del subministrament s'efectuarà una vegada sigui lliurat i rebut de conformitat, prèvia presentació de la factura degudament conformada, que podrà comprendre un o diversos lliuraments, i de l’acta de Recepció quan sigui procedent."
+   ],
+   "Criterios y puntos": [
+    "Oferta econòmica, fins a 20 punts Les ofertes econòmiques superiors a l’import base de licitació estaran excloses.",
+    "L’oferta amb una baixa major sobre el l’import base de licitació tindrà la puntuació màxima (20 punts) Tots els imports contemplats alhora d’obtenir la valoració econòmica, és consideraran SENSE IVA.",
+    "de 0 a 10 punts Es puntuarà el compromís de l'empresa licitadora d'oferir un percentatge de disponibilitat mensual su- perior al mínim obligatori del 99,00%.",
+    "− Nivell Excel·lent (10 punts):",
+    "de 0 a 15 punts Es valoraran les millores que superin les prestacions mínimes del PPT fins a un màxim de 15 punts, a raó de 5 punts per apartat.",
+    "màxim 5 punts Es puntuarà l’extensió de la franja horària de l’atenció al client i suport tècnic, triant una de les opcions següents (no acumulables):"
+   ],
+   "Fórmula del precio": [
+    "Pv = [1 − (Ov − Om IL ) × ( 1 VP)] × P On:",
+    "VP= 1 IL = 57.600,00 € 2 - CRITERI:"
+   ],
+   "Baja temeraria": [
+    "En tot cas, l’òrgan de contractació rebutjarà les ofertes si comproven que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, incloent l'incompliment dels convenis col·lectius sectorials vigents."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "914787/26",
+  "organo": "Àrea Metropolitana de Barcelona",
+  "comunidad": "Cataluña",
+  "titulo": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+  "importe_sin_iva": 32793.0,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2026-12-09 14:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "El pressupost màxim de licitació és de 32.793,00 euros, sense incloure-hi l’impost sobre el valor afegit (IVA).",
+    "El valor estimat del contracte, a l’efecte del que disposen l’article 101 i concordants de la LCSP, és de 32.793,00 euros, IVA exclòs.",
+    "El pressupost base de licitació, a l’efecte del que disposa l’article 100 de la LCSP, és de 32.793,00 euros + 6.886,53 euros (21 % de l’IVA) = 39.679,53 euros."
+   ],
+   "Duración y prórrogas": [
+    "DURADA La durada del contracte serà de 36 mesos, de conformitat amb el que estableix l’art 29 de la LCSP."
+   ],
+   "Forma de pago": [
+    "El pagament del preu del contracte s’efectua mitjançant la presentació de la factura o factures, prèviament conformades pel responsable del treball i per la direcció de serveis corresponent, en les quals el contractista ha d’incloure les dades o els requisits que conté l’article 6 del Reial decret 1619/2012, del 30 de novembre, pel qual s’aprova el",
+    "El pagament es realitzarà mitjançant la presentació d’una factura per a cadascuna de les tres anualitats contractades."
+   ],
+   "Fórmula del precio": [
+    "8 • Per determinar les valoracions econòmiques (Pot) de la proposta d’aquest concepte, s’aplicarà un criteri de proporcionalitat que ve determinat per la següent fórmula i condicionats:"
+   ],
+   "Presentación": [
+    "Aquesta previsió relativa a la inscripció de tots els licitadors a algun dels registres esmentats abans de la data de presentació de les ofertes s’aplica llevat que aquesta circumstància en limiti la concurrència."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "CONMIX-0310/2026",
+  "organo": "Ajuntament de Reus",
+  "comunidad": "Cataluña",
+  "titulo": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+  "importe_sin_iva": 28181.76,
+  "importe_con_iva": null,
+  "duracion": "18 meses",
+  "cierre": "2026-12-09 23:59:00",
+  "cpv": [
+   "48983000",
+   "72200000",
+   "72212220",
+   "72420000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "D’acord amb l’article 101 de la LCSP, el valor estimat del contracte és de 33.818,11 euros (més l’IVA que li correspongui).",
+    "Durada inicial (1 any i 6 mesos) Possibles modificacions (20% pressupost durada inicial) Total VEC 28.181,76€ 5.636,35€ 33.818,11€ B3.",
+    "El pressupost base de licitació total és de 34.099,93€, IVA inclòs, desglossat en:"
+   ],
+   "Forma de pago": [
+    "FACTURACIÓ El contractista facturarà la implantació de cada sistema a partir de l’acta de recepció conforme està funcionant i està implantat d’acord a tots els requisits del present plec.",
+    "El servei de suport i manteniment al núvol del sistema de digitalització es facturarà trimestralment a serveis prestats fins a la finalització del contracte."
+   ],
+   "Criterios y puntos": [
+    "CRITERIS AUTOMÀTICS (FINS A 100 PUNTS) 1.",
+    "Preu subministrament i instal·lació sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de RRHH (preu màxim 18.798,50€ sense IVA) fins a 67 punts 2.",
+    "Preu subministrament i instal·lació sistema Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal (preu màxim 3.759,70€ sense IVA) fins a 13 punts 3.",
+    "Preu de suport i manteniment i del servei al núvol (preu màxim 5.623,56€ sense IVA) fins a 20 punts Totes les propostes econòmiques es valoraran d’acord a la següent formula:"
+   ],
+   "Fórmula del precio": [
+    "La fórmula establerta per a calcular les millors ofertes, és senzilla i precisa, i assegura que l’oferta més econòmica sigui la que obtingui major puntuació, aplicant criteris de proporcionalitat en funció de les baixes ofertes en relació al tipus de licitació, de tal forma que una oferta que no comporti cap baixa respecte el tipus de licitació no ",
+    "Pi = Pmax * (IMax – Ov ) / (IMax – Om) Essent:",
+    "Pmax = Puntuació màxima del criteri Pi = Puntuació obtinguda per cada licitador Om = Import total més baix ofert pels licitadors (IVA exclòs) Ov = Import total del licitador que es valora (IVA exclòs) IMax = Imports màxim de licitació (IVA exclòs) La puntuació s’arrodonirà a dos decimals."
+   ],
+   "Baja temeraria": [
+    "Així mateix, rebutjarà les ofertes si comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclòs l’incompliment dels convenis col·lectius sectorials vigents, en aplicació del que estableix l’article 201"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "PR-2027-50",
+  "organo": "Departament de la Presidència",
+  "comunidad": "Cataluña",
+  "titulo": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+  "importe_sin_iva": 14235.8,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-09 14:00:00",
+  "cpv": [
+   "72512000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    " Xifra anual de negocis en l’àmbit d’activitats corresponent a l’objecte del contracte, en relació al millor exercici dins dels tres darrers anys disponibles en funció de la data de creació o d’inici de les activitats empresarials, per un import igual o superior a 25.624,44 €.",
+    "L’import anual dels serveis o treballs d’igual o similar naturalesa realitzats durant l’anualitat de major execució del període de tres anys esmentat ha de ser de, com a mínim, 14.235,80 €, IVA exclòs, d’aquesta contractació.",
+    "5.- Pressupost màxim de licitació El pressupost base de licitació és de 14.235,80 €, IVA exclòs."
+   ],
+   "Forma de pago": [
+    "El pagament a l’empresa contractista s’efectua contra presentació de factura expedida d’acord amb la normativa vigent sobre factura electrònica, en el termini màxim de 30 dies naturals, comptats des de la data efectiva de la prestació de l’objecte del contracte o, en cas de desconèixer aquesta data, des de la data de registre de la factura.",
+    "Un cop aportada la documentació i abans de donar la conformitat a la factura corresponent, el responsable del contracte ha de certificar el compliment d’aquestes obligacions.",
+    "La forma de pagament serà després de la conformitat i acceptació del servei mitjançant la presentació de la corresponent factura mensual."
+   ],
+   "Criterios y puntos": [
+    "Fins a 50 punts Es valorarà la proposta econòmica en relació als criteris automàtics, d’acord amb l’aplicació de la següent fórmula:",
+    "Fins a 50 punts - Reducció del termini de lliurament (Fins a 30 punts) Es valorarà una reducció del termini de lliurament del document anonimitzat, respecte al termini màxim de 10 dies fixats a l’apartat tercer del PPT:",
+    "5 dies o menys 30 punts 6 dies 20 punts 7 dies 15 punts 8 dies 10 punts",
+    "5/49 9 dies 5 punts 10 dies 0 punts - Capacitat de resposta davant incidències (Fins a 20 punts) Es valorarà el temps màxim de correcció d’errors detectats per l’Administració, d’acord amb l’obligació fixada a l’apartat tercer del PPT:",
+    "Termini <= 24 hores 20 punts Termini <= 48 hores 15 punts Termini <= 72 hores 10 punts Termini <= 96 hores 5 punts Termini superior a 96 hores 0 punts H2.",
+    "La puntuació serà de 0 punts per les empreses que marquin més d’una casella o no en marquin cap."
+   ],
+   "Fórmula del precio": [
+    "𝑃𝑣 = [1 − (𝑂𝑣 − 𝑂𝑚 𝐼𝐿 ) ∗ ( 1 𝑉𝑃)] ∗ 𝑃𝑐 Pv= Puntuació de l’oferta a valorar Pc= Punts criteri econòmic Ov= Preu unitari a valorar Om= Preu unitari millor IL= Preu unitari màxim VP=Valor de ponderació El valor de ponderació és 1.",
+    "Capacitat de resposta davant d’incidències Criteri d’adjudicació Oferta Termini <= 24 hores Termini <= 48 hores Termini <= 72 hores Termini <= 96 hores Termini superior a 96 hores L’empresa licitadora ha de marcar amb una “X” una de les cinc possibilitats d’aquest criteri d’adjudicació que ofereix."
+   ],
+   "Baja temeraria": [
+    "Als efectes de considerar una oferta com anormalment baixa, és d’aplicació el que disposa l’article 149 de la LCSP i els paràmetres establerts a l’article 85 del RGLCAP.",
+    " En el cas que concorrin a la licitació tres o més empreses, es considera una oferta incursa en valors anormalment baixos quan la puntuació obtinguda pels criteris d’adjudicació que no són preu estigui per damunt de la suma de les següents variables 1 i 3, i que, al mateix temps, l’oferta obtinguda per preu sigui inferior a la mitjana aritmètica (",
+    " Quan concorri un únic licitador, es considera l’oferta incursa en valors anormalment baixos quan aquesta oferta sigui inferior en un 35% al preu unitari màxim establert."
+   ],
+   "Presentación": [
+    "En cas de fallida tècnica de l’Administració que impossibiliti l’ús de l’eina de Sobre Digital el darrer dia de presentació de les proposicions, es pot ampliar, sense necessitat d’una decisió prèvia expressa de l’òrgan de contractació, el termini pel temps que es consideri imprescindible per tal que les empreses licitadores puguin completar la tram",
+    "La presentació de proposicions suposa l’acceptació incondicionada per l’empresari del contingut de la totalitat de les clàusules dels plecs, així com l’autorització a l’òrgan de contractació per consultar les dades que recullen el Registre Electrònic d’Empreses Licitadores de la Generalitat de Catalunya (RELIC) o el Registre oficial de licitadors i"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "2611MS04",
+  "organo": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+  "comunidad": "Cataluña",
+  "titulo": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+  "importe_sin_iva": 22000.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-09 13:00:59",
+  "cpv": [
+   "48700000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "22.000,00 € + 21% IVA = 26.620,00€ El pressupost base de licitació es desglossa en els següents conceptes:",
+    "Desglossament Despeses directes 17.600,00 € Despeses Indirectes 3.080,00 € Benefici industrial 1.320,00 € Pressupost base de licitació 22.000,00 €"
+   ],
+   "Duración y prórrogas": [
+    "El contracte es podrà prorrogar si així s’ha previst en l’apartat C del quadre de característiques."
+   ],
+   "Forma de pago": [
+    "La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l’adjudicatari, el dia 30 del mes següent al de la data de la factura.",
+    "La factura haurà de dur, com a màxim, la data del dia 30 del mes en que s’hagin executat les prestacions i haurà de ser rebuda per part de la CCMA, SA, abans del dia 5 del mes següent a la data de la factura."
+   ],
+   "Criterios y puntos": [
+    "Preu Fins a 100 punts Ponderació/puntuació:",
+    "1) Valoració de la proposició econòmica (Fins a 100 punts):"
+   ],
+   "Fórmula del precio": [
+    "Per valorar el criteri objectiu de l’oferta econòmica, les ofertes seran puntuades rebent la màxima puntuació l’oferta més baixa i la resta disminuint la puntuació proporcionalment a l’augment de les respectives ofertes i d’acord amb la següent fórmula:",
+    "P = N·(Om/Ov), on P representa la puntuació resultant, N és la puntuació màxima que es pot obtenir, Om és l’oferta més econòmica i Ov el preu de l’oferta que s’està puntuant."
+   ],
+   "Baja temeraria": [
+    "En relació al criteri de l’oferta econòmica, quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades, i d’acord amb el que s’estableix a l’article 149 de la LCSP, la Mesa de Contractació apreciarà, en el seu cas, que aquesta proposició no pot ser complida com a conseqüència de la inclusió de valors anormals o desproporcion",
+    "Per valorar si una oferta és anormal o desproporcionada es prendrà com a referència el preu de l'oferta econòmica, si el preu de l’oferta és un 20% inferior al de la mitjana, es considerarà la temeritat de la proposta."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-24",
+  "expediente": "006_26001719",
+  "organo": "Institut de Cultura de Barcelona",
+  "comunidad": "Cataluña",
+  "titulo": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+  "importe_sin_iva": 57953.8,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-28 12:00:00",
+  "cpv": [
+   "72220000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "• 57.953,80 euros, pressupost net • 12.170,30 euros en concepte d’IVA al tipus del 21% 2.1.2.",
+    "Any Econòmic Programa Orgànic Import net Tipus IVA Import IVA Import total 2027 21601 33011 1623 57.953,80 € 21% 12.170,30€ 70.124,10 € Total 57.953,80 € 21% 12.170,30€ 70.124,10 € 2.1.5.",
+    "VALOR ESTIMAT DEL CONTRACTE El VEC és de 278.178,24 euros (IVA exclòs)."
+   ],
+   "Duración y prórrogas": [
+    "La durada del contracte serà d’1 any comptador a partir del dia 1 de gener de 2027 o del dia indicat a l’acta d’inici, si és posterior.",
+    "Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals.",
+    "La o les pròrrogues podran ser de fins a 3 anys."
+   ],
+   "Forma de pago": [
+    "En cas de disconformitat, la factura serà retornada a la contractista, atorgant-li un termini màxim de 10 dies naturals a comptar des de l'endemà al de la recepció per efectuar observacions o presentar nova factura amb les rectificacions escaients."
+   ],
+   "Criterios y puntos": [
+    "Oferta econòmica (fins a 25 punts).",
+    "Millora en els mecanismes de seguiment dels projectes (fins a 10 punts).",
+    "Millora en la periodicitat i detall del reporting (fins a 10 punts) Criteri C4.",
+    "Millora en la gestió de riscos i incidències (fins a 10 punts).",
+    "Definició de la metodologia de treball (fins a 6 punts) Claredat, concreció i adequació de la metodologia proposada per a la planificació, coordinació i seguiment dels projectes.",
+    "Organització del servei i distribució de tasques (fins a 5 punts) Coherència en la definició de rols, responsabilitats, dedicacions i mecanismes de coordinació interna."
+   ],
+   "Baja temeraria": [
+    "Es defineixen els límits per a la consideració d’ofertes presumptament anormals o desproporcionades aquelles que presentin un diferencial de 10% per sota de la mitjana aritmètica de les ofertes presentades i, en cas de tractar-se d’un únic licitador, aquelles que representin una baixada de preu superior al 20% respecte del pressupost net de licitac"
+   ]
+  }
+ }
+]

@@ -1,0 +1,457 @@
+[
+ {
+  "publicada": "2026-11-11",
+  "expediente": "2026/EA14/00003860E",
+  "organo": "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
+  "comunidad": "Canarias",
+  "titulo": "Servicio de mantenimiento y software de equipos ITV de la ESAUT de la ACGMACAN",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cDqKs9YjcYJQFSeKCRun4Q%3D%3D",
+  "importe_sin_iva": 16074.45,
+  "importe_con_iva": 17199.66,
+  "duracion": "",
+  "cierre": "2026-11-25 10:00:00",
+  "cpv": [
+   "72260000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "2026/C004/000032",
+  "organo": "Junta de Gobierno del Ayuntamiento de Lugo",
+  "comunidad": "Galicia",
+  "titulo": "Contratacion do subministro de licenciamento de software para a elaboración e correción de exames tipo test en procesos selectivos do Concello de Lugo.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9sqZW1YFY33XOjazN1Dw9Q%3D%3D",
+  "importe_sin_iva": 1800.0,
+  "importe_con_iva": 2178.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-26 14:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "SC/12/2026",
+  "organo": "Sindicatura de Comptes de la Comunitat Valenciana",
+  "comunidad": "C. Valenciana",
+  "titulo": "Servicio integral para el diseño, implantación, explotación, mantenimiento y soporte de una plataforma tecnológica destinada a interoperar con las plataformas de intermediación de datos y servicios comunes de la Sindicatura de Comptes de la Comunitat Valenciana",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B7R01Kq%2FbAOFQ%2FlhRK79lA%3D%3D",
+  "importe_sin_iva": 57879.69,
+  "importe_con_iva": 70034.43,
+  "duracion": "2 años",
+  "cierre": "2026-11-26 19:00:00",
+  "cpv": [
+   "72262000",
+   "72263000",
+   "72265000",
+   "72267100"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "4352/2026",
+  "organo": "Junta de Gobierno local del Ayuntamiento de Camarma de Esteruelas",
+  "comunidad": "Madrid",
+  "titulo": "El objeto del contrato es el servicio de mantenimiento integral, soporte técnico y asistencia técnica de los equipos informáticos y sistemas de información ubicados en las distintas dependencias del Ayuntamiento de Camarma de Esteruelas,",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=m5Atz10zGgngL1BHd3qjQA%3D%3D",
+  "importe_sin_iva": 28000.0,
+  "importe_con_iva": 33880.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-26 23:59:00",
+  "cpv": [
+   "50312000",
+   "72510000",
+   "72610000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "SU0132026",
+  "organo": "Rectorado de la Universidad de Alicante",
+  "comunidad": "C. Valenciana",
+  "titulo": "Suministro de Licencias de Software EDITRAN y BANKINSUITE para la Universidad de Alicante",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EucrcGqkVYbs%2BnLj3vAg5A%3D%3D",
+  "importe_sin_iva": 14400.0,
+  "importe_con_iva": 17424.0,
+  "duracion": "36 meses",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "13/26.-Servicio (bis)",
+  "organo": "Junta de Gobierno del Ayuntamiento de Roquetas de Mar",
+  "comunidad": "Andalucía",
+  "titulo": "Servicio de catering y alimentación en general para las actividades y los espectáculos incluidos en el Teatro Auditorio y resto de la programación cultural 2026-2028.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mzzw06SHelGkU02jNGj1Fw%3D%3D",
+  "importe_sin_iva": 25272.72,
+  "importe_con_iva": 27800.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "55300000",
+   "55321000",
+   "55322000",
+   "55330000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "4376/2026",
+  "organo": "Delegación de Economía, Hacienda y Urbanismo de Sanlúcar de Barrameda",
+  "comunidad": "Andalucía",
+  "titulo": "suministro, implantación y soporte de una herramienta de detección y respuesta extendida (XDR) para este Ayuntamiento.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ekYzLeksHV7CfVQHDepjGQ%3D%3D",
+  "importe_sin_iva": 16528.9,
+  "importe_con_iva": 19999.96,
+  "duracion": "8 meses",
+  "cierre": "2026-11-25 19:00:00",
+  "cpv": [
+   "48218000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "033-2026-0329",
+  "organo": "Mutua Universal Mugenat, Mutua Colaboradora con la Seguridad Social nº 10",
+  "comunidad": "Sin datos",
+  "titulo": "Servicio de soporte técnico y mantenimiento para licencias del producto Dollar Universe.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YvpPa52tndqkU02jNGj1Fw%3D%3D",
+  "importe_sin_iva": 14600.0,
+  "importe_con_iva": 17666.0,
+  "duracion": "12 meses",
+  "cierre": "2026-11-25 14:00:00",
+  "cpv": [
+   "72267100"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "6498/2026",
+  "organo": "Alcaldía del Ayuntamiento de Navalmoral de la Mata",
+  "comunidad": "Extremadura",
+  "titulo": "Contrato Servicio de Retransmisión en Directo (Streaming), Grabación y Edición Audiovisual de los Eventos del Carnaval.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EwwJTbJ8YBPN3k3tjedSGw%3D%3D",
+  "importe_sin_iva": 21500.0,
+  "importe_con_iva": 26015.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-26 23:59:00",
+  "cpv": [
+   "72318000",
+   "92111200",
+   "92221000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "ABI2026/14/SERV (1881720A)",
+  "organo": "Alcaldia del Ayuntamiento de Pinoso",
+  "comunidad": "C. Valenciana",
+  "titulo": "Servicio de programación, control y ejecución de actividades físicas y escuelas deportivas para el servicio deportivo municipal",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X%2BksTqEECacaF6cS8TCh%2FA%3D%3D",
+  "importe_sin_iva": 69294.11,
+  "importe_con_iva": 83845.87,
+  "duracion": "2 años",
+  "cierre": "2026-11-26 23:59:00",
+  "cpv": [
+   "92600000",
+   "92610000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "PASA/2026/040/CND",
+  "organo": "Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria",
+  "comunidad": "C. Valenciana",
+  "titulo": "Servicio de mantenimiento y asistencia técnica avanzada de varios elementos de comunicaciones del Centro Nacional de Dosimetría",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gt91M%2BqaatCS81gZFETWmA%3D%3D",
+  "importe_sin_iva": 30073.9,
+  "importe_con_iva": 36389.41,
+  "duracion": "36 meses",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "72610000",
+   "72611000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "2026/AR45U/00002297E",
+  "organo": "Intendente de las Palmas",
+  "comunidad": "Canarias",
+  "titulo": "Formación Técnica y Calibración de equipos del Taller Politécnico de JEMANPAL",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X2KYaejFszr9pbnDwlaUlg%3D%3D",
+  "importe_sin_iva": 14953.27,
+  "importe_con_iva": 16000.0,
+  "duracion": "11 meses",
+  "cierre": "2026-11-25 11:00:00",
+  "cpv": [
+   "38420000",
+   "38423000",
+   "38423100",
+   "48600000",
+   "80510000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "68-018255-A0",
+  "organo": "Dirección General de la Sociedad Anónima de Electrónica Submarina (SAES)",
+  "comunidad": "Murcia",
+  "titulo": "Servicio de mantenimiento de 5 licencias SolidWorks y el suministro de 1 licencia flotante de SolidWorks.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R4JPkNwg4ZsUqXM96WStVA%3D%3D",
+  "importe_sin_iva": 36000.0,
+  "importe_con_iva": 43560.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-23 15:00:00",
+  "cpv": [
+   "48321000",
+   "72267100"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "62/26-C",
+  "organo": "Junta de Gobierno del Ayuntamiento de Sagunto",
+  "comunidad": "C. Valenciana",
+  "titulo": "Contrato de servicio integral de implantación, alojamiento, mantenimiento, soporte, evolución y administración de la plataforma tecnológica destinada a la promoción turística del municipio de Sagunto. Expte. 62/26-C.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSVdLbvLashJ8Trn0ZPzLw%3D%3D",
+  "importe_sin_iva": 44594.56,
+  "importe_con_iva": 53959.42,
+  "duracion": "4 años",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "72261000",
+   "72267000",
+   "72413000",
+   "72420000",
+   "72510000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "345/2026",
+  "organo": "Presidencia de la Mancomunidad de Ayuntamientos del Norte de Gran Canaria",
+  "comunidad": "Canarias",
+  "titulo": "Contrato de servicio de mantenimiento de equipos informáticos de la mancomunidad de ayuntamientos del norte de Gran Canaria",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xJRn7OYGgWXi0Kd8%2Brcp6w%3D%3D",
+  "importe_sin_iva": 17845.0,
+  "importe_con_iva": 19094.15,
+  "duracion": "2 años",
+  "cierre": "2026-11-25 21:00:00",
+  "cpv": [
+   "50312000",
+   "72611000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "10764S/2026",
+  "organo": "Alcaldia del Ayuntamiento de Marratxí",
+  "comunidad": "Illes Balears",
+  "titulo": "El suministro de equipamiento informático (ordenadores de sobremesa, ordenadores portátiles, monitores y sistemas de alimentación ininterrumpida) y de licencias de ofimática destinados a las oficinas municipales del Ayuntamiento de Marratxí.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=c1RaGQXmZpxrhBlEHQFSKA%3D%3D",
+  "importe_sin_iva": 55702.88,
+  "importe_con_iva": 67400.48,
+  "duracion": "2 meses",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "30213000",
+   "30213100",
+   "30213300",
+   "30231000",
+   "30231300",
+   "30237300",
+   "31154000",
+   "31682530",
+   "48300000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "P.A.S 2/2026",
+  "organo": "Vicepresidencia del Organismo Autónomo de Recaudación y Gestión Tributaria de la Diputación de Salamanca",
+  "comunidad": "Castilla y León",
+  "titulo": "Suministro de 50 licencias Office 365 E3 EEE ( sin Teams) para REGTSA",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Uejex%2BgT1fua%2Fi14w%2FPLA%3D%3D",
+  "importe_sin_iva": 22620.0,
+  "importe_con_iva": 27370.2,
+  "duracion": "24 meses",
+  "cierre": "2026-11-25 14:00:00",
+  "cpv": [
+   "48900000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "2458/2026",
+  "organo": "Alcaldía del Ayuntamiento de San Miguel de Salinas",
+  "comunidad": "C. Valenciana",
+  "titulo": "Adquisición de la licencia FortiGuard Unified Thread Protection (UTP) para el cortafuegos FortiGate 90G para 3 años.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=21RM2mpEhh8mMOlAXxDEjw%3D%3D",
+  "importe_sin_iva": 5400.0,
+  "importe_con_iva": 6534.0,
+  "duracion": "36 meses",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "48732000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "33/2026",
+  "organo": "Aguas Municipales de Vitoria-Gasteiz, S.A.U. -Consejo de Administración",
+  "comunidad": "País Vasco",
+  "titulo": "Servicios de soporte y mantenimiento Forticare premium y otros servicios de suscripción para el hardware y software de los equipos de comunicaciones y seguridad Fortinet propiedad de AMVISA",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762098/es_doc/index.html",
+  "importe_sin_iva": 35050.0,
+  "importe_con_iva": null,
+  "duracion": "2 años",
+  "cierre": "2026-11-26 14:00:00",
+  "cpv": [
+   "72500000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Forma de pago": [
+    "El contratista tiene derecho al abono del precio convenido en la adjudicación, por los trabajos efectivamente realizados y formalmente recibidos de conformidad por el AMVISA, pero no tendrá derecho a indemnización por las averías y perjuicios ocasionados en la ejecución del contrato, salvo que el AMVISA hubiere incurrido en culpa.",
+    "AMVISA tendrá la obligación de abonar el precio dentro de los treinta días siguientes a la aprobación de la factura acompañada de los documentos que acrediten la realización total o parcial del contrato, debiendo aportarse a tal fin la factura.",
+    "Las facturas deberán ser conformadas por el Responsable del Contrato y deberá emitirse de conformidad con las disposiciones vigentes y, específicamente constará:"
+   ],
+   "Fórmula del precio": [
+    "En los casos en que alguna/s ofertas fueran presumiblemente ofertas inviables por haber sido formuladas en términos que las hacen anormalmente bajas, conforme a lo establecido en el apartado J.3) del Cuadro de Características, se requerirá al licitador/es incursos en temeridad dando un plazo suficiente para que justifiquen y desglosen razonada y de"
+   ],
+   "Presentación": [
+    "− Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas, salvo que en el apartado G.1) del Cuadro de Características se establezca otra cosa.",
+    "- Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas, salvo que en el apartado G.1) del Cuadro de Características se establezca otra cosa."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "EXPT24-00057",
+  "organo": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL)",
+  "comunidad": "Andalucía",
+  "titulo": "Servicio de Bing Custom Search para el Portal de la Junta de Andalucía",
+  "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=691637",
+  "importe_sin_iva": 69520.0,
+  "importe_con_iva": null,
+  "duracion": "12 meses",
+  "cierre": "2024-07-18 12:00:00",
+  "cpv": [
+   "72416000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "159-2026",
+  "organo": "Canal de Isabel II, S.A.",
+  "comunidad": "Madrid",
+  "titulo": "Suministro del SOFTWARE CLEARPASS de control de acceso a la red wifi de Canal de Isabel II, S.A., M.P.",
+  "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-software-clearpass-control-acceso-red-wifi-canal-isabel-ii-sa-mp",
+  "importe_sin_iva": 12784.0,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "48000000",
+   "72268000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "SG 31/27",
+  "organo": "Diputación Foral de Álava-Diputado/a Foral de Fomento del Empleo, Comercio y Turismo y de Administración Foral",
+  "comunidad": "País Vasco",
+  "titulo": "Renovación del mantenimiento del software de impresión P/I Output Manager",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762075/es_doc/index.html",
+  "importe_sin_iva": 25760.0,
+  "importe_con_iva": null,
+  "duracion": "",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "72267100"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "X2026012634",
+  "organo": "Ajuntament de Banyoles",
+  "comunidad": "Cataluña",
+  "titulo": "Subministrament, instal·lació i posada en funcionament de l'equip integral de gestió de torns.\nServei de gestió, assessorament, formació i manteniment integral de l'aplicatiu de gestió i dels seus elements de hardware.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/033ea0fd-5df9-4faa-9608-b2507ae8a09e/300932931",
+  "importe_sin_iva": 13307.96,
+  "importe_con_iva": null,
+  "duracion": "2 meses",
+  "cierre": "2026-11-25 23:59:00",
+  "cpv": [
+   "30231320",
+   "48810000",
+   "51611100",
+   "72267100"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-11",
+  "expediente": "2026.59",
+  "organo": "Grupo Euskal Irrati Telebista-Director/a General de EITB",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio de soporte del software ACSLS y servidores ORACLE",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762117/es_doc/index.html",
+  "importe_sin_iva": 15600.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-11-26 13:00:00",
+  "cpv": [
+   "50300000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ }
+]

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licitaciones de web, software e IA</title>
+<style>
+  :root {
+    color-scheme: light;
+    --fondo: #f5f6f8; --superficie: #ffffff; --superficie-2: #f0f2f5;
+    --texto: #191919; --texto-2: #5f6673; --borde: #e2e5ea; --rejilla: #eceef1;
+    --acento: #1f63c4; --serie: #257de0; --serie-hover: #1a5fb0;
+    --abierto: #0f7a35; --urgente: #b25e00; --cerrado: #b42318; --nueva: #6a4ce2; --texto-boton: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --fondo: #111214; --superficie: #191919; --superficie-2: #23252a;
+      --texto: #efefef; --texto-2: #9c9c9c; --borde: #2e3138; --rejilla: #2a2c31;
+      --acento: #6aa8f2; --serie: #338ced; --serie-hover: #6aa8f2;
+      --abierto: #3fbf6b; --urgente: #e39a3b; --cerrado: #f07a6e; --nueva: #9887ef; --texto-boton: #0b1a2e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--fondo); color: var(--texto); font-size: 15px; }
+  .contenedor { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+  header { background: var(--superficie); border-bottom: 1px solid var(--borde); padding: 28px 0 22px; }
+  h1 { margin: 0; font-size: 1.6rem; letter-spacing: -.01em; }
+  .sub { margin: 6px 0 0; color: var(--texto-2); }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 20px; }
+  .kpi { background: var(--superficie-2); border-radius: 12px; padding: 14px 16px; }
+  .kpi b { display: block; font-size: 1.55rem; font-variant-numeric: tabular-nums; }
+  .kpi span { color: var(--texto-2); font-size: .85rem; }
+
+  .filtros { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; padding: 18px 0 6px; }
+  .campo { display: flex; flex-direction: column; gap: 4px; font-size: .78rem; color: var(--texto-2); }
+  .campo.ancho { flex: 1; min-width: 220px; }
+  input, select, button { font: inherit; font-size: .92rem; color: var(--texto); padding: 8px 10px; border: 1px solid var(--borde); border-radius: 8px; background: var(--superficie); }
+  button { cursor: pointer; }
+  button.secundario { background: transparent; }
+  button.principal { background: var(--acento); color: var(--texto-boton); border-color: var(--acento); }
+  label.check { display: flex; align-items: center; gap: 6px; font-size: .92rem; color: var(--texto); padding: 8px 4px; }
+
+  .graficas { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; margin: 14px 0; }
+  @media (max-width: 860px) { .graficas { grid-template-columns: 1fr; } }
+  .panel { background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; padding: 16px; }
+  .panel h2 { margin: 0 0 2px; font-size: 1rem; }
+  .panel p.ayuda { margin: 0 0 10px; color: var(--texto-2); font-size: .8rem; }
+  #grafica-dias { width: 100%; height: 230px; }
+  #grafica-dias text { fill: var(--texto-2); font-size: 11px; }
+  .barra { fill: var(--serie); }
+  .banda:hover + .barra, .barra.activa { fill: var(--serie-hover); }
+  .filas { display: flex; flex-direction: column; gap: 6px; }
+  .fila { display: grid; grid-template-columns: 130px 1fr 34px; align-items: center; gap: 8px; font-size: .85rem; cursor: pointer; border-radius: 6px; padding: 2px 4px; }
+  .fila:hover { background: var(--superficie-2); }
+  .fila .nombre { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fila .pista { height: 14px; }
+  .fila .relleno { height: 14px; background: var(--serie); border-radius: 0 4px 4px 0; min-width: 2px; }
+  .fila .valor { text-align: right; font-variant-numeric: tabular-nums; color: var(--texto); }
+
+  .barra-resultados { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 18px 0 10px; }
+  .barra-resultados h2 { margin: 0; font-size: 1.05rem; }
+  .acciones { display: flex; gap: 8px; align-items: center; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; align-items: start; }
+  .tarjeta { background: var(--superficie); border: 1px solid var(--borde); border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
+  .etiquetas { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .75rem; }
+  .chip { padding: 2px 8px; border-radius: 999px; background: var(--superficie-2); color: var(--texto-2); }
+  .chip.tipo { color: var(--acento); }
+  .chip.nueva { color: var(--nueva); font-weight: 600; }
+  .plazo { margin-left: auto; font-weight: 600; }
+  .plazo.abierto { color: var(--abierto); } .plazo.urgente { color: var(--urgente); } .plazo.cerrado { color: var(--cerrado); }
+  .tarjeta h3 { margin: 0; font-size: 1rem; line-height: 1.35; }
+  .organo { margin: 0; color: var(--texto-2); font-size: .85rem; }
+  dl { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin: 2px 0; }
+  dt { color: var(--texto-2); font-size: .74rem; }
+  dd { margin: 0; font-weight: 600; font-size: .9rem; font-variant-numeric: tabular-nums; }
+  details { border-top: 1px solid var(--borde); padding-top: 8px; font-size: .85rem; }
+  summary { cursor: pointer; color: var(--acento); font-weight: 600; }
+  h4 { margin: 10px 0 4px; font-size: .74rem; text-transform: uppercase; letter-spacing: .04em; color: var(--texto-2); }
+  ul { margin: 0; padding-left: 18px; } li { margin-bottom: 4px; overflow-wrap: anywhere; }
+  .enlace { color: var(--acento); text-decoration: none; font-weight: 600; font-size: .9rem; }
+  .vacio { color: var(--texto-2); padding: 30px 0; text-align: center; }
+  #mas { display: block; margin: 18px auto 0; }
+  footer { color: var(--texto-2); font-size: .8rem; padding: 26px 0 40px; }
+  #tooltip { position: fixed; pointer-events: none; background: var(--texto); color: var(--superficie); font-size: .8rem; padding: 6px 9px; border-radius: 6px; opacity: 0; transition: opacity .1s; z-index: 10; white-space: nowrap; }
+</style>
+</head>
+<body>
+<header>
+  <div class="contenedor">
+    <h1>Licitaciones de web, software e IA</h1>
+    <p class="sub">Licitaciones públicas en España con importe inferior a 70.000 € sin IVA · Actualizado el __GENERADO__</p>
+    <div class="kpis">
+      <div class="kpi"><b id="k-total">0</b><span>licitaciones</span></div>
+      <div class="kpi"><b id="k-importe">0 €</b><span>importe total sin IVA</span></div>
+      <div class="kpi"><b id="k-abiertas">0</b><span>siguen abiertas</span></div>
+      <div class="kpi"><b id="k-urgentes">0</b><span>cierran en 7 días o menos</span></div>
+      <div class="kpi"><b id="k-nuevas">0</b><span id="k-nuevas-txt">nuevas</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="contenedor">
+  <div class="filtros">
+    <div class="campo ancho">Buscar<input id="f-texto" type="search" placeholder="Título, órgano o expediente"></div>
+    <div class="campo">Tipo<select id="f-tipo"><option value="">Todos</option></select></div>
+    <div class="campo">Comunidad<select id="f-comunidad"><option value="">Todas</option></select></div>
+    <div class="campo">Publicadas desde<input id="f-desde" type="date"></div>
+    <div class="campo">hasta<input id="f-hasta" type="date"></div>
+    <div class="campo">Importe máx. (€)<input id="f-max" type="number" min="0" step="1000" placeholder="70.000" style="width:120px"></div>
+    <label class="check"><input id="f-abiertas" type="checkbox"> Solo abiertas</label>
+    <button id="limpiar" class="secundario">Limpiar filtros</button>
+  </div>
+
+  <section class="graficas">
+    <div class="panel">
+      <h2>Licitaciones publicadas por día</h2>
+      <p class="ayuda">Pulsa una barra para ver solo ese día.</p>
+      <svg id="grafica-dias" role="img" aria-label="Número de licitaciones publicadas por día"></svg>
+    </div>
+    <div class="panel">
+      <h2>Por comunidad autónoma</h2>
+      <p class="ayuda">Lugar de ejecución. Pulsa una fila para filtrar.</p>
+      <div id="grafica-comunidades" class="filas"></div>
+    </div>
+  </section>
+
+  <div class="barra-resultados">
+    <h2 id="titulo-resultados">Licitaciones</h2>
+    <div class="acciones">
+      <select id="orden" aria-label="Ordenar">
+        <option value="cierre">Cierre más próximo</option>
+        <option value="publicada">Más recientes</option>
+        <option value="importe">Mayor importe</option>
+      </select>
+      <button id="csv" class="principal">Descargar Excel (CSV)</button>
+    </div>
+  </div>
+  <div id="resultados" class="rejilla"></div>
+  <button id="mas" class="secundario" hidden>Mostrar más</button>
+
+  <footer>Fuente: datos abiertos de la Plataforma de Contratación del Sector Público (perfiles de contratante y
+    plataformas autonómicas agregadas). Los fragmentos de los pliegos se extraen automáticamente del PCAP y el PPT.
+    El panel se actualiza cada día de forma automática.</footer>
+</div>
+<div id="tooltip" role="tooltip"></div>
+
+<script id="datos" type="application/json">__DATOS__</script>
+<script>
+const DATOS = JSON.parse(document.getElementById("datos").textContent);
+const $ = id => document.getElementById(id);
+const AHORA = new Date();
+const DIA_MS = 86400000;
+const POR_PAGINA = 60;
+let mostradas = POR_PAGINA;
+
+// ---------- Utilidades ----------
+const euros = v => v == null ? "—" : new Intl.NumberFormat("es-ES", { style: "currency", currency: "EUR" }).format(v);
+const eurosCorto = v => new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 }).format(v) + " €";
+const fecha = iso => iso ? iso.slice(0, 10).split("-").reverse().join("/") : "—";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const sumar = lista => lista.reduce((t, l) => t + (l.importe_sin_iva || 0), 0);
+
+DATOS.forEach(l => {
+  l.fechaCierre = l.cierre ? new Date(l.cierre.replace(" ", "T")) : null;
+  l.dias = l.fechaCierre ? Math.ceil((l.fechaCierre - AHORA) / DIA_MS) : null;
+  l.busqueda = `${l.titulo} ${l.organo} ${l.expediente}`.toLowerCase();
+});
+const ULTIMO_DIA = DATOS.reduce((m, l) => l.publicada > m ? l.publicada : m, "");
+const PRIMER_DIA = DATOS.reduce((m, l) => !m || l.publicada < m ? l.publicada : m, "");
+
+// ---------- Filtros ----------
+function rellenarSelect(id, valores) {
+  [...new Set(valores)].sort((a, b) => a.localeCompare(b, "es"))
+    .forEach(v => $(id).insertAdjacentHTML("beforeend", `<option>${esc(v)}</option>`));
+}
+rellenarSelect("f-tipo", DATOS.map(l => l.tipo));
+rellenarSelect("f-comunidad", DATOS.map(l => l.comunidad));
+["f-desde", "f-hasta"].forEach(id => { $(id).min = PRIMER_DIA; $(id).max = ULTIMO_DIA; });
+
+function filtradas() {
+  const q = $("f-texto").value.trim().toLowerCase();
+  const max = parseFloat($("f-max").value);
+  return DATOS.filter(l =>
+    (!q || l.busqueda.includes(q)) &&
+    (!$("f-tipo").value || l.tipo === $("f-tipo").value) &&
+    (!$("f-comunidad").value || l.comunidad === $("f-comunidad").value) &&
+    (!$("f-desde").value || l.publicada >= $("f-desde").value) &&
+    (!$("f-hasta").value || l.publicada <= $("f-hasta").value) &&
+    (isNaN(max) || (l.importe_sin_iva || 0) <= max) &&
+    (!$("f-abiertas").checked || (l.dias !== null && l.dias >= 0)));
+}
+
+// ---------- Tooltip ----------
+const tooltip = $("tooltip");
+function mostrarTooltip(evento, html) {
+  tooltip.innerHTML = html;
+  tooltip.style.opacity = 1;
+  const x = Math.min(evento.clientX + 12, window.innerWidth - tooltip.offsetWidth - 8);
+  tooltip.style.left = x + "px";
+  tooltip.style.top = (evento.clientY - tooltip.offsetHeight - 10) + "px";
+}
+const ocultarTooltip = () => tooltip.style.opacity = 0;
+
+// ---------- Indicadores ----------
+function pintarIndicadores(lista) {
+  $("k-total").textContent = lista.length;
+  $("k-importe").textContent = eurosCorto(sumar(lista));
+  $("k-abiertas").textContent = lista.filter(l => l.dias !== null && l.dias >= 0).length;
+  $("k-urgentes").textContent = lista.filter(l => l.dias !== null && l.dias >= 0 && l.dias <= 7).length;
+  $("k-nuevas").textContent = lista.filter(l => l.publicada === ULTIMO_DIA).length;
+  $("k-nuevas-txt").textContent = `nuevas (publicadas el ${fecha(ULTIMO_DIA)})`;
+}
+
+// ---------- Gráfica por día (columnas) ----------
+function pintarGraficaDias(lista) {
+  const svg = $("grafica-dias");
+  const ancho = svg.clientWidth || 600, alto = 230;
+  const m = { izq: 34, der: 8, sup: 12, inf: 26 };
+  const desde = $("f-desde").value || PRIMER_DIA, hasta = $("f-hasta").value || ULTIMO_DIA;
+  const dias = [];
+  for (let d = new Date(desde + "T12:00:00"); d <= new Date(hasta + "T12:00:00"); d = new Date(+d + DIA_MS))
+    dias.push(d.toISOString().slice(0, 10));
+  const porDia = Object.fromEntries(dias.map(d => [d, []]));
+  lista.forEach(l => porDia[l.publicada] && porDia[l.publicada].push(l));
+  const maxValor = Math.max(1, ...dias.map(d => porDia[d].length));
+  const paso = Math.max(1, Math.ceil(maxValor / 4));
+  const tope = paso * Math.ceil(maxValor / paso);
+  const anchoBanda = (ancho - m.izq - m.der) / Math.max(1, dias.length);
+  const anchoBarra = Math.min(24, Math.max(2, anchoBanda - 2));
+  const y = v => alto - m.inf - (v / tope) * (alto - m.sup - m.inf);
+
+  let html = "";
+  for (let v = 0; v <= tope; v += paso)
+    html += `<line x1="${m.izq}" x2="${ancho - m.der}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rejilla)"/>` +
+            `<text x="${m.izq - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  const cadaEtiqueta = Math.max(1, Math.ceil(dias.length / 7));
+  dias.forEach((d, i) => {
+    const n = porDia[d].length;
+    const x = m.izq + i * anchoBanda + (anchoBanda - anchoBarra) / 2;
+    const h = alto - m.inf - y(n), r = Math.min(4, h, anchoBarra / 2);
+    html += `<rect class="banda" data-dia="${d}" x="${m.izq + i * anchoBanda}" y="${m.sup}" width="${anchoBanda}" height="${alto - m.sup - m.inf}" fill="transparent"/>`;
+    if (n > 0) html += `<path class="barra" pointer-events="none" d="M${x},${y(0)} V${y(n) + r} Q${x},${y(n)} ${x + r},${y(n)} H${x + anchoBarra - r} Q${x + anchoBarra},${y(n)} ${x + anchoBarra},${y(n) + r} V${y(0)} Z"/>`;
+    if (i % cadaEtiqueta === 0) html += `<text x="${m.izq + (i + .5) * anchoBanda}" y="${alto - 8}" text-anchor="middle">${d.slice(8, 10)}/${d.slice(5, 7)}</text>`;
+  });
+  svg.setAttribute("viewBox", `0 0 ${ancho} ${alto}`);
+  svg.innerHTML = html;
+  svg.querySelectorAll(".banda").forEach(b => {
+    const d = b.dataset.dia, del = porDia[d];
+    b.addEventListener("mousemove", e => mostrarTooltip(e, `<b>${fecha(d)}</b> · ${del.length} licitaciones · ${eurosCorto(sumar(del))}`));
+    b.addEventListener("mouseleave", ocultarTooltip);
+    b.addEventListener("click", () => { $("f-desde").value = d; $("f-hasta").value = d; actualizar(); });
+    b.style.cursor = "pointer";
+  });
+}
+
+// ---------- Gráfica por comunidad (barras horizontales) ----------
+function pintarGraficaComunidades(lista) {
+  const grupos = {};
+  lista.forEach(l => (grupos[l.comunidad] ||= []).push(l));
+  let filas = Object.entries(grupos).sort((a, b) => b[1].length - a[1].length);
+  if (filas.length > 8) {
+    const resto = filas.slice(7).flatMap(f => f[1]);
+    filas = [...filas.slice(0, 7), ["Otras", resto]];
+  }
+  const maximo = Math.max(1, ...filas.map(f => f[1].length));
+  const cont = $("grafica-comunidades");
+  cont.innerHTML = filas.length ? filas.map(([nombre, del]) => `
+    <div class="fila" data-comunidad="${esc(nombre)}">
+      <span class="nombre">${esc(nombre)}</span>
+      <span class="pista"><span class="relleno" style="display:block;width:${(del.length / maximo) * 100}%"></span></span>
+      <span class="valor">${del.length}</span>
+    </div>`).join("") : `<p class="vacio">Sin datos</p>`;
+  cont.querySelectorAll(".fila").forEach(f => {
+    const del = grupos[f.dataset.comunidad] || filas.find(x => x[0] === f.dataset.comunidad)[1];
+    f.addEventListener("mousemove", e => mostrarTooltip(e, `<b>${esc(f.dataset.comunidad)}</b> · ${del.length} licitaciones · ${eurosCorto(sumar(del))}`));
+    f.addEventListener("mouseleave", ocultarTooltip);
+    f.addEventListener("click", () => {
+      if (f.dataset.comunidad === "Otras") return;
+      $("f-comunidad").value = f.dataset.comunidad; actualizar();
+    });
+  });
+}
+
+// ---------- Tarjetas ----------
+function plazo(l) {
+  if (l.dias === null) return `<span class="plazo">Sin fecha de cierre</span>`;
+  if (l.dias < 0) return `<span class="plazo cerrado">✕ Plazo cerrado</span>`;
+  if (l.dias <= 7) return `<span class="plazo urgente">⏱ ${l.dias === 0 ? "Cierra hoy" : `Quedan ${l.dias} días`}</span>`;
+  return `<span class="plazo abierto">● Quedan ${l.dias} días</span>`;
+}
+
+function tarjeta(l) {
+  const bloques = Object.entries(l.fragmentos || {}).map(([b, frases]) =>
+    `<h4>${esc(b)}</h4><ul>${frases.map(f => `<li>${esc(f)}</li>`).join("")}</ul>`).join("")
+    || `<p class="vacio" style="padding:6px 0">No hay pliegos en el feed: revísalos en el enlace.</p>`;
+  return `<article class="tarjeta">
+    <div class="etiquetas">
+      ${l.publicada === ULTIMO_DIA ? `<span class="chip nueva">Nueva</span>` : ""}
+      <span class="chip tipo">${esc(l.tipo)}</span>
+      <span class="chip">${esc(l.comunidad)}</span>
+      ${plazo(l)}
+    </div>
+    <h3>${esc(l.titulo)}</h3>
+    <p class="organo">${esc(l.organo)} · Exp. ${esc(l.expediente)}</p>
+    <dl>
+      <div><dt>Sin IVA</dt><dd>${euros(l.importe_sin_iva)}</dd></div>
+      <div><dt>Con IVA</dt><dd>${euros(l.importe_con_iva)}</dd></div>
+      <div><dt>Duración</dt><dd>${esc(l.duracion || "—")}</dd></div>
+      <div><dt>Cierre</dt><dd>${l.cierre ? fecha(l.cierre) + " " + l.cierre.slice(11, 16) : "—"}</dd></div>
+      <div><dt>Publicada</dt><dd>${fecha(l.publicada)}</dd></div>
+    </dl>
+    <details><summary>Lo importante de los pliegos</summary>${bloques}</details>
+    <a class="enlace" href="${esc(l.enlace)}" target="_blank" rel="noopener">Ver licitación ↗</a>
+  </article>`;
+}
+
+function ordenar(lista) {
+  const criterio = $("orden").value;
+  const abiertasPrimero = (a, b) => ((a.dias ?? -1) < 0) - ((b.dias ?? -1) < 0);
+  return [...lista].sort((a, b) =>
+    criterio === "importe" ? (b.importe_sin_iva || 0) - (a.importe_sin_iva || 0) :
+    criterio === "publicada" ? b.publicada.localeCompare(a.publicada) :
+    abiertasPrimero(a, b) || (a.cierre || "9").localeCompare(b.cierre || "9"));
+}
+
+function pintarTarjetas(lista) {
+  const ordenadas = ordenar(lista);
+  $("titulo-resultados").textContent = `${lista.length} licitaciones`;
+  $("resultados").innerHTML = ordenadas.slice(0, mostradas).map(tarjeta).join("")
+    || `<p class="vacio">No hay licitaciones con estos filtros.</p>`;
+  $("mas").hidden = ordenadas.length <= mostradas;
+}
+
+// ---------- Exportar CSV (se abre en Excel) ----------
+function descargarCSV() {
+  const columnas = ["publicada", "expediente", "organo", "comunidad", "titulo", "tipo", "importe_sin_iva",
+                    "importe_con_iva", "duracion", "cierre", "enlace"];
+  const celda = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
+  const filas = ordenar(filtradas()).map(l => columnas.map(c =>
+    typeof l[c] === "number" ? celda(l[c].toFixed(2).replace(".", ",")) : celda(l[c])).join(";"));
+  const blob = new Blob(["﻿" + [columnas.join(";"), ...filas].join("\n")], { type: "text/csv;charset=utf-8" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "licitaciones.csv" });
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+// ---------- Todo junto ----------
+function actualizar() {
+  const lista = filtradas();
+  pintarIndicadores(lista);
+  pintarGraficaDias(lista);
+  pintarGraficaComunidades(lista);
+  pintarTarjetas(lista);
+}
+
+["f-texto", "f-tipo", "f-comunidad", "f-desde", "f-hasta", "f-max", "f-abiertas", "orden"].forEach(id =>
+  $(id).addEventListener(id === "f-texto" || id === "f-max" ? "input" : "change", () => { mostradas = POR_PAGINA; actualizar(); }));
+$("limpiar").addEventListener("click", () => {
+  ["f-texto", "f-tipo", "f-comunidad", "f-desde", "f-hasta", "f-max"].forEach(id => $(id).value = "");
+  $("f-abiertas").checked = false; actualizar();
+});
+$("mas").addEventListener("click", () => { mostradas += POR_PAGINA; pintarTarjetas(filtradas()); });
+$("csv").addEventListener("click", descargarCSV);
+window.addEventListener("resize", () => pintarGraficaDias(filtradas()));
+actualizar();
+</script>
+</body>
+</html>

@@ -1,0 +1,555 @@
+[
+ {
+  "publicada": "2026-11-06",
+  "expediente": "26 031 SR RR ASS AB11",
+  "organo": "Dirección General de Transformación Digital de los Servicios Públicos",
+  "comunidad": "España",
+  "titulo": "Serviciio de soporte de sistemas y DevOps a la infraestructura autogestionada de los sistemas competencia del servicio de desarrollo",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BkhvD9aX2%2BE7u6%2B%2FR7DUoA%3D%3D",
+  "importe_sin_iva": 59997.0,
+  "importe_con_iva": 64196.79,
+  "duracion": "9 meses",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "72200000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "15916/2026",
+  "organo": "Junta de Gobierno del Ayuntamiento de Algemesí",
+  "comunidad": "C. Valenciana",
+  "titulo": "Plataforma de gestión de video actas para sesiones plenarias (modo SaaS)",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nlrc260ReNW8ebB%2FXTwy0A%3D%3D",
+  "importe_sin_iva": 5900.0,
+  "importe_con_iva": 7139.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-23 23:59:00",
+  "cpv": [
+   "72510000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "HUSE 101/26 PASA",
+  "organo": "Servicio de Salud de las Illes Balears",
+  "comunidad": "Illes Balears",
+  "titulo": "Adquisición de equipos de desarrollo, entrenamiento y producción de herramientas IA para el Hospital Universitario Son Espases",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mmayL3RsRMe2gkLQ8TeYKA%3D%3D",
+  "importe_sin_iva": 59974.18,
+  "importe_con_iva": 72568.76,
+  "duracion": "1 mes",
+  "cierre": "2026-11-20 15:00:00",
+  "cpv": [
+   "30200000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "SUM015/2026",
+  "organo": "Rector de la Universidad de León",
+  "comunidad": "Castilla y León",
+  "titulo": "Suministro de licencias, suscripciones y servicios de mantenimiento y soporte asociados a la plataforma de copias de seguridad de la Universidad de León.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uo56q96MHU3N3k3tjedSGw%3D%3D",
+  "importe_sin_iva": 47520.66,
+  "importe_con_iva": 57500.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "48710000",
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "611/2026",
+  "organo": "Alcaldía del Ayuntamiento de Calamocha",
+  "comunidad": "Aragón",
+  "titulo": "Contrato mixto de suministro y servicios para la implantación, migración, alojamiento, mantenimiento y soporte de una aplicación informática de gestión de recursos humanos y nóminas del Ayuntamiento de Calamocha.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tKP4gOpMD9Q7u6%2B%2FR7DUoA%3D%3D",
+  "importe_sin_iva": 54660.0,
+  "importe_con_iva": 66138.6,
+  "duracion": "4 años",
+  "cierre": "2026-11-16 23:59:00",
+  "cpv": [
+   "48450000",
+   "72263000",
+   "72267000",
+   "72268000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "SU-06/26",
+  "organo": "Alcaldía del Ayuntamiento de Lucena",
+  "comunidad": "Andalucía",
+  "titulo": "Suministro, bajo la modalidad de software como servicio, de la plataforma electrónica para la gestión y tramitación de los sistemas dinámicos de adquisición del Ayuntamiento de Lucena, con soporte técnico para empleados municipales y operadores económicos.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9fqXRNS377f10HRJw8TEnQ%3D%3D",
+  "importe_sin_iva": 48000.0,
+  "importe_con_iva": 58080.0,
+  "duracion": "4 años",
+  "cierre": "2026-10-09 23:59:00",
+  "cpv": [
+   "30211300",
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "26/ANT/49664",
+  "organo": "Rectorado de la Universidad de Sevilla",
+  "comunidad": "Andalucía",
+  "titulo": "Suministro de 12 licencias de Proxmox VE Standard Subscription 2 CPUs/year",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6g8L6H7ZvChWhbmkna2nXQ%3D%3D",
+  "importe_sin_iva": 11000.0,
+  "importe_con_iva": 13310.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-20 18:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "B41632266-2026/000041-PcAS",
+  "organo": "Gerencia de Aguas de Huesna SL.",
+  "comunidad": "Andalucía",
+  "titulo": "Suministro de licencias de microsoft 365",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xA%2B2iquuiZScCF8sV%2BqtYA%3D%3D",
+  "importe_sin_iva": 33310.32,
+  "importe_con_iva": 40305.49,
+  "duracion": "12 meses",
+  "cierre": "2026-12-09 23:59:00",
+  "cpv": [
+   "48218000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "994/2026",
+  "organo": "Junta de Gobierno del Ayuntamiento de Viso del Marqués",
+  "comunidad": "Castilla-La Mancha",
+  "titulo": "Contrato de servicios de delegado de protección de datos y asesoramiento al Excmo. Ayuntamiento de Viso del Marques",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iQMec70z2wWAAM7L03kM8A%3D%3D",
+  "importe_sin_iva": 3800.0,
+  "importe_con_iva": 4598.0,
+  "duracion": "2 años",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "72310000",
+   "79100000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "2026/ETSAE0921/00001827E",
+  "organo": "Dirección de Asuntos Económicos del Ejército",
+  "comunidad": "Madrid",
+  "titulo": "Mantenimiento Software BeSport DIAPER",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NY1c7jdesp1PpzdqOdhuWg%3D%3D",
+  "importe_sin_iva": 51595.0,
+  "importe_con_iva": 62429.95,
+  "duracion": "",
+  "cierre": "2026-12-21 10:00:00",
+  "cpv": [
+   "72514000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "2531/2026",
+  "organo": "Alcaldía del Ayuntamiento de Paterna de Rivera",
+  "comunidad": "Andalucía",
+  "titulo": "Contrato privado de las actuaciones musicales y pasacalles de la programación navideña 2026/2027.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zTi8Ie26N3U%2B1TMyIiZmzw%3D%3D",
+  "importe_sin_iva": 34000.0,
+  "importe_con_iva": 41140.0,
+  "duracion": "1 mes",
+  "cierre": "2026-11-13 23:59:00",
+  "cpv": [
+   "79952000",
+   "92312000",
+   "92312130"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "740/2026",
+  "organo": "Presidencia de la Fundación Municipal de Cultura",
+  "comunidad": "Castilla y León",
+  "titulo": "El objeto del presente contrato es la coproducción y programación de dos funciones del espectáculo de teatro HAPPY END, que\r\nse celebrarán los días 5 y 6 de marzo de 2027 en la Sala Norte a la Izquierda, así como la programación del taller ¿POR QUÉ LA IMAGINACIÓN Y FICCIÓN?, a realizarse del 2 al 4 de marzo de 2027 en las instalaciones del Teatro Calderón de Valladolid.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CaFS9%2B5akWAwYTJJ03sHog%3D%3D",
+  "importe_sin_iva": 23400.0,
+  "importe_con_iva": 28314.0,
+  "duracion": "",
+  "cierre": "2026-11-23 23:59:00",
+  "cpv": [
+   "92310000",
+   "92312110",
+   "92312240"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "AS/2026/0000001140",
+  "organo": "Consejo de Administración de la Sociedad Mercantil Estatal de Gestión Inmobiliaria de Patrimonio, M.P.S.A. (Segipsa)",
+  "comunidad": "Madrid",
+  "titulo": "Servicio de evaluación técnica independiente de los sistemas de información de SEGIPSA",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5UerlaPPvq5rhBlEHQFSKA%3D%3D",
+  "importe_sin_iva": 45000.0,
+  "importe_con_iva": 54450.0,
+  "duracion": "12 meses",
+  "cierre": "2026-11-23 10:30:00",
+  "cpv": [
+   "72223000",
+   "72810000",
+   "79417000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "2026/2053",
+  "organo": "Alcaldía del Ayuntamiento de Santoña",
+  "comunidad": "Cantabria",
+  "titulo": "Servicio de conectividad de datos, renovación de la infraestructura de tecnologías de la información y adaptación al esquema nacional de seguridad del Ayuntamiento de Santoña.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3RLXQmsimdxWhbmkna2nXQ%3D%3D",
+  "importe_sin_iva": 44300.0,
+  "importe_con_iva": 53603.0,
+  "duracion": "4 años",
+  "cierre": "2026-12-10 09:00:00",
+  "cpv": [
+   "72000000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "10744H/2026",
+  "organo": "Alcaldia del Ayuntamiento de Marratxí",
+  "comunidad": "Illes Balears",
+  "titulo": "Contratación del suministro de equipo de seguridad informatica",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0ka%2B5fTA38ZLAIVZdUs8KA%3D%3D",
+  "importe_sin_iva": 21633.87,
+  "importe_con_iva": 26176.98,
+  "duracion": "2 meses",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "48730000",
+   "48732000",
+   "72232000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "1725997T",
+  "organo": "Presidencia de la Diputación Provincial de León",
+  "comunidad": "Castilla y León",
+  "titulo": "Servicios pagina Web eventos copa Diputación 2026-2029",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CpyFN9U7RF35Rey58Yagpg%3D%3D",
+  "importe_sin_iva": 4508.64,
+  "importe_con_iva": 5455.45,
+  "duracion": "1 año",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "72413000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "A41555749-2026/001232-PcAB",
+  "organo": "Gerencia de PRODETUR S.A.U.",
+  "comunidad": "Andalucía",
+  "titulo": "Suministro de dos equipamientos informáticos de tipo servidor",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BtQGxfa0a2iOUi78BmzhOQ%3D%3D",
+  "importe_sin_iva": 51239.67,
+  "importe_con_iva": 62000.0,
+  "duracion": "1 mes",
+  "cierre": "2026-11-20 15:00:00",
+  "cpv": [
+   "48800000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "1923071H",
+  "organo": "Concejalía Delegada de Hacienda y Régimen Interior del Ayuntamiento de Barbastro",
+  "comunidad": "Aragón",
+  "titulo": "El objeto de los trabajos consiste en la contratación del servicio de digitalización del fondo de Radio Juventud de Barbastro conservado en el Archivo municipal de Barbastro.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CsH0FWd9DAyHCIsjvJ3rhQ%3D%3D",
+  "importe_sin_iva": 16528.93,
+  "importe_con_iva": 20000.0,
+  "duracion": "1 año",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "72310000",
+   "72512000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "10299/2026",
+  "organo": "Junta de Gobierno del Ayuntamiento de Vinarós",
+  "comunidad": "C. Valenciana",
+  "titulo": "Contratación de la Programación del Encendido de luces de Navidad",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6xEusY9w3inECtSnloz%2BZQ%3D%3D",
+  "importe_sin_iva": 24000.0,
+  "importe_con_iva": 29040.0,
+  "duracion": "1 mes",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "92312100"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "916/2026",
+  "organo": "JUnta de Gobierno de la Mancomunidad de Servicios del Suroeste de Madrid",
+  "comunidad": "Madrid",
+  "titulo": "Adquisición de equipamiento para la dotación de dispositivos y programas tecnológicos para la prestación de los servicios sociales a las personas usuarias en el Centro de Servicios Sociales de la Mancomunidad de Servicios del Suroeste de Madrid",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nn%2B7EVjFwAuHCIsjvJ3rhQ%3D%3D",
+  "importe_sin_iva": 44225.0,
+  "importe_con_iva": 53512.25,
+  "duracion": "2 años",
+  "cierre": "2026-11-23 14:00:00",
+  "cpv": [
+   "30200000",
+   "32250000",
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "PA 5/2026",
+  "organo": "Fundación para la Investigación Biomédica del Hospital de La Princesa",
+  "comunidad": "Madrid",
+  "titulo": "El objeto del contrato incluirá la totalidad de los trabajos a realizar para la prestación de un servicio externo integral de asesoramiento y gestión en materia de propiedad intelectual e industrial, asesoramiento en derecho digital y nuevas tecnologías, soporte en RGPD Y LOPD-GDD, prestaciones que requiere el desarrollo de la actividad ordinaria de la Fundación de Investigación Biomédica del Hospital Universitario de La Princesa.",
+  "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/pa-52026-servicio-asesoramiento-materia-propiedad-industrial-e-intelectual-derecho",
+  "importe_sin_iva": 36465.0,
+  "importe_con_iva": null,
+  "duracion": "24 meses",
+  "cierre": "2026-11-23 14:00:00",
+  "cpv": [
+   "72300000",
+   "72310000",
+   "79110000",
+   "79120000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "CONTR 2026 0000274560",
+  "organo": "Agencia Digital de Andalucía",
+  "comunidad": "Andalucía",
+  "titulo": "renovación suscripciones software backup arcserve centralizado",
+  "enlace": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036519",
+  "importe_sin_iva": 28000.0,
+  "importe_con_iva": null,
+  "duracion": "24 meses",
+  "cierre": "2026-11-16 10:00:00",
+  "cpv": [
+   "48710000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "EJIE-2026-143",
+  "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+  "comunidad": "País Vasco",
+  "titulo": "Servicios FISCALICEX para Tribunal Vasco de Cuentas Públicas (TVCP)",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758202/es_doc/index.html",
+  "importe_sin_iva": 16000.0,
+  "importe_con_iva": null,
+  "duracion": "12 meses",
+  "cierre": "2026-11-23 10:00:00",
+  "cpv": [
+   "72600000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "001-2026",
+  "organo": "Garbitania Zero Zabor S.L.-Consejo de Administración",
+  "comunidad": "País Vasco",
+  "titulo": "Dirección y ejecución del proceso de cambio digital",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758937/es_doc/index.html",
+  "importe_sin_iva": 60000.0,
+  "importe_con_iva": null,
+  "duracion": "2 años",
+  "cierre": "2026-11-27 14:00:00",
+  "cpv": [
+   "72222000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "005_26000057",
+  "organo": "Institut Municipal d'Hisenda de Barcelona",
+  "comunidad": "Cataluña",
+  "titulo": "Subministrament de la renovació de les subscripcions i suport de llicències DB2 Connect IBM, amb mesures de contractació pública sostenible",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/9f94346d-9c28-4a0f-baa5-bfc9c1eb10b2/300931216",
+  "importe_sin_iva": 4200.0,
+  "importe_con_iva": null,
+  "duracion": "",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "48781000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "G5038-000046/2026",
+  "organo": "Consell Comarcal de l'Alt Penedès",
+  "comunidad": "Cataluña",
+  "titulo": "L’objecte del contracte és la contractació d'una plataforma de software de comptabilitat i gestió energètica dels subministraments amb la finalitat de disposar d’una eina per al control, seguiment i anàlisi dels consums i costos energètics.\n\nAquesta eina constitueix un instrument de suport a l'assistència i col·laboració tècnica del Consell Comarcal, a través de l'Àrea de Territori i Sostenibilitat, presta als municipis de la comarca de l'Alt Penedès, facilitant la monitorització dels consums dels equipaments i infraestructures municipals, l'optimització de la despesa energètica i l'assessorament en matèria d'eficiència energètica, estalvi energètic i foment de les energies renovables.\n\nLa disponibilitat d'una plataforma resulta necessària per garantir la continuïtat del servei d'assistència tècnica als ens locals de la comarca, així com per disposar d'informació actualitzada i eines d'anàlisi que permetin promoure una gestió energètica eficient dels equipaments municipals i contribuir als objectius de sostenibilitat i transició energètica.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/34ea2c1f-28cc-42fa-951d-f0bb32c62803/300922264",
+  "importe_sin_iva": 15000.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-11-20 15:00:00",
+  "cpv": [
+   "72200000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "EJIE-2026-129",
+  "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio de Mantenimiento de la aplicación Biobanco de BIOEF en modalidad AMS",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751701/es_doc/index.html",
+  "importe_sin_iva": 25662.03,
+  "importe_con_iva": null,
+  "duracion": "13 meses",
+  "cierre": "2026-11-06 10:00:00",
+  "cpv": [
+   "72200000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "PAS 48-2026",
+  "organo": "Fundación para la Investigación Biomédica del Hospital Universitario La Paz",
+  "comunidad": "Madrid",
+  "titulo": "El objeto del presente pliego es la contratación del suministro de equipos informáticos mediante el suministro de monitores ordenadores de sobremesa, teclados, ratones, auriculares con micrófono y cámaras web.",
+  "enlace": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-suministro-equipos-informaticos-fundacion-investigacion-biomedica",
+  "importe_sin_iva": 23500.0,
+  "importe_con_iva": null,
+  "duracion": "36 meses",
+  "cierre": "2026-11-23 18:00:00",
+  "cpv": [
+   "30213300"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "2026084EI",
+  "organo": "Ayuntamiento de Eibar-Alcalde del Ayuntamiento de Eibar",
+  "comunidad": "País Vasco",
+  "titulo": "TrendAI Flex (Credits) 33.802 kredituko hasierako zuzkidura eskuratzea urtebeterako. Kreditu horien helburua da gaur egun Udalean ezarrita dagoen Trend Micro segurtasun-soluzioa mantentzea eta udal sistemen, zerbitzarien eta lanpostuen arriskuak babesteko, detektatzeko eta kudeatzeko zerbitzuen jarraitutasuna bermatzea.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751758/es_doc/index.html",
+  "importe_sin_iva": 19605.16,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-11-06 18:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "2026_2113",
+  "organo": "Consell Comarcal del Bages",
+  "comunidad": "Cataluña",
+  "titulo": "L'objecte del contracte és l'execució d'actuacions en matèria de serveis professionals en consultoria i assessoraments tècnics centrats en les empreses i el producte agroalimentari de la comarca, a realitzar en el marc de les tasques que desenvolupen la Unitat de Turisme i el Servei de Promoció Econòmica i Desenvolupament Rural del Consell Comarcal del Bages.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/7b86afe1-83dc-406a-8312-431b990fe25d/300931950",
+  "importe_sin_iva": 19456.5,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-11-27 14:00:00",
+  "cpv": [
+   "72221000",
+   "77100000",
+   "77110000",
+   "79111000",
+   "79411000",
+   "79413000",
+   "79996000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-11-06",
+  "expediente": "005_26000057",
+  "organo": "Institut Municipal d'Hisenda de Barcelona",
+  "comunidad": "Cataluña",
+  "titulo": "Subministrament de la renovació de les subscripcions i suport de llicències DB2 Connect IBM, amb mesures de contractació pública sostenible",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/9f94346d-9c28-4a0f-baa5-bfc9c1eb10b2/300951682",
+  "importe_sin_iva": 4200.0,
+  "importe_con_iva": null,
+  "duracion": "",
+  "cierre": "2026-11-20 23:59:00",
+  "cpv": [
+   "48781000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ }
+]
