@@ -1,0 +1,793 @@
+[
+ {
+  "publicada": "2026-12-11",
+  "expediente": "HIL/2026/01/111",
+  "organo": "Gerencia del Hospital Intermutual de Levante",
+  "comunidad": "C. Valenciana",
+  "titulo": "Software para una comunicación interna directa con los empleados del Hospital Intermutual de Levante",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Dd%2F5rywWxkycTfjQf3USOg%3D%3D",
+  "importe_sin_iva": 36990.0,
+  "importe_con_iva": 44757.9,
+  "duracion": "4 años",
+  "cierre": "2026-12-28 13:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "El Presupuesto Base de Licitación asciende a un total de 36.990,00 € (44.757,90 € IVA incluido).",
+    "En este sentido, el Valor Estimado del Contrato, calculado en base a lo establecido en el artículo 101 de la LCSP asciende a 48.087,00 €.",
+    "DESCRIPCIÓN IMPORTE SIN IVA IVA 21 % IMPORTE CON IVA * 1ª ANUALIDAD 10.350,00 € 2.173,50 € 12.523,50 € 2ª ANUALIDAD 8.880,00 € 1.864,80 € 10.744,80 € 3ª ANUALIDAD 8.880,00 € 1.864,80 € 10.744,80 € 4ª ANUALIDAD 8.880,00 € 1.864,80 € 10.744,80 € PBL 36.990,00 € 7.767,90 € 44.757,90 € Incremento UDS (10%) 3.699,00 € 776,79 € 4.475,79 € Posible Modific"
+   ],
+   "Forma de pago": [
+    "- El incumplimiento de la forma de facturación, de conformidad con lo establecido en la Cláusula Particular 7ª del presente Pliego, dará lugar a la imposición de una penalización económica por importe de 50 € por cada infracción constatada, sin perjuicio de que, en caso de reincidencia o persistencia en el incumplimiento, el contrato pueda ser resu",
+    "Siendo que el modo de facturación contemplado en el presente contrato mediante el pago de un importe variable mensual, la OFERTA ECONÓMICA que los licitadores deberán incluir en su oferta, se realizará conforme al modelo que se adjunta al presente Pliego (ANEXO III) y contendrá el importe total, con IVA y sin IVA, y en el mismo, se deberá cumplimen",
+    "La periodicidad de las facturas será mediante un PAGO DE CARÁCTER ANUAL."
+   ],
+   "Criterios y puntos": [
+    "La puntuación máxima que podrá obtener una propuesta es de 100 puntos.",
+    "HASTA 51 PUNTOS Será objeto de valoración el Presupuesto Base del Contrato, siendo esté el importe total ofertado para los cuatro años de contrato.",
+    "HASTA 49 PUNTOS Mediante una Memoria Técnica se valorará, hasta con 49 puntos, lo indicado en el apartado 2.8 del PPT:",
+    "A estos efectos, aquellos licitadores cuya oferta no alcance al menos un total de 24 puntos, no serán considerados aptos y, por tanto, se excluirán del proceso de contratación."
+   ],
+   "Fórmula del precio": [
+    "Po= Puntuación Obtenida Pm = Puntuación máxima posible Oe = Oferta más económica Of = Importe ofertado De conformidad con la fórmula expuesta, la oferta más económica recibirá la puntuación máxima (51 PUNTOS) y el resto de las ofertas obtendrán una puntuación de manera proporcional comparándola con la oferta más económica.",
+    "Es por ello por lo que, con carácter previo a la determinación de la puntuación económica, se aplicará el umbral de baja temeraria, por debajo del cual, se presumirá que la oferta resulta inviable por haber sido formulada en términos que la hacen anormalmente baja.",
+    "La fórmula para el cálculo de esta baja será la siguiente:"
+   ],
+   "Baja temeraria": [
+    "HIL/2026/01/111 H o s p i t a l I n t e r m u t u a l d e L e v a n t e www.hilevante.com Página 14 En este sentido, se considerará oferta económica anormalmente baja aquella inferior al 25% del valor medio de las ofertas recibidas.",
+    "Importe Baja Temeraria = media aritmética – (media aritmética x 0,25) [Siendo el cálculo de media aritmética = (Suma de todas las ofertas recibidas / número de ofertas recibidas)] De conformidad con la fórmula referenciada, si alguna de las ofertas incurriese en presunción de anormalidad se requeriría al licitador que la hubiese presentado para que"
+   ],
+   "Presentación": [
+    "Deberán efectuarse a través de la Plataforma de Contratación del Estado, hasta 2 días hábiles antes de la finalización del plazo de presentación de ofertas.",
+    "Presentación de ofertas Las proposiciones se presentarán exclusivamente de forma electrónica a través de la Plataforma de Contratación del Sector Público, en los formatos y plazos indicados en la cláusula particular correspondiente."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "51/2026",
+  "organo": "Comité de Dirección de Enwesa Operaciones, S.A., S.M.E.",
+  "comunidad": "Cantabria",
+  "titulo": "Servicio Mantenimiento Pagina Web, para Enwesa Operaciones, S.A. S.M.E.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oYih8L4Qk62Izo3LHNPGcQ%3D%3D",
+  "importe_sin_iva": 1750.0,
+  "importe_con_iva": 2117.5,
+  "duracion": "6 meses",
+  "cierre": "2026-12-21 11:00:00",
+  "cpv": [
+   "72413000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "Presupuesto de licitación - El PRESUPUESTO BASE DE LICITACIÓN conforme a lo previsto en el artículo de la 100 de la LCSP asciende a la cantidad de DOS MIL CIENTO DIECISIETE EUROS CON CINCUENTA CÉNTIMOS (2.117,50 €), IVA incluido, desglosado de la siguiente forma:",
+    "Valor estimado - El VALOR ESTIMADO del contrato, de conformidad con los criterios establecidos en el artículo 101 de la LCSP, asciende a TRES MIL QUINIENTOS EUROS (3.500,00 €), iva excluido, desglosado de la siguiente forma:",
+    "Establecer el presupuesto base de licitación, teniendo en cuenta los precios normales de mercado para este tipo de suministros, en un total de DOS MIL CIENTO DIECISIETE EUROS CON CINCUENTA CÉNTIMOS (2.117,50 €), iva incluido, desglosado de la siguiente forma:"
+   ],
+   "Duración y prórrogas": [
+    "Duración total - El presente contrato tendrá una duración de 6 meses desde su formalización.",
+    "Sin perjuicio de lo anterior, en el supuesto que la vigencia o aplicación efectiva de un Plan de Igualdad ofrezca dudas a la Mesa de Contratación (por ejemplo, no consta el período de vigencia o éste ha transcurrido ya sin que se conozca si se ha prorrogado o no) también podría solicitarse a la persona licitadora que presente una declaración relati"
+   ],
+   "Forma de pago": [
+    "Las facturas deberán ser conformadas por el Responsable del Contrato y deberá emitirse de conformidad con las disposiciones vigentes y, específicamente constará:"
+   ],
+   "Criterios y puntos": [
+    "- Reuniones presenciales en las instalaciones de Enwesa, máximo 15 puntos.",
+    "Reuniones presenciales “IN SITU” PUNTOS Mensual 5 puntos Quincenal 10 puntos Semanal 15 puntos - Años de experiencia en desarrollo Web y tecnologías libres, hasta 15 puntos.",
+    "Años de experiencia PUNTOS Entre 1 y 5 años 5 puntos Entre 5 y 10 años 10 puntos Mas de 10 años 15 puntos - Se acreditará mediante declaración responsable.",
+    "- La empresa licitadora cuenta con certificaciones ESG en vigor (máximo 5 puntos).",
+    "- Se asignará hasta un total de 65 puntos.",
+    "- Se asignará hasta un total de 100 puntos."
+   ],
+   "Fórmula del precio": [
+    "Po= Puntuación Obtenida Pl = Precio base de licitación.",
+    "7 Pm = Puntuación máxima posible.",
+    "Oe = Oferta más económica (no considerada anormalmente baja)."
+   ],
+   "Baja temeraria": [
+    "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales."
+   ],
+   "Presentación": [
+    "- La presentación de proposiciones y documentos, así como las notificaciones y comunicaciones entre el Órgano de Contratación y los interesados para este expediente se realizará exclusivamente a través de la plataforma de contratación del sector público.",
+    "PRESENTACIÓN DE PROPOSICIONES La presentación de proposiciones y documentos, así como las notificaciones y comunicaciones entre el Órgano de Contratación y los interesados para este expediente se realizará exclusivamente a través de la plataforma de contratación del sector público."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "FB 26/2026",
+  "organo": "Dirección de la Fundación Biodiversidad",
+  "comunidad": "Madrid",
+  "titulo": "Prestación de servicios especializados de desarrollo, evolución y soporte de aplicaciones y servicios tecnológicos basados en tecnologías Microsoft Azure Cloud y .NET, así como de consultoría, administración y soporte técnico especializado sobre servicios Microsoft 365, mediante un modelo de prestación bajo demanda y bolsa de horas.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OQ0vlJZi7RA7u6%2B%2FR7DUoA%3D%3D",
+  "importe_sin_iva": 43500.0,
+  "importe_con_iva": 52635.0,
+  "duracion": "3 años",
+  "cierre": "2027-01-11 14:00:00",
+  "cpv": [
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "VALOR ESTIMADO, PRESUPUESTO BASE Y PRECIO El valor estimado del contrato será de 130.500,00 € CIENTO TREINTA MIL QUINIENTOS € (impuestos no incluidos) para el periodo completo de ejecución del contrato, incluyendo las posibles prórrogas.",
+    "El presupuesto base será, de 43.500,00 € + 9.135,00 de IVA,00 = 52.635,00 € (con impuestos incluidos).",
+    "El importe de cada prórroga será de 43.500,00 € (impuestos no incluidos)."
+   ],
+   "Duración y prórrogas": [
+    "FECHA DE INICIO Y DURACIÓN DEL CONTRATO La duración del contrato será de 1 año desde la fecha de firma del contrato, con la posibilidad de realizar 2 posibles prórrogas de 1 año de duración cada una.",
+    "FECHA DE INICIO Y DURACIÓN DEL CONTRATO La duración del contrato será de 1 año desde la fecha de firma del contrato, con la posibilidad de realizar 2 posibles prórrogas de 1 año de duración cada una."
+   ],
+   "Forma de pago": [
+    "La facturación será de carácter mensual, desglosando el número de horas ejecutadas, y con informe técnico de los servicios prestados.",
+    "Si la factura y el informe se ha presentado correctamente y ha superado el procedimiento de conformidad de la dirección del expediente antes del día 10 del mes, se realizará el pago el día 25 de dicho mes, y si este fuera inhábil el inmediato hábil siguiente.",
+    "o Un 2% del importe mensual facturable por cada incidencia muy grave fuera del plazo establecido."
+   ],
+   "Criterios y puntos": [
+    "CRITERIOS TÉCNICOS (puntación máxima tras la aplicación de fórmula de puntuación técnica de 50 puntos) Criterios técnicos y funcionales (valoración sobre 100 puntos) Organización y gestión del servicio (máximo 35 puntos) Oferta plenamente alineada con las exigencias de organización y gestión del servicio (35-27) La oferta está completamente alienad",
+    "o los detalles aportados son tan escasos que no resultan suficientes, o no son coherentes Metodología técnica para la ejecución de los trabajos (máximo 35 puntos) Oferta plenamente alineada con las exigencias de organización y gestión del servicio (35-27) La oferta propone metodología alineada con la ejecución de los trabajos objeto del contrato, i",
+    "o los detalles aportados son tan escasos que no resultan suficientes, o no son coherentes Garantía de calidad, seguridad y gestión de entregables (máximo 30 puntos) Oferta plenamente alineada con las exigencias de Garantía de calidad, seguridad y gestión de entregables (30-24) La oferta propone unos procedimientos y mecanismos alineados con los req",
+    "CRITERIOS OBJETIVOS (máximo 50 puntos) Precio (máximo 35 puntos) FÓRMULA DE EVALUACIÓN DEL PRECIO:",
+    "Otros criterios evaluables de forma objetiva (máximo 15puntos) CERTIFICACIONES ADICIONALES de las que se dispone* (máximo 10 puntos) a) Microsoft Certified:",
+    "(2 puntos) b) Microsoft Certified:"
+   ],
+   "Fórmula del precio": [
+    "PT =50 x(70 x (Valoración técnica de la oferta−44) (Valoración técnica más alta−44) +30)% VT- valoración asignada a la oferta por el equipo técnico experto del 1 al 100 PT- puntuación técnica 50 - máximo de puntuación asignada en cada pliego a la oferta técnica 44 puntuación mínima de una oferta calificada de aceptable 70- puntuación a asignable a ",
+    "PE= Porcentaje (%)de baja de la oferta Porcentaje (%)de la baja de la oferta con mejor precio 𝑥 35 Se considerarán como baja temeraria todas aquellas propuestas cuyo valor sea, en cualquier de las categorías a ofertar un 30% inferior a la media aritmética de las ofertas que hayan pasado la fase anterior.",
+    "El presupuesto base será, de 43.500,00 € + 9.135,00 de IVA = 52.635,00 € (con impuestos incluidos)."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "99/1237/26/2",
+  "organo": "Presidencia de la Fundació Universitat-Empresa de Valéncia(Consell Social de la Universitat de Valéncia. Estudi General de Valéncia) de la Comunitat Valenciana",
+  "comunidad": "C. Valenciana",
+  "titulo": "Servicios de consultoría para el asesoramiento, apoyo y gestión de la certificación de la que dispone la Fundación ADEIT, de conformidad con el Esquema Nacional de Seguridad (ENS) nivel medio, así como el suministro y la puesta en marcha de una plataforma para la gestión de todos los procedimientos y requerimientos del ENS.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HsXqaOsqPduGCFcHcNGIlQ%3D%3D",
+  "importe_sin_iva": 47200.0,
+  "importe_con_iva": 57112.0,
+  "duracion": "3 años",
+  "cierre": "2026-12-30 23:59:00",
+  "cpv": [
+   "30211300",
+   "72000000",
+   "72220000",
+   "72263000",
+   "72268000",
+   "72810000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Forma de pago": [
+    "p) Asistir a los actos de recepción y suscribir la/s Acta/s de Recepción (o documento que acredite la conformidad o disconformidad en el cumplimiento) y en su caso dar o no la conformidad con las facturas presentadas.",
+    "A estos efectos, de conformidad con el apartado dos de la disposición adicional trigésima segunda de la LCSP, el contratista deberá hacer constar en cada factura presentada, la identificación tanto del órgano administrativo con competencias en materia de contabilidad pública, como del órgano de contratación y del destinatario, según lo dispuesto en",
+    "Para que haya lugar al inicio del cómputo de plazo para el devengo de intereses, el contratista deberá haber cumplido la obligación de presentar la factura ante el registro administrativo correspondiente en los términos establecidos en la normativa vigente sobre factura electrónica, en tiempo y forma, en el plazo de treinta días desde la fecha de e"
+   ],
+   "Fórmula del precio": [
+    "b) Deberán ser formulados de manera objetiva, con pleno respeto a los principios de igualdad, no discriminación, transparencia y proporcionalidad, y no conferirán al órgano de contratación una libertad de decisión ilimitada.",
+    "En el CCP se establecerá, si así lo considera el órgano de contratación, la fórmula para considerar que una oferta resulta inviable por haber sido formulada en términos que la hacen anormalmente baja, teniendo en cuenta la oferta en su conjunto."
+   ],
+   "Baja temeraria": [
+    "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales."
+   ],
+   "Presentación": [
+    "De conformidad con lo previsto en la D.A 15º de la LCSP tanto la presentación de ofertas y solicitudes de participación como las notificaciones y comunicaciones derivadas de los mismos se realizarán por medios exclusivamente electrónicos dando cumplimiento a las condiciones y requisitos previstos en la normativa contractual.",
+    "La presentación de proposiciones se hará únicamente por medios electrónicos, a través de la plataforma de contratación pública electrónica del Estado.",
+    "La presentación de las proposiciones se realizará conforme a la configuración de “sobres” o “archivos electrónicos” que se determina en el CCP de cada licitación, y conforme a la siguiente estructura y contenido."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "15438/2026",
+  "organo": "Alcaldía del Ayuntamiento de Laguna de Duero",
+  "comunidad": "Castilla y León",
+  "titulo": "Contrato de servicios de mantenimiento integral del sistema de control de accesos, parque de hardware y soporte de custodia legal de datos historicos de control horario",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GYt410lH0mDi0Kd8%2Brcp6w%3D%3D",
+  "importe_sin_iva": 30578.51,
+  "importe_con_iva": 37000.0,
+  "duracion": "4 años",
+  "cierre": "2026-12-28 23:59:00",
+  "cpv": [
+   "42961100",
+   "50324100",
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "El importe anual acumulado en el año de mayor ejecución dentro del trienio será de al menos el 70 por ciento de la anualidad media del contrato, cifrado en 5.351,24 euros.",
+    "El importe anual acumulado en el año de mayor ejecución dentro del trienio será de al menos el 70 por ciento de la anualidad media del contrato, cifrado en 5.351,24 euros.",
+    "VALOR ESTIMADO El Valor Estimado del contrato (VEC), calculated conforme al artículo 101 de la LCSP para la duración inicial íntegra de cuatro (4) años (48 meses), sin previsión de prórrogas contractuales ni modificaciones previstas, asciende a la cantidad de 30.578,51 euros (excluido el Impuesto sobre el Valor Añadido)."
+   ],
+   "Duración y prórrogas": [
+    "Al ser un contrato de duración plurianual (4 años), el volumen anual de negocios exigido será de al menos una vez y media el valor anual medio del contrato, fijándose en 11.466,95 euros.",
+    "Al ser un contrato de duración plurianual (4 años), el volumen anual de negocios exigido será de al menos una vez y media el valor anual medio del contrato, fijándose en 11.466,95 euros.",
+    "Dicha cuantía es inferior al umbral legal de regulación armonizada (215.000 euros), habilitando plenamente el procedimiento abierto simplificado ordinario (artículo 159.1.a de la LCSP) conforme al artículo 101 de la LCSP para la duración inicial íntegra de cuatro (4) años (48 meses), sin previsión de prórrogas contractuales ni modificaciones previs"
+   ],
+   "Forma de pago": [
+    "A estos efectos, de conformidad con el apartado dos de la disposición adicional trigésima segunda de la LCSP, el contratista deberá hacer constar en cada factura presentada, la identificación tanto del órgano administrativo con competencias en materia de contabilidad pública, como del órgano de contratación y del destinatario, según lo dispuesto en",
+    "Para que haya lugar al inicio del cómputo de plazo para el devengo de intereses, el contratista deberá haber cumplido la obligación de presentar la factura ante el registro administrativo correspondiente en los términos establecidos en la normativa vigente sobre factura electrónica, en tiempo y forma, en el plazo de treinta días desde la fecha de e",
+    "En todo caso, si el contratista incumpliera el plazo de treinta días para presentar la factura ante el registro administrativo correspondiente en los términos establecidos en la normativa vigente sobre factura electrónica, el devengo de intereses no se iniciará hasta transcurridos treinta días desde la fecha de la correcta presentación de la factur"
+   ],
+   "Criterios y puntos": [
+    "Puntuación máxima asignable al criterio económico (100 puntos).",
+    "Ponderación del Criterio Económico (100 Puntos) La adjudicación recaerá en el licitador que presente la mejor oferta económica evaluada con arreglo a la siguiente fórmula de proporcionalidad inversa:",
+    "Puntuación máxima asignable al criterio económico (100 puntos)."
+   ],
+   "Fórmula del precio": [
+    "Según lo indicado en la prescripción 3 del Pliego de Prescripciones Técnicas (criterio único – PRECIO -) “La adjudicación recaerá en el licitador que presente la mejor oferta económica evaluada con arreglo a la siguiente fórmula de proporcionalidad inversa:",
+    "Anualid ad Aplicación 9205.20600 (Software) Aplicación 9205.216 (Hardware) Total Anualidad (IVA Inc.) 2027 4.284,00 € + 899,64 € (IVA) = 5.183,64 € 3.360,63 € + 705,73 € (IVA) = 4.066,36 € 9.250,00 € 2028 4.284,00 € + 899,64 € (IVA) = 5.183,64 € 3.360,63 € + 705,73 € (IVA) = 4.066,36 € 9.250,00 € 2029 4.284,00 € + 899,64 € (IVA) = 5.183,64 € 3.360,"
+   ],
+   "Baja temeraria": [
+    "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales.",
+    "Tratamiento de Ofertas Anormales o Desproporcionadas (artículo 149 de la LCSP) La identificación y tramitación de las ofertas incursas en presunción de anormalidad o temeridad se regirá por lo dispuesto en el artículo 149 de la LCSP y en el artículo 85 del Real Decreto 1098/2001 (RGLCAP)."
+   ],
+   "Presentación": [
+    "De conformidad con el artículo 159.4 a) y 6 LCSP, los licitadores que se presenten a licitaciones realizadas a través del procedimiento simplificado deberán estar inscritos en el correspondiente Registro Oficial de Licitadores en la fecha final de presentación de ofertas, siempre que con ello no se vea limitada la concurrencia.",
+    "En todo caso, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de ofertas.",
+    "Finalizado el plazo de presentación de ofertas, la Mesa de Contratación realizará el acto de apertura del sobre o archivo electrónico, y en la misma sesión, la mesa procederá a calificar la declaración presentada por los licitadores."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "2026SU00041",
+  "organo": "Rectorado de la Universitat de València",
+  "comunidad": "C. Valenciana",
+  "titulo": "Suministro de licencias para el análisis de similitud textual con integración en el Aula Virtual Moodle.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KVLI0k4WwDmLAncw3qdZkA%3D%3D",
+  "importe_sin_iva": 49500.0,
+  "importe_con_iva": 59895.0,
+  "duracion": "3 años",
+  "cierre": "2026-12-18 15:00:00",
+  "cpv": [
+   "48218000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Duración y prórrogas": [
+    "8.- CONDICIONES DE EJECUCIÓN 8.1 Duración La duración del contrato será de tres (3) años a contar desde la fecha de su formalización, prevista para el 1 de enero de 2027, con fecha de vencimiento el 31 de diciembre de 2029."
+   ],
+   "Forma de pago": [
+    "8.2 Facturación y pago La facturación se realizará de forma anual y por adelantado al inicio de cada periodo de servicio.",
+    "La Universitat de València realizará el pago en un plazo máximo de 30 días desde la recepción de la factura correctamente emitida."
+   ],
+   "Baja temeraria": [
+    "En el supuesto que la oferta esté incursa en presunción de anormalidad y se justifiquen adecuadamente las condiciones de la oferta, se podrá prever la presentación de una garantía complementaria de hasta un 5% del precio final ofertado."
+   ],
+   "Presentación": [
+    "Toda la documentación necesaria para la presentación de las ofertas estará disponible en la Plataforma desde el día de la publicación del anuncio y tendrá plenos efectos frente a los interesados, comenzando a contar los plazos a partir del día siguiente al de la publicación."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "FFIS/2026/7",
+  "organo": "Fundación para la Formación e Investigación Sanitarias de la Región de Murcia (FFIS)",
+  "comunidad": "Murcia",
+  "titulo": "Servicio de mantenimiento del software PK Ensayos",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=L1Ptinf2nNQ3vLk2DU2Ddg%3D%3D",
+  "importe_sin_iva": 15176.65,
+  "importe_con_iva": 18363.75,
+  "duracion": "3 años",
+  "cierre": "2027-01-11 09:00:00",
+  "cpv": [
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "el importe asciende a un total de 15.176,65 €, 5.058,88 euros anuales, lo que determina una exposición económica limitada para la FFIS en caso de eventual incumplimiento contractual."
+   ],
+   "Forma de pago": [
+    "El pago se realizará anualmente, tras la presentación de la factura expedida de acuerdo con la normativa vigente sobre factura electrónica, en un plazo aproximado de 30 días naturales, a contar desde la fecha de aprobación de la factura por parte de la entidad contratante."
+   ],
+   "Presentación": [
+    "La presentación de proposiciones se llevará a cabo utilizando medios electrónicos, de conformidad con los requisitos establecidos en la Disposición adicional decimoquinta de la LCSP, salvo que concurra alguna de las circunstancias previstas en el apartado 3 de la citada Disposición adicional de la LCSP.",
+    "La información y las especificaciones técnicas necesarias para la presentación electrónica de las proposiciones, incluido el cifrado y la validación de la fecha, se indicarán en el Anexo I (Instrucciones para la presentación de ofertas de forma electrónica a través de los servicios de licitación electrónica de la Plataforma de Contratación del Sect"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "2026000075",
+  "organo": "Junta de Gobierno del Ayuntamiento de Dos Hermanas",
+  "comunidad": "Andalucía",
+  "titulo": "Servicio de mantenimiento, actualización y soporte del Software SOSFY para el Servicio de Bomberos",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N8n3oVyKm%2FLua%2Fi14w%2FPLA%3D%3D",
+  "importe_sin_iva": 66720.0,
+  "importe_con_iva": 80731.2,
+  "duracion": "3 años",
+  "cierre": "2026-12-21 23:59:00",
+  "cpv": [
+   "72000000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "IMPORTE ANUAL DEL CONTRATO IMPORTE IVA (21 %) IMPORTE TOTAL 22.240,00 € 4.670,40 € 26.910,40 € 4.",
+    "PRESUPUESTO BASE DE LICITACIÓN PARA LOS TRES AÑOS DE CONTRATO IMPORTE 66.720,00 € IVA 21 % 14.011,20 € IMPORTE TOTAL 80.731,20 € 6.",
+    "El presupuesto resultante, se ha determinado en base a un importe anual del contrato, de veintidós mil doscientos cuarenta euros (22.240,00 €), con un 21% de IVA de cuatro mil seiscientos setenta euros con cuarenta céntimos (4.670,40 €), suponiendo un total de veintiséis mil novecientos diez euros con cuarenta céntimos (26.910,40 €)."
+   ],
+   "Forma de pago": [
+    "La empresa adjudicataria expedirá las facturas en el plazo de 30 días siguientes a la fecha de finalización del periodo de devengo, que será mensual."
+   ],
+   "Presentación": [
+    "Presentación de Ofertas y Documentación Administrativa La oferta se presentará exclusivamente de forma electrónica, a través de la “Herramienta de Preparación y Presentación de Ofertas” de la Plataforma de Contratación del Sector Público (en adelante, PCSP), en el plazo establecido en la invitación enviada, que no podrá ser inferior a diez días nat"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "20264075-V",
+  "organo": "Presidencia del Consejo de Administración de la Sociedad Estatal de Infraestructuras del Transporte Terrestre, S.M.E., S.A.",
+  "comunidad": "Centro (ES)",
+  "titulo": "Contrato de suministro de renovación de la suscripción de licencias de VMware vSphere para la Sociedad Estatal de Infraestructuras del Transporte Terrestre, S.M.E., S.A.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Mne%2BJzmr%2BnGqb7rCcv76BA%3D%3D",
+  "importe_sin_iva": 57600.0,
+  "importe_con_iva": 69696.0,
+  "duracion": "24 meses",
+  "cierre": "2026-12-18 14:00:00",
+  "cpv": [
+   "48218000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "Para proceder a su renovación, en fecha 20/11/2026 se publicó en la Plataforma de Contratación el expediente 20264068-V , “CONTRATO DE SUMINISTRO DE RENOVACION DE LA SUSCRIPCION DE LICENCIAS DE VMWARE VSPHERE PARA LA SOCIEDAD ESTATAL DE INFRAESTRUCTURAS DEL TRANSPORTE TERRESTRE, S.M.E., S.A.”, con un presupuesto base de licitación de 20.134,40 €, I",
+    "PRESUPUESTO BASE DE LICITACIÓN LICENCIAS TIPO DE LICENCIA UNIDADES PRECIO LICENCIA ANUAL TOTAL 2 AÑOS VMware vSphere 64 450,00 € 57.600,00 € IMPORTE TOTAL, SIN IVA 57.600,00 € IVA 21% 12.096,00 € IMPORTE TOTAL, CON IVA 69.696,00 € El PBL del contrato, entendido de acuerdo con el artículo 100 de la Ley 9/2017, de 8 de noviembre, de Contratos del sec",
+    "57.600,00 € Importe máximo de las eventuales prórrogas, sin IVA (€) 0,00 € Importe máximo por modificaciones previstas, sin IVA (€):"
+   ],
+   "Duración y prórrogas": [
+    "Duración El plazo de duración del contrato será de VEINTICUATRO (24) MESES, desde la fecha de activación de las licencias que deberá producirse el 16 de enero de 2027.",
+    "El presupuesto base de licitación de este contrato de suministro asciende a CINCUENTA Y SIETE MIL SEISCIENTOS EUROS (57.600,00 €) que incrementado con el 21% de IVA (12.096,00 €), asciende a un total de SESENTA Y NUEVE MIL SEISCIENTOS NOVENTA Y SEIS EUROS (69.696,00 €) para los 24 meses de duración del contrato.",
+    "DURACIÓN El plazo de duración del contrato será de VEINTICUATRO (24) MESES, desde la fecha de activación de las licencias que deberá producirse el 16 de enero de 2027."
+   ],
+   "Forma de pago": [
+    "El pago del precio se realizará de conformidad a lo establecido en el artículo 198 de la LCSP.",
+    "El pago se realizará mediante transferencia bancaria dentro de los 30 días siguientes a la fecha de presentación de cada factura, una vez se haya realizado el suministro y se hayan activado correctamente las licencias según lo establecido en el Pliego de Prescripciones Técnicas.",
+    "En el caso de no estar obligado al pago del impuesto referido se adjuntará una declaración responsable indicando que su facturación anual no supera el 1.000.000,00 € o certificado de la correspondiente Corporación Local indicando que está exenta del impuesto."
+   ],
+   "Criterios y puntos": [
+    "Puntuación de la Propuesta económica (PE) (máximo 100 puntos) Para determinar la puntuación económica de una oferta se procederá del siguiente modo:",
+    "✓ A la oferta económica del precio más bajo, IVA excluido, se le asignarán 100 puntos."
+   ],
+   "Fórmula del precio": [
+    "Al resto de las ofertas se le asignarán los puntos que correspondan proporcionalmente en función del precio ofertado, de acuerdo con la siguiente fórmula;",
+    "POB = Importe de la oferta más baja PM = Importe de la oferta a valorar PT = Puntuación total de la oferta a valorar Se determinarán las ofertas con valores anormales de acuerdo con los criterios establecidos en el artículo 85 del RGLCAP, en función del número de licitadores admitidos, a las cuales será de aplicación el procedimiento establecido en"
+   ],
+   "Baja temeraria": [
+    "La apreciación de valores desproporcionados en el criterio de precio se realizará mediante la aplicación del artículo 85 del Reglamento General de la Ley de Contratos de las Administraciones Públicas, aprobado por Real Decreto 1098/2001, de 12 de octubre (RGLCAP).",
+    "+34 915 916 629 - info@seitt.es Sociedad Estatal de Infraestructuras del Transporte Terrestre PCP SUMINISTRO PROCEDIMIENTO ABIERTO SIMPLIFICADO ABREVIADO ARTÍCULO 159.6 (Ley 9/2017) A los efectos de la apreciación del carácter anormal o desproporcionado de las ofertas se estará a lo establecido en el artículo 85 del RGLCSP, en función del número de"
+   ],
+   "Presentación": [
+    "Los licitadores deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado en la fecha final de presentación de ofertas.",
+    "A estos efectos, también se considerará admisible la proposición de las personas licitadoras que acrediten haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas.",
+    "Los Pliegos y demás documentación complementaria se pondrán a disposición de los licitadores a través de la Plataforma de Contratación del Sector Público, garantizando así el acceso a los mismos por medios electrónicos por lo que la presentación de las ofertas y la práctica de las notificaciones y comunicaciones derivadas del procedimiento de adjud"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "2026/ETSAE0038/00007373E",
+  "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
+  "comunidad": "Madrid",
+  "titulo": "TA ABSA/Adquisición de suministros de material electrónico, eléctrico y de comunicaciones para el Parque y Centro de Mantenimiento de Sistemas Hardware y Software.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YPjqbBuxdhswYTJJ03sHog%3D%3D",
+  "importe_sin_iva": 24793.39,
+  "importe_con_iva": 30000.0,
+  "duracion": "",
+  "cierre": "2026-12-24 15:00:00",
+  "cpv": [
+   "31700000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "2026/ETSAE0038/00007372E",
+  "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
+  "comunidad": "Madrid",
+  "titulo": "TA ABSA/Adquisición de repuestos, utillaje y elementos de transporte para la Unidad de Mantenimiento del Parque y Centro de Mantenimiento de Sistemas Hardware y Software",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KjmDl5xrxFwwYTJJ03sHog%3D%3D",
+  "importe_sin_iva": 41322.31,
+  "importe_con_iva": 50000.0,
+  "duracion": "",
+  "cierre": "2026-12-24 18:00:00",
+  "cpv": [
+   "34330000",
+   "44316000",
+   "44810000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "PRESUPUESTO BASE DE LICITACIÓN Presupuesto base de licitación 50.000,00 € E.",
+    "MINISTERIO DE DEFENSA SECRETARÍA DE ESTADO DIRECCIÓN GENERAL DE ASUNTOS ECONÓMICOS SUBDIRECCIÓN GENERAL DE CONTRATACIÓN Valor estimado del contrato 41.322,31 € F.",
+    "ADQUISICIÓN DE REPUESTOS, UTILLAJE Y ELEMENTOS DE TRANSPORTE PARA LA UNIDAD DE MANTENIMIENTO DEL PARQUE Y CENTRO DE MANTENIMIENTO DE SISTEMAS HARDWARE Y SOFTWARE, A ADJUDICAR POR PROCEDIMIENTO ABIERTO SIMPLIFICADO ABREVIADO - I.4 - ANUALIDAD IMPORTE ENTREGA DE MATERIAL Lote único Adquisición de material repuestos y utillaje 2027 41.322,31 € PCMSHS "
+   ],
+   "Forma de pago": [
+    "En todo caso, si el contratista incumpliera el plazo de treinta días para presentar la factura ante el FACE, en los términos establecidos en la normativa vigente sobre factura electrónica, el devengo de intereses no se iniciará hasta transcurridos treinta días desde la fecha de la correcta presentación de la factura, sin que la Administración haya ",
+    "No obstante, si se recibe la factura con posterioridad a la fecha en que tiene lugar dicha recepción, este plazo de treinta días se contará desde su correcta presentación por el contratista en el Punto General de Entrada de Facturas de la Administración General del Estado (FACE).",
+    "FORMA DE REALIZAR EL PAGO DEL PRECIO Forma de realizar el pago del precio ☐ Pago único previa entrega y recepción de conformidad con la totalidad del suministro."
+   ],
+   "Fórmula del precio": [
+    "EJERCICIO DOCUMENTO APLICACIÓN PRESUPUESTARIA IMPORTE hipótesis (a) Valor de ventas = (b) + (c) + (d) 100% R01:",
+    "(b)Total coste de ventas (MOD + MAT + GGF) = [(a) – R01] 76,06% valor total coste de producción PBL objetivo El coste de ventas es determinado conforme a la norma del ICAC para el cálculo del coste 38.030,00 € 50.000,00 € de producción completo a nivel industrial, que comprende los costes directos (MOD y MAT) y los gastos generales de fabricación (",
+    "Modo de acreditación OFERTA DEL LICITADOR A LA QUE SERÁ DE APLICACIÓN LA FÓRMULA Fórmula 𝑃𝑈𝑁𝑇𝑈𝐴𝐶𝐼𝑂𝑁 = 100 𝑋 𝐷𝐸𝑆𝐶 𝐿𝐼𝑁𝐸𝐴𝐿 𝐷𝐸𝑆𝐶 𝑀Á𝑋 DONDE - DESC LIC:"
+   ],
+   "Baja temeraria": [
+    "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales."
+   ],
+   "Presentación": [
+    "REGISTRO OFICIAL DE LICITADORES Y EMPRESAS CLASIFICADAS DEL SECTOR PÚBLICO Todos los licitadores que se presenten a licitaciones realizadas a través del procedimiento abierto simplificado abreviado deberán estar inscritos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, en la fecha final de presentación de ofertas s",
+    "Toda la documentación se presentará a través de la Plataforma de Contratación del Sector Público, a través de la “Herramienta de Preparación y Presentación de Ofertas”, siendo la fecha de cierre de admisión de las mismas el día y hora fijados en el anuncio de licitación y en la Plataforma de Contratación del Sector Público."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "INV26-0087",
+  "organo": "Presidencia de la Autoridad Portuaria de Baleares",
+  "comunidad": "Illes Balears",
+  "titulo": "Contratación de una Plataforma web de descripción archivística, gestión de objetos digitales y difusión del patrimonio documental de la Autoridad Portuaria de Baleares",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tIkmmVajoKx9Zh%2FyRJgM8w%3D%3D",
+  "importe_sin_iva": 29100.0,
+  "importe_con_iva": 35211.0,
+  "duracion": "1 año",
+  "cierre": "2027-01-13 14:00:00",
+  "cpv": [
+   "72252000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "Dicha cuantía se ha determinado aplicando de forma estricta el límite legal de una vez y media el Valor Estimado del Contrato, fijado en 123.600,00 euros al computar la duración inicial del expediente junto con la totalidad de las prórrogas y modificaciones previstas.",
+    "29.100,00 € sin IVA El presupuesto de adjudicación será el ofertado por el licitador en caso de resultar adjudicatario"
+   ],
+   "Duración y prórrogas": [
+    "Plazos y prórrogas Plazo de ejecución del contrato Un (1) año Plazo inicio del contrato:",
+    "108 PLIEGO DE CONDICIONES EXPEDIENTE INV26-0087.- “CONTRATACIÓN DE UNA PLATAFORMA WEB DE DESCRIPCIÓN ARCHIVÍSTICA, GESTIÓN DE OBJETOS DIGITALES Y DIFUSIÓN DEL PATRIMONIO DOCUMENTAL DE LA AUTORIDAD PORTUARIA DE BALEARES” El presente documento tendrá una validez de UN (1) año prorrogable tácitamente, salvo renuncia de una de las partes con una antela"
+   ],
+   "Forma de pago": [
+    "Salvo que en el Cuadro de Características se establezca otra forma de pago, la modalidad de pago del precio del contrato será la de abonos mensuales a cuenta del precio final.",
+    "La APB procederá al pago de la factura en el plazo máximo de treinta (30) días, a contar desde la fecha de recepción de la misma."
+   ],
+   "Criterios y puntos": [
+    "PLAN DE IMPLANTACIÓN Y METODOLOGÍA (Hasta 100 puntos.",
+    "Puntuación máxima del criterio 30 puntos después de haber aplicado el coeficiente de ponderación) Forma de valoración:",
+    "Puntuación máxima del criterio 50 puntos después de haber aplicado el coeficiente de ponderación) El precio a introducir por el contratista en la plataforma nunca podrá ser superior a:",
+    "(Máximo 100 puntos antes de aplicar el coeficiente de ponderación).",
+    "- Se concederán 100 puntos a la propuesta que ofrezca un menor plazo de resolución definitiva en horas laborables.",
+    "(Máximo 100 puntos antes de aplicar el coeficiente de ponderación)."
+   ],
+   "Fórmula del precio": [
+    "- PT= (OfrAct / OfrMay) * PtsMax",
+    "𝑃𝑒𝑐 = 𝑃𝑀𝐴𝑋 · 1 𝑁º𝑂𝐹𝐸𝑅𝑇𝐴𝑆 (𝐼𝑚𝑝𝑜𝑟𝑡𝑒 𝑚𝑒𝑗𝑜𝑟 𝑜𝑓𝑒𝑟𝑡𝑎 𝐼𝑚𝑝𝑜𝑟𝑡𝑒 𝑜𝑓𝑒𝑟𝑡𝑎𝑖 + (𝑁º𝑂𝐹𝐸𝑅𝑇𝐴𝑆 − 1)) · 𝐵𝑖 𝐵𝑀𝐴𝑋",
+    "11 PLIEGO DE CONDICIONES EXPEDIENTE INV26-0087.- “CONTRATACIÓN DE UNA PLATAFORMA WEB DE DESCRIPCIÓN ARCHIVÍSTICA, GESTIÓN DE OBJETOS DIGITALES Y DIFUSIÓN DEL PATRIMONIO DOCUMENTAL DE LA AUTORIDAD PORTUARIA DE BALEARES” Se trata de una fórmula cuyo comportamiento es lineal, distribuye de forma proporcional las puntuaciones según el esfuerzo que real"
+   ],
+   "Baja temeraria": [
+    "En cualquier caso, se considerará desproporcionada la oferta inferior al presupuesto base de licitación en más de 40 unidades porcentuales con independencia de la puntuación obtenida en el resto de criterios.",
+    "En cualquier caso, se considerará desproporcionada la oferta inferior al presupuesto base de licitación en más de 40 unidades porcentuales con independencia de la puntuación obtenida en el resto de criterios."
+   ],
+   "Presentación": [
+    "8.-Presentación de proposiciones Las proposiciones deberán ser presentadas por medios electrónicos, en la forma determinada en este pliego, en caso contrario, serán excluidas.",
+    "DIRECCIÓN DE PRESENTACIÓN DE PROPOSICIONES EN FORMATO ELECTRÓNICO:",
+    "Desde esta dirección la empresa licitadora puede descargar una aplicación de escritorio que le permite la preparación y presentación de ofertas mediante sobre digital en aquellos expedientes para los cuales el órgano de contratación correspondiente lo haya posibilitado."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "20877/2026",
+  "organo": "Presidencia de Turismo de Ronda, S.A.",
+  "comunidad": "Andalucía",
+  "titulo": "servicio de Gestión del Control horario y Gestión de permisos, licencias eincidencias horarias de los empleados de la empresa pública Turismo de Ronda, S.A.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wDIPw2EZCj0wYTJJ03sHog%3D%3D",
+  "importe_sin_iva": 18952.16,
+  "importe_con_iva": 22932.11,
+  "duracion": "2 años",
+  "cierre": "2026-12-28 23:59:00",
+  "cpv": [
+   "31711310",
+   "48451000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "Presupuesto base de licitación del contrato El Presupuesto Base de Licitación correspondiente a los 2 años de duración del presente contrato, asciende a la cuantía de 18.952,16 euros al que se le adicionarán 3.979,95 euros en concepto de IVA, suponiendo un total de 22.932,11 euros.",
+    "Para su cálculo, se ha tenido en cuenta un importe unitario por trabajador y mes de 12,33 € más IVA, que se ajusta a los precios de mercado atendiendo a las especificaciones Cód.",
+    "Partida Coste base Gastos generales (13 %) Beneficio empresarial (6 %) Importe total Implantación y formación (año 1) 1.001,68 € 130,22 € 60,10 € 1.192,00 € Mantenimiento y soporte (por anualidad) 7.462,25 € 970,09 € 447,74 € 8.880,08 € A efectos de la proposición económica, los precios máximos, IVA excluido, son los siguientes:"
+   ],
+   "Duración y prórrogas": [
+    "Duración del contrato El plazo de ejecución del contrato de servicios será de 2 años, comenzando a partir del día hábil siguiente a la formalización del contrato.",
+    "Una vez formalizado el contrato con el adjudicatario, se estima un plazo de ejecución de 45 días, que incluirá la instalación, configuración y formación de los usuarios."
+   ],
+   "Forma de pago": [
+    "En todo caso, se facturará a mes vencido, debiendo ser la fecha de emisión de las facturas posterior al último día natural del mes en el que se preste el servicio.",
+    "Las facturas se presentarán mensualmente, indicando el precio unitario por empleado y el número de empleados comprendidos en el servicio prestado durante el mes que corresponda."
+   ],
+   "Criterios y puntos": [
+    "Hasta 50 puntos Se presentará conforme al siguiente modelo:",
+    "Hasta 50 puntos Se presentará conforme al siguiente modelo:",
+    "Puntuación máxima del bloque (5 o 45 puntos).",
+    "• Integraciones disponibles de forma nativa en la versión estándar de la solución, sin desarrollos a medida ni coste adicional, hasta un máximo de 10 puntos, conforme al siguiente detalle:",
+    "En definitiva, la puntuación máxima obtenida por cada una de las ofertas será la suma de la valoración de la oferta económica y de los criterios técnicos evaluables de forma automática, con un máximo de 100 puntos:",
+    "50 puntos para la oferta económica y 50 puntos para los criterios técnicos."
+   ],
+   "Fórmula del precio": [
+    "Cada bloque de la oferta económica se valorará de forma independiente de acuerdo a la fórmula adjunta, que otorga la puntuación máxima del bloque a la oferta más baja en dicho bloque, siempre y cuando no esté incursa en temeridad."
+   ],
+   "Baja temeraria": [
+    "Se considerarán, en principio, anormalmente bajas las ofertas cuyo precio unitario por usuario y mes (Bloque 2) sea inferior en más de 15 unidades porcentuales a la media aritmética de los precios unitarios ofertados.",
+    "Cuando se hubieran presentado una o dos ofertas, se considerará anormal la que sea inferior en más de 20 unidades porcentuales al precio máximo de dicho bloque."
+   ],
+   "Presentación": [
+    "Los licitadores deberán preparar y presentar sus ofertas obligatoriamente de forma electrónica a través de la herramienta de preparación y presentación de ofertas de la Plataforma de Contratación del Sector Público.",
+    "Las proposiciones, junto con la documentación preceptiva se presentarán, dentro del plazo de quince días naturales contados a partir del día siguiente al de publicación del anuncio de licitación en el Perfil de contratante, exclusivamente de forma electrónica a través de la Herramienta de Preparación y Presentación de ofertas que la Plataforma de C"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "026_15",
+  "organo": "Presidencia del Consejo de Administración de la Empresa Pública Sociedad de Servicios del Principado de Asturias, S.A., M.P.",
+  "comunidad": "Asturias",
+  "titulo": "Contrato que tiene por objeto el suministro de un servidor informático para la empresa pública Sociedad de Servicios del Principado de Asturias,  junto con los servicios de mantenimiento y asistencia técnica",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3CT0PHU9i9hPpzdqOdhuWg%3D%3D",
+  "importe_sin_iva": 49000.0,
+  "importe_con_iva": 59290.0,
+  "duracion": "8 meses",
+  "cierre": "2026-12-29 00:00:00",
+  "cpv": [
+   "48823000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "LIC 003-2026 Licencias SaaS",
+  "organo": "Gerencia de la Fundación para las Relaciones Laborales de Cantabria",
+  "comunidad": "Cantabria",
+  "titulo": "El objeto del contrato es el suministro, mediante suscripción en modalidad Software as a Service (SaaS), de las licencias necesarias para garantizar la continuidad operativa de la solución Salesforce actualmente implantada en la Fundación para las Relaciones Laborales de Cantabria.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9DFWt6rVdNCqb7rCcv76BA%3D%3D",
+  "importe_sin_iva": 13064.88,
+  "importe_con_iva": 16461.9,
+  "duracion": "24 meses",
+  "cierre": "2026-12-28 10:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "DATOS ECONÓMICOS DEL CONTRATO El valor estimado máximo del contrato es 32.243,50 euros más IVA que corresponda, teniendo en cuenta toda la vida del contrato, con posibilidad de prórrogas anuales hasta un máximo de CUATRO (4) años.",
+    "Concepto Lote 1 Lote 2 Total Duración inicial 2 años 1 año Costes directos estimados 10.080,00€ 2.169,72€ 12.249,72€ Gastos generales (10%) 1.008,00€ 216,97€ 1.224,97€ Beneficio industrial (6%) No se aplica 130,18€ 130,18€ Presupuesto sin IVA 11.088,00€ 2.516,88€ 13.604,88€ IVA (21%) 2.328,48€ 528,54€ 2.857,02€ Presupuesto Base de Licitación 13.416",
+    "fundacionorecla@orecla.com 12 | 31 En consecuencia, el presupuesto base de licitación del contrato asciende a 16.461,90 euros, IVA incluido, distribuido entre los dos lotes que integran el objeto."
+   ],
+   "Duración y prórrogas": [
+    "Duración inicial de dos (2) años, con posibilidad de dos (2) prórrogas sucesivas de un (1) año cada una, hasta alcanzar una duración máxima de cuatro (4) años.",
+    "Duración inicial de un (1) año, con posibilidad de tres (3) prórrogas sucesivas de un (1) año cada una, hasta alcanzar una duración máxima de cuatro (4) años.",
+    "Suministro de licencias Salesforce Se establece una duración inicial de dos (2) años, a contar desde la fecha de inicio de la prestación del suministro, con posibilidad de dos (2) prórrogas sucesivas de un (1) año cada una, hasta alcanzar una duración máxima de cuatro (4) años, incluidas las prórrogas."
+   ],
+   "Criterios y puntos": [
+    "La puntuación máxima total será de 100 puntos por lote, distribuidos del siguiente modo:",
+    "hasta 80 puntos Se otorgará la máxima puntuación (80 puntos) a la mejor oferta económica, atribuyendo la puntuación al resto de ofertas en proporción inversa mediante la aplicación de la siguiente fórmula:",
+    "10 puntos Se otorgarán 10 puntos cuando el tiempo de suministro sea igual o inferior a 8 horas laborables, 5 puntos cuando sea igual o inferior a 1 día 0 punto si el tiempo es igual al exigido en el Pliego Técnico.",
+    "Por cada lote, se otorgarán 5 puntos si la empresa licitadora asume el compromiso que se indica a continuación, además de cumplir los requisitos mínimos de comunicación del Pliego de Prescripciones Técnicas.",
+    "Si no asume el compromiso, se otorgarán 0 puntos.",
+    "Se otorgarán 5 puntos cuando la empresa licitadora se comprometa a poner a disposición de la Fundación un interlocutor técnico específico durante la vigencia del contrato."
+   ],
+   "Fórmula del precio": [
+    "P = puntuación obtenida por la oferta Ob= importe de la oferta económica más baja admitida Ov= importe de la oferta que se valora Aquellas proposiciones cuyo importe supere el presupuesto base de licitación serán rechazadas."
+   ],
+   "Baja temeraria": [
+    "Ofertas anormalmente bajas De conformidad con lo establecido en el artículo 149 de la LCSP, el órgano de contratación deberá identificar las ofertas que se encuentren incursas en presunción de anormalidad mediante la aplicación de los parámetros objetivos establecidos en este apartado."
+   ],
+   "Presentación": [
+    "La presentación de proposiciones se realizará a través de la Plataforma de Contratación del Sector Público.",
+    "Requisitos de software para la presentación de proposiciones a través de la plataforma de licitación del sector público:",
+    "El acceso a esta plataforma electrónica es gratuito y permite realizar la consulta y descarga de los pliegos del procedimiento, notificaciones, comunicaciones electrónicas, así como la presentación de proposiciones."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "825/2026",
+  "organo": "Presidencia del Instituto Insular de Deportes de Gran Canaria",
+  "comunidad": "Canarias",
+  "titulo": "Servicio de soporte, mantenimiento y mejora de la web del Instituto Insular de Deportes de Gran Canaria",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Zcugv5QUviAIYE3ZiZ%2BxmQ%3D%3D",
+  "importe_sin_iva": 10036.95,
+  "importe_con_iva": 10739.54,
+  "duracion": "12 meses",
+  "cierre": "2026-12-28 12:00:00",
+  "cpv": [
+   "72267100",
+   "72413000",
+   "72500000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "Presupuesto del contrato (*) …………………………………………………………………………………………………euros IGIC …………………………………………………………………………………………………euros (*) Presupuesto Base de Licitación total (PBL), que asciende a 10.036,95 euros (sin IGIC), con el siguiente desglose:"
+   ],
+   "Forma de pago": [
+    "FORMA DE PAGO 1º) El pago se realizará dentro de los 30 días naturales siguientes a partir de la fecha de aprobación por el Instituto Insular de Deportes de Gran Canaria de la factura o documento que acredite la realización del contrato, si éste es conforme al mismo y se ha efectuado la prestación del servicio.",
+    "A tal efecto podrá exigir, junto a la factura mensual, una certificación emitida por la representación legal de la empresa acreditativa de que se encuentra al corriente en el pago de las nóminas de acuerdo a las retribuciones fijadas en el convenio y la fecha en que fueron abonadas.",
+    "El informe constituye documentación necesaria para la conformidad de la factura."
+   ],
+   "Criterios y puntos": [
+    "Horas adicionales de evolución sin coste (20 puntos):",
+    "Tiempo de incidencias críticas (15 puntos):"
+   ],
+   "Fórmula del precio": [
+    "6º) En los casos en que alguna/s ofertas fueran presumiblemente ofertas inviables por haber sido formuladas en términos que las hacen anormalmente bajas, conforme a lo establecido en el apartado K.4 del Cuadro de Características, se requerirá a la licitadora/s incursa en temeridad dando un plazo suficiente para que justifiquen y desglosen razonada "
+   ],
+   "Presentación": [
+    "El acceso a esta plataforma electrónica es gratuito y permite realizar la consulta y descarga de los pliegos del expediente, notificaciones electrónicas, así como la presentación de proposiciones sin coste alguno.",
+    "La presentación de proposiciones y documentos, así como las notificaciones y comunicaciones entre el Órgano de Contratación y los interesados para este expediente se realizará exclusivamente en formato electrónico a través de la plataforma de licitación electrónica del Instituto Insular de Deportes de Gran Canaria cuyo acceso se encentra disponible",
+    "Es importante que los licitadores verifiquen con antelación suficiente, antes de la firma y envío de las proposiciones, los requisitos de software para la presentación de proposiciones a través de la plataforma VORTAL:"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "T-SU 20.22/11.2026",
+  "organo": "Gerencia de Transportes Interurbanos de Tenerife S.A.U.",
+  "comunidad": "Canarias",
+  "titulo": "Suministro de un servidor LLM (Large Language Model) propio para el desarrollo, validación, mantenimiento y evolución de la nueva Cámara de Compensación del Billete Único de Canarias, así como a los servicios asociados de instalación, configuración y puesta en marcha, a Transportes Interurbanos de Tenerife, S.A.",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fvJP0x%2F0AUy7JOCXkOhcDg%3D%3D",
+  "importe_sin_iva": 59500.0,
+  "importe_con_iva": 63665.0,
+  "duracion": "90 días",
+  "cierre": "2026-12-28 23:59:00",
+  "cpv": [
+   "48820000",
+   "51611100",
+   "72265000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "El presupuesto máximo de licitación para esta contratación, asciende a 63.665,00 euros (IGIC incluido), de acuerdo con el siguiente desglose:",
+    "59.500,00 euros* o Suministro de un (1) servidor LLM para infraestructuras de IA = 57.000,00 euros o Servicio de configuración e instalación del servidor = 2.500,00 euros - IGIC (7%) = 59.500,00 x 0,07 = 4.165,00 € ◼ Valor estimado del contrato:",
+    "En consecuencia, el valor estimado del contrato, calculado a efectos de determinar el régimen de publicidad y las demás reglas aplicables a la licitación, coincide con el presupuesto de licitación, excluido el IGIC, y asciende a un importe total de 59.500,00 euros, de acuerdo con el siguiente desglose:"
+   ],
+   "Forma de pago": [
+    "FACTURACIÓN Y PAGO DEL PRECIO A los efectos del pago, el adjudicatario emitirá una única factura donde se deberá desglosar y detallar todos los conceptos y, previa conformidad de TITSA, será abonada en el plazo de 30 días, mediante transferencia bancaria.",
+    "La factura presentada al cobro habrá de ajustarse a lo establecido en el Real Decreto 1619/2012, de 30 de noviembre, por el que se aprueba el Reglamento por el que se regulan las obligaciones de facturación, debiendo, además:",
+    "recepcionfacturasproveedores@titsa.com, y además, si se le requiere, a la dirección de correo del área responsable del contrato que se designe."
+   ],
+   "Criterios y puntos": [
+    "- En caso de que haya concurrido un solo licitador.- a) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada uno de los criterios de adjudicación se obtenga una puntuación igual o superior a 95 puntos:",
+    "Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 20 puntos porcentuales respecto al presupuesto de licitación (o precios unitarios máximos).",
+    "b) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada uno de los criterios de adjudicación se obtenga una puntuación igual o superior a 90 puntos:",
+    "Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 25 puntos porcentuales respecto al presupuesto de licitación (o precios unitarios máximos).",
+    "c) Cuando de la suma de las puntuaciones obtenidas por el licitador en cada uno de los criterios de adjudicación se obtenga una puntuación inferior a 90 puntos:",
+    "Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 30 puntos porcentuales respecto al presupuesto de licitación (o precios unitarios máximos)."
+   ],
+   "Fórmula del precio": [
+    "hasta 70 puntos Precio global, suministro y servicios 70 puntos Se asignará la máxima puntuación (70) a la oferta más económica, puntuándose las restantes ofertas a partir de la siguiente fórmula:"
+   ],
+   "Baja temeraria": [
+    "Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 10 puntos porcentuales respecto a la media aritmética de las ofertas presentadas.",
+    "Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 15 puntos porcentuales respecto a la media aritmética de las ofertas presentadas.",
+    "Se considerará oferta desproporcionada o anormalmente baja, aquella que presente un precio inferior a 20 puntos porcentuales respecto a la media aritmética de las ofertas presentadas."
+   ],
+   "Presentación": [
+    "4.7 Plazos, lugar de presentación de ofertas e información a) El plazo de presentación de ofertas será el que se indique en el anuncio de licitación que se publique, no admitiéndose ofertas a partir de las 23:59 horas del último día, salvo que éste sea sábado o inhábil, en cuyo caso el plazo concluirá a las 23:59 horas (huso horario peninsular) del",
+    "8 se hayan cursado a través de la Plataforma de Contratación del Sector Público y hayan sido formuladas con al menos 3 días hábiles antes del vencimiento del plazo de presentación de ofertas."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "1879068R",
+  "organo": "Alcaldia del Ayuntamiento de Arroyo de la Encomienda",
+  "comunidad": "Castilla y León",
+  "titulo": "Suministro en régimen de arrendamiento de una solución SaaS y aplicación móvil para la gestión de la Agrupación de Voluntarios de Protección Civil",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7buF5okNMvW2gkLQ8TeYKA%3D%3D",
+  "importe_sin_iva": 1850.0,
+  "importe_con_iva": 2238.5,
+  "duracion": "2 años",
+  "cierre": "2026-12-28 23:59:00",
+  "cpv": [
+   "48000000",
+   "72416000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "Unidad Cantidad Precio unitario sin IVA Total sin IVA Implantación, configuración, migración y formación inicial 1 250,00 € 250,00 € Solución SaaS, alojamiento, mantenimiento, actualizaciones y soporte anual 2 anualidades 800,00 € 1.600,00 € TOTAL 1.850,00 € IVA (21 %) 388,50 € PRESUPUESTO BASE DE LICITACIÓN 2.238,50 € Desglose estimativo de costes",
+    "Solución SaaS 800,00 € 168,00 € 968,00 € Cada prórroga anual (2029 y 2030), en su caso 800,00 € 168,00 € 968,00 € B.2.- VALOR ESTIMADO DEL CONTRATO (Cláusula 3.B).",
+    "Componente Importe sin IVA Implantación inicial 250,00 € Cuatro anualidades de Saas y servicio (800,00 € × 4) 3.200,00 € Modificaciones previstas 0,00 € VALOR ESTIMADO DEL CONTRATO 3.450,00 € B.3.- CRÉDITO PRESUPUESTARIO Y FINANCIACIÓN (Cláusula 4.A y C)."
+   ],
+   "Forma de pago": [
+    "g) La conformidad a las facturas o documentos sustitutivos se llevará a cabo mediante la firma electrónica de los mismos por parte del responsable del contrato, implicando dicho CONTRATACIÓN Expediente 1879068R NIF:",
+    "La implantación, configuración, migración y formación inicial se abonarán mediante una única factura una vez realizada la puesta en servicio y firmada la correspondiente conformidad.",
+    "La SaaS, alojamiento, mantenimiento, actualizaciones y soporte se facturarán trimestralmente por periodos vencidos, por la parte proporcional del precio anual adjudicado."
+   ],
+   "Criterios y puntos": [
+    "CRITERIOS PONDERACIÓN Criterio 1 – Oferta económica 50 puntos Criterio 2 – Certificación ENS categoría MEDIA 10 puntos Criterio 3 – Reducción del plazo de puesta en servicio 10 puntos Criterio 4 - Reducción del tiempo de resolución de incidencias críticas 10 puntos Criterio 5 – Características funcionales adicionales 20 puntos Total 100 puntos Crit",
+    "A la oferta económica más baja se le asignarán los 50 puntos completos y, al resto de ofertas se les adjudicará una puntuación proporcional según la regla de tres simple (oferta más barata = 50 puntos, oferta evaluación = puntuación proporcional).",
+    "- Se puntuará con 0 puntos, si únicamente acredita el mínimo exigido.",
+    "Pᵢ = 10 × (20 − Dᵢ) / 15, con máximo 10 puntos para plazos iguales o inferiores a 5 días Donde:",
+    "Pᵢ = 10 × (24 − Hᵢ) / 18, con máximo 10 puntos para tiempos iguales o inferiores a 6 horas Donde:",
+    "CRITERIOS PONDERACIÓN Criterio 1 – Oferta económica 50 puntos Criterio 2 – Certificación ENS categoría MEDIA 10 puntos Criterio 3 – Reducción del plazo de puesta en servicio 10 puntos Criterio 4 - Reducción del tiempo de resolución de incidencias críticas 10 puntos Criterio 5 – Características funcionales adicionales 20 puntos Total 100 puntos Crit"
+   ],
+   "Fórmula del precio": [
+    "Se valorará el precio total ofertado por el contrato (importe sin IVA), mediante una fórmula matemática de proporcionalidad inversa.",
+    "• Pi = Puntuación de la oferta valorada.",
+    "• Omin = Precio más bajo de todas las ofertas admitidas."
+   ],
+   "Baja temeraria": [
+    "Se considerarán desproporcionadas, o anormalmente bajas o temerarias, las proposiciones que ofrezcan un precio de adjudicación inferior en más de 10 unidades porcentuales (10%) a la media aritmética de las ofertas presentadas.",
+    "En cuanto a la oferta técnica, se considerarán desproporcionadas o anormalmente bajas, las propuestas que propongan medidas de actuación en cada criterio que, a juicio técnico motivado de la Mesa de contratación, tengan un coste superior a un 15% del precio de licitación, IVA excluido.",
+    "No obstante, si concurren más de tres licitadores, se realizará una comparación entre las ofertas, considerándose desproporcionadas aquellas que planteen medidas con un coste estimado superior al citado porcentaje en relación con la media de todas las ofertas recibidas."
+   ],
+   "Presentación": [
+    "La inscripción en el ROLECE o en el registro de licitadores de la Comunidad Autónoma de Castilla y León es obligatoria para participar en esta licitación, debiendo estar vigente en la fecha final de presentación de ofertas.",
+    "A este procedimiento, sólo podrán concurrir empresas inscritas en el Registros Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECSP) o en el equivalente de Licitadores de la Comunidad Autónoma de Castilla y León a la fecha final de presentación de ofertas.",
+    "PRESENTACIÓN EN FORMATO ELECTRÓNICO Cuando la presentación de proposiciones sea utilizando medios electrónicos, se realizará a través de perfil de contratante del Ayuntamiento de Arroyo de la Encomienda, alojado en la plataforma de contratación del Sector público."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-11",
+  "expediente": "2026/103/01",
+  "organo": "Dirección Gerencia de Mutualia, Mutua Colaboradora con la Seguridad Social nº 02",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio de consultoría y mantenimiento del sistema de control y gestión técnica de edificios (BMS) de Mutualia",
+  "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kQJwrau%2FnMI2wEhQbcAqug%3D%3D",
+  "importe_sin_iva": 23280.0,
+  "importe_con_iva": 28168.0,
+  "duracion": "1 año",
+  "cierre": "2026-12-28 14:00:00",
+  "cpv": [
+   "50700000",
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "28.168,00€ 5.1.1 Importe de licitación (IVA excluido) 23.280,00€ 5.1.1.1.",
+    "Valor estimado del contrato (IVA excluido) 93.120,00€ desglosado por anualidades conforme el siguiente detalle:",
+    "EXCLUIDO) PERÍODO INICIAL De 15/02/27 a 14/02/28 23.280,00€ 1ª PRÓRROGA De 15/02/28 a 14/02/29 23.280,00€ 2ª PRÓRROGA De 15/02/29 a 14/02/30 23.280,00€ 3ª PRÓRROGA De 15/02/30 a 14/02/31 23.280,00€ VALOR ESTIMADO (I.V.A."
+   ],
+   "Duración y prórrogas": [
+    "CLÁUSULA 3ª.- FECHA ESTIMADA DE INICIO DE PRESTACIÓN DEL SERVICIO El servicio se iniciará a mediados de febrero de 2026 aproximadamente por una duración inicial de DOCE (12) meses, con posibilidad de TRES (3) prórrogas de DOCE (12) meses cada una, con una duración total máxima de CUATRO (4) años."
+   ],
+   "Forma de pago": [
+    "La facturación será mensual según el servicio, horas y consumo efectivamente realizado durante cada mes, conforme a los precios unitarios adjudicados y por los servicios efectivamente prestados y validados por Mutualia.",
+    " Fecha de emisión de la factura y fecha de entrega,  Descripción del servicio realizado  Nº horas mensuales realizadas.",
+    "En caso de facturar el servicio correspondiente a las horas mensuales realizadas para los mantenimientos preventivos y correctivos, la factura deberá acompañarse tal y como se indica en el apartado 2.2 del presente Pliego de Prescripciones Técnicas, de los albaranes o partes de trabajo, sin los cuales no se podrá abonar ninguna factura."
+   ],
+   "Criterios y puntos": [
+    "CRITERIOS DE ADJUDICACIÓN Las ofertas de las empresas licitadoras serán valoradas hasta con un máximo de 100 puntos, aplicando el criterio que se indica a continuación:",
+    "máximo 75 puntos Se entenderá que la mejor oferta es la que incorpora el precio más bajo.",
+    "máximo 15 puntos 1.- Mayor disponibilidad de personal técnico con certificación KNX Tutor:",
+    "hasta 15 puntos Se valorará la adscripción a la ejecución del contrato de personal técnico con certificación KNX Tutor por encima del mínimo de UN (1) técnico exigido en el Pliego de Prescripciones Técnicas, con la finalidad de reforzar la disponibilidad, continuidad y capacidad de respuesta del servicio.",
+    "hasta 10 puntos Se valorará la reducción del tiempo máximo de inicio de atención de las incidencias respecto del máximo establecido en el Pliego de Prescripciones Técnicas:",
+    "hasta 15 puntos Cantidad requerida en Pliego de Prescripciones Técnicas:"
+   ],
+   "Fórmula del precio": [
+    "OFERTA EMPRESA LICITADORA PUNTOS 1 técnico KNX Tutor* 0 2 técnicos KNX Tutor* 7,5 3 o más técnicos KNX Tutor* 15 Puntuación = Máxima puntuación X Mejor Oferta Oferta a valorar"
+   ],
+   "Baja temeraria": [
+    "En cualquier caso, se considerará desproporcionada la baja superior a 25 unidades porcentuales.",
+    "En todo caso, si el número de las restantes ofertas es inferior a tres, la nueva media se calculará sobre las tres ofertas de menor cuantía 20.5 PROCEDIMIENTO EN CASO DE OFERTAS ANORMALMENTE BAJAS Cuando la Mesa de Contratación entienda, según los cálculos anteriores, que alguna/s proposición/es puede ser calificada como anormal o desproporcionada,"
+   ],
+   "Presentación": [
+    "Fecha límite para la obtención de información 22 de diciembre de 2026 a las 14.00 horas 17.2."
+   ]
+  }
+ }
+]
