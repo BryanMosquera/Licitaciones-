@@ -1,0 +1,351 @@
+[
+ {
+  "publicada": "2026-12-22",
+  "expediente": "CCM 1437-0001/2026",
+  "organo": "Consell Comarcal del Maresme",
+  "comunidad": "Cataluña",
+  "titulo": "L'objecte del contracte és la implantació, posada en servei, subscripció, manteniment i suport d'una solució informàtica per a la gestió integral del temps de treball del personal del Consell Comarcal del Maresme, en els termes exposats en els Plecs de Prescripcions Tècniques.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/0821b5ad-729b-481b-8955-0385d84babb4/300952112",
+  "importe_sin_iva": 31130.0,
+  "importe_con_iva": null,
+  "duracion": "2 años",
+  "cierre": "2027-01-08 23:59:59",
+  "cpv": [
+   "72263000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "Clàusula 9.- PRESSUPOST BASE DE LICITACIÓ El pressupost base de licitació és de TRENTA-SET MIL EUROS AMB SIS-CENTS SEIXANTA SET EUROS AMB TRENTA CÈNTIMS (37.667,30€) IVA inclòs, dels quals SIS MIL CINC-CENTS TRENTA-SET EUROS AMB TRENTA CÈNTIMS D’EURO (6.537,30 €) corresponen a l’IVA i TRENTA-UN MIL CENT TRENTA EUROS (31.130,00 €) corresponen a la b",
+    "Objecte Import (IVA exclòs) IVA (21%) Import total (IVA inclòs) Servei i Subministrament de gestió del temps 31.130,00 € 6.537,30 € 37.667,30 € Aquest és el límit màxim de despesa que, en virtut d’aquesta contractació, pot comprometre l’òrgan de contractació i constitueix la xifra màxima de preu o cost que poden oferir les empreses licitadores.",
+    "Concepte Import sense IVA Implantació, primera fase 15.180,00 € Implantació, segona fase 7.590,00 € Quota recurrent, dos anys 8.360,00 € Base imposable 31.130,00 € El pressupost comprèn la totalitat del contracte."
+   ],
+   "Duración y prórrogas": [
+    "Clàusula 6.- VIGÈNCIA I PRÒRROGA El contracte tindrà una durada inicial de2 anys, a comptar des del dia del dia 1 de gener de 2027 o des del mateix dia de la seva formalització (segons l’article 159.6 g) LCSP), si aquesta es posterior.",
+    "En cas que l’òrgan de contractació acordi la pròrroga del contracte, aquesta serà obligatòria pel contractista, de conformitat amb el que estableix l’article 29.2 de la LCSP, quan aquesta se li hagi comunicat amb una antelació mínima de 2 mesos a la seva finalització."
+   ],
+   "Forma de pago": [
+    "Clàusula 33.- RÈGIM DE PAGAMENT a) Serveis d'implantació La facturació dels serveis d'implantació s'estructurarà en dues fases, d'acord amb la distribució econòmica prevista per a cadascuna de les anualitats del contracte i l’oferta del contractista.",
+    "A la finalització de cada fase, el Consell Comarcal verificarà les prestacions executades i, un cop acreditada la seva correcta realització, es formalitzarà la corresponent acta de recepció o conformitat, que habilitarà la facturació de l'import assignat a aquella fase.",
+    "b) Despesa recurrent de caràcter anual La despesa recurrent del servei de gestió del temps de treball estarà integrada per la quota de subscripció SaaS i el servei de suport especialitzat, i la facturació es realitzarà mensualment, aplicant el preu unitari resultant de l'adjudicació, dins dels límits establerts contractualment."
+   ],
+   "Criterios y puntos": [
+    "Clàusula 16.- CRITERIS D'ADJUDICACIÓ Per a la valoració de les proposicions i la determinació de la millor oferta s'atendrà a 2 criteris quantificables de forma automàtica, fins a un màxim de 100 punts, d’acord amb la distribució següent:",
+    "70 Punts 1.1 Serveis d’implantació d’acord amb els requeriments del PPT fins 55 punts 1.2 Despesa recurrent del servei (subscripció, cloud, manteniment i suport) fins 15 punts 2 Millores funcionals 30 Punts 2.1 Marcatge mitjançant dispositius mòbils, com a canal addicional als obligatoris, amb identificació de la persona i traçabilitat.",
+    "2 punts 2.2 Geolocalització puntual del marcatge, limitada al moment de registrar l'entrada o sortida, sense seguiment continu de la ubicació.",
+    "1 punt 2.3 Avisos i alertes automàtiques fins 4 punts Avisos per anomalies de marcatge, incompliments horaris i saldos horaris.",
+    "2 punts Recordatoris d'incidències pendents, terminis de compensació i tancament de períodes de còmput.",
+    "2.4 Portal d'autoservei unificat i personalitzat fins 14 punts Espai personalitzat d'autoservei amb accés unificat a la informació, gestions i documentació de la persona empleada 4 punts Publicació automatitzada i consulta individualitzada de nòmines i certificats anuals d'IRPF."
+   ],
+   "Fórmula del precio": [
+    "La resta d’ofertes seran valorades de forma proporcional de conformitat amb la següent fórmula:",
+    "P= 55 · Min Of On “P” és la puntuació resultant, “55” és la puntuació màxima del criteri a valorar, “min” és l’oferta mínima presentada i “of” l’oferta del licitador que es valora.",
+    "La resta d’ofertes seran valorades de forma proporcional de conformitat amb la següent fórmula:"
+   ],
+   "Baja temeraria": [
+    "En tot cas, es rebutjaran les ofertes si es comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, incloent l'incompliment dels convenis col·lectius sectorials vigents."
+   ],
+   "Presentación": [
+    "En cas de fallida tècnica que impossibiliti l’ús de l’eina de Sobre Digital el darrer dia de presentació de les proposicions, l’òrgan de contractació ampliarà el termini de presentació de les mateixes el temps que es consideri imprescindible, modificant el termini de presentació d’ofertes;"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "16/2026/PA",
+  "organo": "ARARTEKO Defensoría del Pueblo del País Vasco-Ararteko",
+  "comunidad": "País Vasco",
+  "titulo": "Servicios informáticos para la institución del Ararteko",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso776762/es_doc/index.html",
+  "importe_sin_iva": 40277.68,
+  "importe_con_iva": null,
+  "duracion": "12 meses",
+  "cierre": "2027-01-12 12:00:00",
+  "cpv": [
+   "72590000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "3.- PRESUPUESTO BASE DE LICITACIÓN 3.1.- El presupuesto base de licitación del contrato es de cuarenta y ocho mil setecientos treinta y seis euros (48.736,00 €), IVA incluido, y se imputa a la(s) siguiente(s) anualidad(es):",
+    "4.- VALOR ESTIMADO DEL CONTRATO 4.1.- El valor estimado del contrato es de 80.555,36 euros.",
+    "Presupuesto de licitación (sin IVA) 40.277,68 euros Importe de las modificaciones previstas (sin IVA) Importe de los premios o primas pagaderos a las licitadoras (sin IVA) Importe de las opciones eventuales (sin IVA) Prórroga (sin IVA) 40.277,68 euros TOTAL VALOR ESTIMADO 80.555,36 euros 5.- PRECIO Y PAGOS 5.1.- Sistema de determinación del precio:"
+   ],
+   "Duración y prórrogas": [
+    "El contrato tendrá una duración de doce (12) meses."
+   ],
+   "Forma de pago": [
+    "Por todo ello, se considera que la exigencia de un plazo de garantía resultaría innecesaria y desproporcionada, no aportando valor añadido a la correcta ejecución del contrato, quedando suficientemente protegidos los intereses del Ararteko mediante el seguimiento y control de las prestaciones durante su ejecución, la conformidad de las facturas y l",
+    "32.2.- Conformidad y registro de factura.",
+    "Una vez recibida la copia del documento de aprobación, la contratista presentará la factura en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato en los términos establecidos en la normativa vigente sobre factura electrónica en el plazo de treinta (30) días desde la fecha de la prestación del servicio."
+   ],
+   "Criterios y puntos": [
+    "Se otorgará la máxima puntuación, 49,00 puntos, a la oferta más económica y 0 puntos a la que oferte el precio base de licitación.",
+    "Se valorará con la máxima puntuación (veinticinco (25) puntos) la oferta que presente una mayor reducción del tiempo de respuesta y con 0 puntos la oferta que se ajuste al tiempo de respuesta indicado en la cláusula 4.2 del pliego de prescripciones técnicas particulares.",
+    "Pliego de cláusulas administrativas particulares de contrato de servicios Procedimiento abierto simplificado Expte nº 16/2026/PA 15 25,00 puntos * mayor reducción del tiempo de respuesta de la mejor oferta / reducción de tiempo de respuesta de la oferta a valorar.",
+    "Se otorgará la máxima puntuación (veinte (20,00 puntos) a la oferta que presente el mayor incremento del personal adscrito y cero (0,00) puntos, la oferta que se ajuste al equipo técnico mínimo indicado en la cláusula específica 21.6 del presente pliego.",
+    "20,00 puntos * oferta a valorar (incremento ofertado) / mejor oferta (mayor incremento ofertado).",
+    "CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA MEDIANTE APLICACIÓN DE FÓRMULAS PUNTUACIÓN Criterio 1 Oferta económica 49,00 puntos Criterio 2 Reducción del tiempo de respuesta presencial 25,00 puntos Criterio 3 Incremento del personal técnico adscrito a la ejecución del contrato."
+   ],
+   "Fórmula del precio": [
+    "POi = MaxP (49)* (PBL-Oi)/(PBL-MO) POi - Puntuación de la oferta a valorar MaxP - Puntuación máxima PBL - Precio base de licitación Oi - Oferta a valorar MO - Oferta más económica.",
+    "POi = MaxP (100)* (PBL-Oi)/(PBL-MO) POi - Puntuación de la oferta a valorar MaxP - Puntuación máxima PBL - Precio base de licitación Oi - Oferta a valorar MO - Oferta más económica.",
+    "POi = MaxP (100)* (PBL-Oi)/(PBL-MO) POi - Puntuación de la oferta a valorar MaxP - Puntuación máxima PBL - Precio base de licitación Oi - Oferta a valorar MO - Oferta más económica."
+   ],
+   "Baja temeraria": [
+    "CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA MEDIANTE APLICACIÓN DE FÓRMULAS PUNTUACIÓN Criterio único Oferta económica Subtotal criterio 1 100,00 puntos TOTAL CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA MEDIANTE APLICACIÓN DE FÓRMULAS 100,00 puntos 22.3.- Ofertas anormalmente bajas:"
+   ],
+   "Presentación": [
+    "Pliego de cláusulas administrativas particulares de contrato de servicios Procedimiento abierto simplificado Expte nº 16/2026/PA 12 19.6.1.- Registro de presentación de ofertas:",
+    "Es conveniente iniciar los trámites electrónicos días antes de la fecha final de presentación de ofertas.",
+    "12.- PRESENTACIÓN DE OFERTAS En cumplimiento de lo establecido en la normativa de protección de datos de carácter personal, los datos que se recaben en el presente procedimiento serán incorporados a un fichero electrónico con la finalidad de garantizar la correcta adjudicación y ejecución del presente contrato."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "NK 09/26",
+  "organo": "NEIKER, Instituto Vasco de Investigación y Desarrollo Agrario, S.A.-Directora General",
+  "comunidad": "País Vasco",
+  "titulo": "Contratación de los servicios para el desarrollo de la nueva web corporativa para NEIKER, S.A.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770245/es_doc/index.html",
+  "importe_sin_iva": 55000.0,
+  "importe_con_iva": null,
+  "duracion": "12 meses",
+  "cierre": "2027-01-05 23:59:00",
+  "cpv": [
+   "72413000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Forma de pago": [
+    "Pliego de cláusulas administrativas particulares de contrato de servicios Procedimiento abierto I Expediente nº NK 09/26 Página 4 de 43 La entidad contratante abonará el importe de cada una de las facturas en el plazo de 30 días naturales desde su recepción, siempre que la factura haya sido emitida en el plazo señalado y cuente con el visto bueno d"
+   ],
+   "Presentación": [
+    "MEDIOS DE PRESENTACIÓN La presentación de proposiciones se llevará a cabo utilizando medios electrónicos, de conformidad con los requisitos establecidos en la Disposición adicional decimoquinta de la LCSP, salvo que concurra alguna de las circunstancias previstas en el apartado 3 de la citada Disposición adicional de la LCSP y así se señale en el p",
+    "Para el caso de que el punto 11.1 de la Carátula prevea la presentación de proposiciones por medios no electrónicos, las licitadoras deberán presentar, en mano o por correo, en el plazo, el lugar y el horario indicados en el punto 11.1 de la Carátula, tres sobres cerrados, con la documentación que luego se indicará, señalando en los mismos la contr",
+    "La limitación horaria prevista en el punto 11.1 de la Carátula para la presentación de proposiciones por medios no electrónicos no será de aplicación"
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "48/2026",
+  "organo": "Bilbao Kirolak -Director General",
+  "comunidad": "País Vasco",
+  "titulo": "Suscripciones de teams shared devices y power bi",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso770156/es_doc/index.html",
+  "importe_sin_iva": 15200.0,
+  "importe_con_iva": null,
+  "duracion": "19 meses",
+  "cierre": "2026-12-22 13:00:00",
+  "cpv": [
+   "48000000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {}
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "2612OB04",
+  "organo": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+  "comunidad": "Cataluña",
+  "titulo": "Subministrament i manteniment d'una plataforma de software al núvol per la gestió de la participació dels usuaris en els productes digitals de la CCMA,SA, que sigui segura, que estigui disponible 24x7, que sigui usable i que disposi de formats de participació atractius pels usuaris",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/ba121814-5b59-4e13-aa33-087591c5d929/300978997",
+  "importe_sin_iva": 53400.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2027-01-20 13:00:59",
+  "cpv": [
+   "48211000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Duración y prórrogas": [
+    "El contracte es podrà prorrogar si així s’ha previst en l’apartat C del quadre de característiques.",
+    "El contracte s'entendrà prorrogat de mutu acord, per anualitats i fins a un màxim de cinc anys, a no ser que una de les parts comuniqui a l'altra part, amb un preavís mínim de 90 dies abans del venciment, la voluntat de no prorrogar el contracte."
+   ],
+   "Forma de pago": [
+    "La CCMA, SA efectuarà els pagaments per transferència bancària al compte indicat per l’adjudicatari, el dia 30 del mes següent al de la data de la factura.",
+    "La factura haurà de dur, com a màxim, la data del dia 30 del mes en que s’hagin executat les prestacions i haurà de ser rebuda per part de la CCMA, SA, abans del dia 5 del mes següent a la data de la factura.",
+    "Es podrà consumir sense límit anual específic ni obligació de consum mínim i només es facturaran les prestacions efectivament encarregades i executades."
+   ],
+   "Criterios y puntos": [
+    "CRITERIS DE VALORACIÓ PUNTUACIÓ Criteris qualitatius Fins a 38 punts Criteris automàtics:",
+    "Preu Fins a 30 punts Altres criteris automàtics Fins a 32 punts Ponderació/puntuació:",
+    "1) Valoració dels criteris qualitatius (Fins a 38 punts):",
+    "Interfície usable, intuïtiva i àgil (fins a 7 punts) Es valorarà que la puguin fer servir professionals de la comunicació, periodisme i màrqueting sense coneixements tècnics o de llenguatges de programació.",
+    "Qualitat de l’experiència editorial i coherència del flux de construcció de campanyes (fins a 2 punts) Es valorarà qualitativament la coherència del flux de treball, la claredat de la previsualització, la consistència de les opcions editorials i la facilitat per mantenir una experiència homogènia entre campanyes.",
+    "Qualitat de la proposta d’integració amb la identitat de la CCMA i Super3 (fins a 2 punts) Es valorarà la solidesa de l’arquitectura proposada, la gestió de sessions i errors, la minimització de dades, la segregació de perfils i el pla de proves per integrar els registres d’usuaris de la CCMA i del Super3."
+   ],
+   "Fórmula del precio": [
+    "P = N·(Ov/10) on P és la puntuació a obtenir, N és la puntuació màxima del criteri, Ov és la qualificació entre 0 i 10 assignada a l’oferta que s’està puntuant i 10 és la qualificació màxima.",
+    "34 Pv = puntuació Ov = oferta a valorar Om = oferta Millor PM = preu màxim de licitació P = punts del criteri econòmic VP = valor de Ponderació = 2  En cas que un licitador deixi en blanc la seva oferta econòmica la Mesa de contractació entendrà que el preu ofert correspon a l’import màxim de licitació.",
+    "API i webhooks Fins a 5 punts API només lectura = 1;"
+   ],
+   "Baja temeraria": [
+    "En relació al criteri de l’oferta econòmica, quan una oferta sigui un 20% inferior al de la mitjana de les ofertes presentades, i d’acord amb el que s’estableix a l’article 149 de la LCSP, la Mesa de Contractació apreciarà, en el seu cas, que aquesta proposició no pot ser complida com a conseqüència de la inclusió de valors anormals o desproporcion",
+    "Per valorar si una oferta és anormal o desproporcionada es prendrà com a referència el preu de l'oferta econòmica de cada una de les categories del subministrament, si en un o més preus l’oferta és un 20% inferior al de la mitjana es considerarà la temeritat de la proposta."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "CP-2026-66",
+  "organo": "Institut Català d'Oncologia (ICO)",
+  "comunidad": "Cataluña",
+  "titulo": "Servei d’auditories externes d’assoliment i manteniment de la certificació UNE-EN-ISO 9001:2026 de Sistemes de Gestió de la Qualitat.",
+  "enlace": "https://contractaciopublica.cat/ca/detall-publicacio/0894ec75-3a33-492d-b651-5aa718cb3c95/300978702",
+  "importe_sin_iva": 16000.0,
+  "importe_con_iva": null,
+  "duracion": "3 años",
+  "cierre": "2027-01-15 13:00:00",
+  "cpv": [
+   "72225000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Duración y prórrogas": [
+    "El contracte es podrà prorrogar si així s’ha previst en l’apartat D del quadre de característiques.",
+    "La pròrroga no es produirà, en cap cas, per acord tàcit de les parts."
+   ],
+   "Forma de pago": [
+    "Si el resultat de l’auditoria determinés la necessitat de realitzar una nova auditoria de resolució de no conformitats de caràcter greu/molt greu es resoldria amb les jornades previstes a la documentació contractual o jornades addicionals ofertes per l’adjudicatari per a la totalitat del contracte, sense facturació de cap jornada addicional."
+   ],
+   "Baja temeraria": [
+    "Així mateix, rebutjarà les ofertes si comprova que són anormalment baixes perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en matèria mediambiental, social o laboral, nacional o internacional, inclòs l’incompliment dels convenis col·lectius sectorials vigents, en aplicació del que estableix l’article 201",
+    "16.9 D’acord amb l’article 107.2 de la LCSP el plec pot preveure que, en casos especials i, en particular, en cas que l’oferta de l’empresa adjudicatària hagués estat incursa en presumpció d’anormalitat, hagi de presentar garantia complementària de fins un 5% del preu."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "14/2026/PA",
+  "organo": "ARARTEKO Defensoría del Pueblo del País Vasco-Ararteko",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio integral de mantenimiento y evolución del sistema de gestión bibliotecaria KOHA del Ararteko, incluida la adaptación de su catálogo público (OPAC) y la sustitución de VUFIND",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768739/es_doc/index.html",
+  "importe_sin_iva": 24793.38,
+  "importe_con_iva": null,
+  "duracion": "24 meses",
+  "cierre": "2026-12-21 12:00:00",
+  "cpv": [
+   "72267000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Presupuesto": [
+    "3.- PRESUPUESTO BASE DE LICITACIÓN 3.1.- El presupuesto base de licitación del contrato es de treinta mil euros (30.000,00 €) euros, IVA incluido, y se imputa a la(s) siguiente(s) anualidad(es):",
+    "4.- VALOR ESTIMADO DEL CONTRATO 4.1.- El valor estimado del contrato es de 24.793,38 euros.",
+    "Presupuesto de licitación (sin IVA) 24.793,38 euros"
+   ],
+   "Forma de pago": [
+    "Los pagos se realizarán trimestralmente, por un importe resultante de dividir el importe de adjudicación entre los meses correspondientes al periodo objeto de facturación, con indicación del tipo y número de licencias contratadas.",
+    "32.2.- Conformidad y registro de factura.",
+    "Una vez recibida la copia del documento de aprobación, la contratista presentará la factura en el registro indicado en la cláusula 19.6.2 de cláusulas específicas del contrato en los términos establecidos en la normativa vigente sobre factura electrónica en el plazo de treinta (30) días desde la fecha de la prestación del servicio."
+   ],
+   "Criterios y puntos": [
+    "9,00 puntos Subtotal criterio 49,00 puntos TOTAL CRITERIOS CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR 49,00 puntos UMBRAL MÍNIMO DE PUNTUACIÓN QUE DEBE OBTENERSE EN LOS CRITERIOS CUYA CUANTIFICACIÓN DEPENDE DE UN JUICIO DE VALOR:",
+    "24,50 puntos 22.2.2.- Criterios evaluables de forma automática mediante aplicación de fórmulas:",
+    "Se otorgará la máxima puntuación, 41,00 puntos, a la oferta más económica y 0 puntos a la que oferte el precio base de licitación.",
+    "Se otorgará la máxima puntuación a la oferta que proponga el mayor número de meses de ampliación del plazo de garantía, y 0,00 puntos a la oferta que proponga el número de meses de plazo de garantía establecido en la cláusula específica 15.4 del pliego de prescripciones técnicas particulares.",
+    "6,00 puntos * oferta a valorar (número de meses completos de plazo de garantía ofertados, siempre que supere el mínimo previsto en la cláusula específica 15.4 del presente pliego) / mejor oferta (máximo número de meses completos de plazo de garantía ofertados por la mejor propuesta).",
+    "5,00 puntos * oferta a valorar (número de años completos de experiencia profesional que acredite la persona propuesta por la licitadora como persona responsable, siempre que supere el mínimo previsto en la cláusula específica 21.2 del presente pliego) / mejor oferta (máximo número de años completos de experiencia profesional que acredite la persona"
+   ],
+   "Fórmula del precio": [
+    "POi = MaxP (41,00) * (PBL-Oi)/(PBL-MO) POi - Puntuación de la oferta a valorar MaxP - Puntuación máxima PBL - Precio base de licitación Oi - Oferta a valorar MO - Oferta más económica.",
+    "5,00 puntos TOTAL CRITERIOS EVALUABLES DE FORMA AUTOMÁTICA MEDIANTE APLICACIÓN DE FÓRMULAS 51,00 puntos 22.3.- Ofertas anormalmente bajas:"
+   ],
+   "Presentación": [
+    "Es conveniente iniciar los trámites electrónicos días antes de la fecha final de presentación de ofertas.",
+    "14/2026/PA 26 12.- PRESENTACIÓN DE OFERTAS En cumplimiento de lo establecido en la normativa de protección de datos de carácter personal, los datos que se recaben en el presente procedimiento serán incorporados a un fichero electrónico con la finalidad de garantizar la correcta adjudicación y ejecución del presente contrato.",
+    "Salvo que en la cláusula 20.5 de cláusulas específicas del contrato se indique que los medios para tramitar el procedimiento de adjudicación del contrato no son electrónicos, la presentación de ofertas se realizará por medios electrónicos a través de la plataforma KONTRATAZIO PUBLIKOA EUSKADIN / CONTRATACIÓN PÚBLICA EN EUSKADI."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "EJIE-2026-155",
+  "organo": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+  "comunidad": "País Vasco",
+  "titulo": "Suministro de Licencias de cursos de idiomas y servicios asociados para la Plataforma de Aprendizaje Permanente del Portal HIRU.EUS, 2027",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso768400/es_doc/index.html",
+  "importe_sin_iva": 55000.0,
+  "importe_con_iva": null,
+  "duracion": "7 meses",
+  "cierre": "2026-12-22 10:00:00",
+  "cpv": [
+   "48740000"
+  ],
+  "tipo": "Software y licencias",
+  "fragmentos": {
+   "Presupuesto": [
+    "PCP Hiru 2027 Página 15 de 150 No aplica 9.SUBROGACIÓN DE LAS RELACIONES LABORALES ◼ No se contempla ☒ ◼ Se contempla ☐ Categoría Fecha antigüedad Fecha de nacimiento Tipo de contrato Centro 10.PRESUPUESTO Y VALOR ESTIMADO PRESUPUESTO El presupuesto máximo para este contrato sin I.V.A Cincuenta y cinco mil euros 55.000,00 € El presupuesto base de l",
+    "Incluidos ➢ Beneficio industrial (6%) Incluido ☒Desglose en contratos mixtos Presupuesto servicios (Sin I.V.A.) Diecisiete mil quinientos euros 17.500,00 € Presupuesto suministros (sin I.V.A.) Treinta y siete mil quinientos euros.",
+    "37.500,00 € <Nº> ☐Anualidades N/A N/A N/A N/A ☐Precios unitarios máximos VALOR ESTIMADO (a efectos del art 101 del LCSP) Presupuesto máximo Cincuenta y cinco mil euros sin I.V.A."
+   ],
+   "Duración y prórrogas": [
+    "El plazo máximo de duración del contrato es de siete (7) meses desde la formalización del mismo., incluyendo un período inicial de transición y puesta en marcha de hasta dos (2) meses y un período de prestación ordinaria prefijada de cinco (5) meses.",
+    "en caso de que se considere necesaria por existir un cambio de adjudicatario, tendrá una duración máxima de dos (2) meses desde la formalización del contrato y comprenderá las actuaciones previstas en el Pliego de Condiciones Técnicas para el diagnóstico, transferencia,",
+    "El importe de cada factura mensual será el resultado de dividir el importe total de adjudicación entre los cinco (5) meses de duración ordinaria de prestación del contrato."
+   ],
+   "Forma de pago": [
+    "La facturación se realizará mensualmente.",
+    "PCP Hiru 2027 Página 85 de 150 • En el momento de expedirse la factura o con la recepción o aceptación de los servicios o suministros, o la aceptación de la certificación de obra.",
+    "La contratista deberá abonar las facturas en el plazo fijado de conformidad con lo previsto en el apartado 2."
+   ],
+   "Criterios y puntos": [
+    "18 5 13 Equipo de trabajo propuesto (perfiles) (anonimizado) Dimensionamiento y organización del equipo de trabajo Distribución del equipo de trabajo 7 5 2 ◼ Criterios que implican juicio de valor I Oferta Técnica (25 puntos) Plan de trabajo y características de la Plataforma de Idiomas (máximo 18 puntos) • Dentro de este apartado se tendrán en cue",
+    "• Plan de trabajo (máximo 5 puntos) Se valorará si el plan de trabajo propuesto permite asegurar la consecución de los objetivos y por tanto el éxito del proyecto.",
+    "• Características técnicas y funcionales de los servicios ofertados, dentro de la plataforma Hiru (máximo 13 puntos) En este apartado se analiza si la propuesta que realiza el licitador se ajusta tanto en alcance como en profundidad a las necesidades marcadas, en cuanto al número de licencias y tipo, así como la calidad y requisitos de la solución",
+    "▪ Excelente = 5 puntos ▪ Buena = 3,75 puntos ▪ Media = 2,5 puntos ▪ Deficiente = 1,25 puntos Características técnicas y funcionales de la solución/producto ofertado (Total subcriterio:",
+    "▪ Excelente = 13 puntos ▪ Buena = 9,75 puntos ▪ Media = 6,5 puntos ▪ Deficiente = 3,25 puntos Se analizará para la valoración de este criterio el contenido de la propuesta en el apartado de Propuesta Técnica.",
+    "7 puntos) En este apartado se analiza y valorará la composición, dimensionamiento y organización del equipo de trabajo."
+   ],
+   "Fórmula del precio": [
+    "▪ Excelente = 5 puntos ▪ Buena = 3,75 puntos ▪ Media = 2,5 puntos ▪ Deficiente = 1,25 puntos",
+    "▪ Excelente = 2 puntos ▪ Buena = 1,5 puntos ▪ Media = 1 puntos ▪ Deficiente = =0,5 punto Se analizará para la valoración de este criterio el contenido de la propuesta en el apartado Equipo de Trabajo.",
+    "▪ A las ofertas cuyo precio (recogido en el “importe mensual ofertado sin IVA”) sea igual o superior a la media aritmética de todas las ofertas, se las puntuará de forma proporcional con respecto a la media aritmética del resto de ofertas (con un máximo de 65 puntos) 𝑃𝑥 =𝑃𝑚𝑎𝑥𝑖𝑛𝑓∗( 𝑂𝑚 𝑂𝑥 )"
+   ],
+   "Baja temeraria": [
+    "CRITERIO PUNTUACIÓN compromiso de emplear en la plantilla que ejecutará el contrato a un porcentaje de mujeres igual o superior al 40%, o, alternativamente, un porcentaje de mujeres un 15% superior al porcentaje medio recogido por sexo y rama de actividad en la última Encuesta de Población Activa 5 31.OFERTAS ANORMALMENTE BAJAS Parámetros y límites",
+    "◼ Anormalidad en coste/precio ☒ ▪ Con tres o más ofertas válidas, aquellas en que la oferta económica sea inferior en más de 20 unidades porcentuales a la media aritmética de todas las ofertas presentadas ▪ Con dos ofertas, cuando la de menor precio sea inferior a 20 unidades porcentuales respecto de la otra oferta."
+   ],
+   "Presentación": [
+    "PRESENTACIÓN DE PROPOSICIONES Y ADJUDICACIÓN 23.PRESENTACIÓN DE OFERTAS Las ofertas se presentarán exclusivamente a través de la aplicación de licitación electrónica de Gobierno Vasco, según lo dispuesto en las condiciones generales del presente pliego.",
+    "A estos efectos, también se considerará admisible la proposición del licitador que acredite haber presentado la solicitud de inscripción en el correspondiente Registro junto con la documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la fecha final de presentación de las ofertas.",
+    "A fin de plazo de presentación de ofertas, se procederá a la apertura por medios electrónicos en la plataforma de contratación de Euskadi."
+   ]
+  }
+ },
+ {
+  "publicada": "2026-12-22",
+  "expediente": "84/26",
+  "organo": "Instituto Foral de Bienestar Social-Dirección-Gerencia",
+  "comunidad": "País Vasco",
+  "titulo": "Servicio de preparación material y digitalización de documentación para la aplicación ayudas-IFBS.",
+  "enlace": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso767727/es_doc/index.html",
+  "importe_sin_iva": 19800.0,
+  "importe_con_iva": null,
+  "duracion": "1 año",
+  "cierre": "2026-12-21 23:59:00",
+  "cpv": [
+   "72312000"
+  ],
+  "tipo": "Servicios TI y desarrollo",
+  "fragmentos": {
+   "Forma de pago": [
+    "En cumplimiento de lo previsto en el Decreto Foral 67/2014 de 30 de diciembre por el que se crea el Registro Contable de Facturas de la Administración Foral y se aprueba el procedimiento",
+    "Facturación mensual La facturación será mensual y se aplicará el precio unitario adjudicado a las páginas realizadas y aceptadas durante el período, según las siguientes condiciones:"
+   ],
+   "Criterios y puntos": [
+    "• Resolución mínima ordinaria de 200 puntos por pulgada, sin perjuicio de utilizar una resolución superior cuando resulte necesaria para asegurar la legibilidad."
+   ],
+   "Presentación": [
+    "La presentación de proposiciones y solicitudes de participación se llevará a cabo utilizando dicho sistema de licitación y contratación electrónicas, de acuerdo con las instrucciones que se contienen en el Anexo XIII, y podrá realizarse hasta el último día del plazo señalado en el apartado I) del Cuadro de Características.",
+    "En el caso de que, por cumplirse alguno de los supuestos señalados en la disposición adicional decimoquinta de la LCSP, no sea obligada la utilización de medios electrónicos para la presentación de proposiciones y solicitudes de participación, la documentación deberá presentarse en el Registro General de la Administración contratante, situado en el",
+    "En el caso de que, por cumplirse alguno de los supuestos señalados en la disposición adicional decimoquinta de la LCSP, no sea obligada la utilización de medios electrónicos para la presentación de proposiciones y solicitudes de participación, adjudicado el contrato y transcurridos los plazos para la interposición de recursos sin que se hayan inter"
+   ]
+  }
+ }
+]
